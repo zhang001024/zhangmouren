@@ -1,0 +1,2577 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="./zhang-logo.jpg">
+<title>张某人网创学院 · 副业项目地图｜网络兼职 / 网创 / 跨境电商 / 电商运营 教程库</title>
+<style>
+:root{
+  --bg:#f7f5f0; --card:#ffffff; --ink:#15171e; --sub:#62677a; --faint:#8d92a3;
+  --line:#e6e2d8; --accent:#e5402a; --accent-soft:#fdece8; --green:#0c6b5b; --green-soft:#e6f3f0;
+  --gold:#a9782a; --gold-soft:#fbf3e2; --radius:16px;
+  --shadow:0 1px 2px rgba(21,23,30,.04),0 12px 32px -12px rgba(21,23,30,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(247,245,240,.88);
+  backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line);
+}
+.hd{display:flex;align-items:center;gap:18px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;letter-spacing:.5px;white-space:nowrap}
+.logo i{
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:var(--ink);color:#fff;font-style:normal;font-size:13px;font-weight:800;
+}
+.hnav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.hnav::-webkit-scrollbar{display:none}
+.hnav a{
+  font-size:12.5px;color:var(--sub);padding:6px 9px;border-radius:999px;white-space:nowrap;
+  transition:.18s;
+}
+.hnav a:hover{background:#edeae2;color:var(--ink)}
+.hnav a.on{background:var(--ink);color:#fff}
+.hsearch{position:relative;flex:0 0 178px}
+.hsearch input{
+  width:100%;height:36px;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:0 12px 0 32px;font-size:13px;color:var(--ink);outline:none;font-family:inherit;
+}
+.hsearch input:focus{border-color:var(--ink)}
+.hsearch span{position:absolute;left:11px;top:8px;font-size:13px;color:var(--faint)}
+
+/* ---------- hero ---------- */
+.hero{padding:56px 0 34px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero:before{
+  content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(229,64,42,.10),transparent 70%);
+}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:16px}
+.eyebrow:before{content:"";width:22px;height:2px;background:var(--accent)}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.14;letter-spacing:-1px;font-weight:800}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:18px;max-width:640px;color:var(--sub);font-size:15px}
+.stats{display:flex;flex-wrap:wrap;gap:34px;margin-top:30px}
+.stat b{display:block;font-size:26px;font-weight:800;letter-spacing:-.5px}
+.stat span{font-size:12px;color:var(--faint);letter-spacing:1px}
+
+/* ---------- 品牌首屏 ---------- */
+.brand-hero{
+  background:linear-gradient(145deg,#14161c 0%,#1c1814 52%,#2b1913 100%);
+  color:#fff;padding:56px 0 46px;position:relative;overflow:hidden;
+}
+.brand-hero:before{
+  content:"";position:absolute;right:-140px;top:-160px;width:560px;height:560px;border-radius:50%;
+  background:radial-gradient(circle,rgba(212,175,90,.20),transparent 68%);
+}
+.brand-hero:after{
+  content:"";position:absolute;left:-120px;bottom:-180px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,52,42,.18),transparent 70%);
+}
+.bh-in{display:grid;grid-template-columns:1.35fr .65fr;gap:44px;align-items:center;position:relative;z-index:1}
+@media(max-width:860px){.bh-in{grid-template-columns:1fr;gap:28px}.bh-logo{order:-1}}
+.brand-hero .eyebrow{color:#e8c47a}
+.brand-hero .eyebrow:before{background:#e8c47a}
+.bh-name{font-size:clamp(30px,4.8vw,54px);font-weight:800;letter-spacing:-1.5px;line-height:1.1;color:#fff}
+.bh-slogan{font-size:clamp(19px,2.6vw,27px);font-weight:800;color:#e8c47a;letter-spacing:.5px;margin-top:12px}
+.brand-hero p.lead{color:#c2c6d1;margin-top:16px;max-width:560px}
+.brand-hero .stats .stat b{color:#fff}
+.brand-hero .stats .stat span{color:#8f95a6}
+.bh-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.bh-btn{font-size:13.5px;font-weight:700;padding:11px 19px;border-radius:999px;border:1px solid rgba(255,255,255,.2);color:#fff;transition:.18s}
+.bh-btn:hover{border-color:#e8c47a;color:#e8c47a}
+.bh-btn.gold{background:#c8342a;border-color:#c8342a;color:#fff}
+.bh-btn.gold:hover{background:#d8443a;color:#fff}
+.bh-logo{justify-self:center;text-align:center;position:relative}
+.bh-logo img{
+  width:clamp(180px,22vw,258px);height:auto;aspect-ratio:1/1;border-radius:50%;object-fit:cover;
+  border:2px solid rgba(212,175,90,.55);box-shadow:0 0 70px rgba(212,175,90,.22),0 0 0 10px rgba(212,175,90,.06);
+}
+.bh-badge{
+  display:inline-block;margin-top:18px;font-size:11.5px;letter-spacing:2px;color:#e8c47a;
+  border:1px solid rgba(212,175,90,.4);border-radius:999px;padding:5px 14px;
+}
+
+/* ---------- toolbar ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:18px 0 6px}
+.chip{
+  font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--sub);cursor:pointer;transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--faint);color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.ghost{margin-left:auto;font-size:13px;color:var(--accent);cursor:pointer;background:none;border:none;font-family:inherit;font-weight:600}
+.toc{display:flex;align-items:flex-start;gap:12px;margin:20px 0 4px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.toc-label{font-size:11px;letter-spacing:2px;color:var(--ink);font-weight:800;padding-top:8px;flex:0 0 auto}
+.toc .toolbar{flex:1;padding:0}
+.chip.jump{border-color:#f0cdc4;background:var(--accent-soft);color:var(--accent);font-weight:700}
+.chip.jump:hover{background:#fbdcd4;border-color:#e8b0a4;color:var(--accent)}
+.dv{width:1px;height:20px;background:var(--line);margin:0 4px;align-self:center}
+.toc-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:linear-gradient(100deg,#2a1210,#3a1a14);color:#fff;border-radius:16px;padding:20px 22px;margin:34px 0 6px}
+.toc-cta b{display:block;font-size:15.5px;margin-bottom:4px}
+.toc-cta span{font-size:12.8px;color:#d8b6ae;line-height:1.7;display:block;max-width:640px}
+.toc-cta .chip.jump{margin-left:auto;background:#c8342a;border-color:#c8342a;color:#fff}
+.toc-cta .chip.jump:hover{background:#d8443a;color:#fff}
+@media(max-width:640px){.toc{flex-direction:column;gap:8px}.toc-label{padding-top:0}}
+
+/* ---------- section ---------- */
+section.cat{padding:46px 0 10px;border-top:1px solid var(--line)}
+section.cat:first-of-type{border-top:none}
+.cat-hd{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+.cat-no{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--accent);padding-bottom:6px}
+.cat-hd h2{font-size:24px;letter-spacing:-.5px;font-weight:800}
+.cat-hd .cnt{font-size:12px;color:var(--faint);padding-bottom:6px}
+.cat-desc{color:var(--sub);font-size:14px;max-width:760px;margin-bottom:24px}
+
+.orderbox{margin:26px 0 8px;background:linear-gradient(135deg,#15151a,#1f1b18);border:1px solid #3a3227;border-radius:16px;padding:20px 22px;box-shadow:0 18px 40px -30px rgba(0,0,0,.8)}
+.ob-hd{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.ob-hd b{font-size:15px;color:#e8cfa0;letter-spacing:1px}
+.ob-hd em{font-style:normal;font-size:12px;color:#8d8779}
+.ob-list{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.ob-list a{display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:11px 13px;color:#eeeae2;font-size:13px;text-decoration:none;transition:.15s}
+.ob-list a:hover{background:rgba(200,52,42,.16);border-color:#c8342a;color:#fff}
+.ob-list a i{font-style:normal;color:#c8a24a;font-size:12px}
+@media(max-width:640px){.ob-list{grid-template-columns:1fr}}
+.verdict{margin:22px 0 6px;background:#fffdf7;border:1px solid #ecdfc2;border-left:3px solid #c8a24a;border-radius:0 14px 14px 0;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.verdict b{font-size:11.5px;letter-spacing:1px;color:#a9782a;font-weight:800;white-space:nowrap;padding-top:3px;flex:0 0 auto}
+.verdict p{font-size:14px;color:#33363f;line-height:1.85}
+@media(max-width:640px){.verdict{flex-direction:column;gap:6px}.verdict b{white-space:normal}}
+.voice{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:13px 16px;margin:-8px 0 22px;max-width:840px}
+.voice b{font-size:11.5px;color:var(--accent);letter-spacing:1px;white-space:nowrap;padding-top:2px;font-weight:800;flex:0 0 auto}
+.voice span{font-size:13.5px;color:#3a3e4a;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 16px;
+  display:flex;flex-direction:column;cursor:pointer;transition:.22s;position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d6d0c2}
+.card:hover .go{color:var(--accent)}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:10px}
+.card h3{font-size:16.5px;font-weight:700;letter-spacing:-.2px;line-height:1.4}
+.badge{font-size:11px;padding:3px 9px;border-radius:6px;font-weight:600;white-space:nowrap;flex:0 0 auto}
+.b-zero{background:var(--green-soft);color:var(--green)}
+.b-mid{background:var(--gold-soft);color:var(--gold)}
+.b-high{background:var(--accent-soft);color:var(--accent)}
+.card p{font-size:13px;color:var(--sub);line-height:1.65;flex:1;margin-bottom:14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11.5px;color:var(--faint);padding-top:12px;border-top:1px dashed var(--line)}
+.meta b{color:var(--ink);font-weight:600}
+.go{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--ink);display:flex;align-items:center;gap:6px;transition:.2s}
+
+/* ---------- detail ---------- */
+.detail{padding:26px 0 80px;max-width:860px}
+.back{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--sub);margin-bottom:22px;cursor:pointer}
+.back:hover{color:var(--ink)}
+.d-cat{font-size:12px;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:10px}
+.detail h1{font-size:clamp(26px,3.6vw,38px);letter-spacing:-.8px}
+.d-intro{margin-top:14px;font-size:15px;color:var(--sub);max-width:720px}
+.spec{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0 8px}
+@media(max-width:640px){.spec{grid-template-columns:repeat(2,1fr)}}
+.spec div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.spec span{display:block;font-size:11px;color:var(--faint);letter-spacing:1px;margin-bottom:3px}
+.spec b{font-size:14px;font-weight:700}
+.block{margin-top:36px}
+.block h2{font-size:17px;font-weight:800;display:flex;align-items:center;gap:9px;margin-bottom:14px;letter-spacing:-.2px}
+.block h2:before{content:"";width:4px;height:16px;border-radius:2px;background:var(--accent)}
+ol.steps{counter-reset:s;list-style:none}
+ol.steps li{
+  counter-increment:s;position:relative;padding-left:40px;margin-bottom:14px;font-size:14px;color:#2b2e38;
+}
+ol.steps li:before{
+  content:counter(s);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;
+  background:var(--ink);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;
+}
+ol.steps li b{display:block;font-size:14.5px;margin-bottom:2px}
+ul.plain{list-style:none}
+ul.plain li{position:relative;padding-left:18px;font-size:14px;color:#2b2e38;margin-bottom:9px}
+ul.plain li:before{content:"";position:absolute;left:2px;top:11px;width:5px;height:5px;border-radius:50%;background:var(--faint)}
+ul.warn{list-style:none;background:var(--accent-soft);border:1px solid #f7d3ca;border-radius:14px;padding:16px 18px}
+ul.warn li{position:relative;padding-left:20px;font-size:13.5px;color:#8d2a17;margin-bottom:8px}
+ul.warn li:last-child{margin-bottom:0}
+ul.warn li:before{content:"!";position:absolute;left:0;top:0;font-weight:800;color:var(--accent)}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools span{font-size:12.5px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 11px;color:#3a3e4a}
+.links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(max-width:640px){.links{grid-template-columns:1fr}}
+.links a{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;
+  border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:13.5px;font-weight:600;transition:.18s;
+}
+.links a:hover{border-color:var(--ink);background:#fffdf8}
+.links a i{font-style:normal;color:var(--faint);font-size:12px}
+.rel{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:640px){.rel{grid-template-columns:1fr}}
+.rel a{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:13.5px;font-weight:600;transition:.18s}
+.rel a:hover{border-color:var(--ink)}
+.rel a span{display:block;font-size:11.5px;color:var(--faint);font-weight:400;margin-top:3px;letter-spacing:1px}
+
+/* ---------- risk ---------- */
+.risk{background:var(--ink);color:#fff;border-radius:22px;padding:44px 40px;margin:60px 0 20px}
+@media(max-width:640px){.risk{padding:30px 22px}}
+.risk .eyebrow{color:#ff9884}
+.risk .eyebrow:before{background:#ff9884}
+.risk h2{font-size:26px;letter-spacing:-.5px;line-height:1.3}
+.risk p{color:#b4b8c6;font-size:14px;margin-top:12px;max-width:720px}
+.fan{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 26px;margin-top:26px}
+@media(max-width:640px){.fan{grid-template-columns:1fr}}
+.fan div{font-size:13.5px;color:#e6e7ec;padding-left:20px;position:relative}
+.fan div:before{content:"×";position:absolute;left:0;color:#ff7a5e;font-weight:800}
+
+/* ---------- IP module ---------- */
+.ip-hero{background:var(--ink);color:#fff;border-radius:24px;padding:40px;margin:34px 0 10px;position:relative;overflow:hidden}
+@media(max-width:640px){.ip-hero{padding:26px 22px}}
+.ip-hero:after{content:"";position:absolute;right:-80px;bottom:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(200,52,42,.55),transparent 70%)}
+.ip-top{display:flex;gap:22px;align-items:center;flex-wrap:wrap;position:relative;z-index:1}
+.ip-top img{width:118px;height:118px;border-radius:50%;border:2px solid rgba(212,175,90,.55);object-fit:cover;box-shadow:0 0 0 6px rgba(212,175,90,.10)}
+.ip-name{font-size:30px;font-weight:800;letter-spacing:-.5px;display:flex;align-items:center;gap:10px}
+.seal{font-size:11px;font-weight:700;color:#fff;background:var(--accent);padding:3px 8px;border-radius:6px;letter-spacing:1px}
+.ip-slogan{color:#ff9884;font-weight:800;font-size:17px;margin-top:4px}
+.ip-sub{color:#b4b8c6;font-size:13px;margin-top:6px}
+.ip-claim{color:#dfe1e8;font-size:14.5px;margin-top:20px;max-width:720px;position:relative;z-index:1}
+.ip-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative;z-index:1}
+.ip-tags span{font-size:12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:5px 12px;color:#cfd2db}
+.ip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+@media(max-width:820px){.ip-grid{grid-template-columns:1fr}}
+.ip-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.ip-card h4{font-size:12px;letter-spacing:2px;color:var(--accent);margin-bottom:10px;font-weight:800}
+.ip-card p{font-size:13.5px;color:var(--sub)}
+.bar{display:flex;align-items:center;gap:10px;font-size:12.5px;margin-bottom:9px}
+.bar i{font-style:normal;width:76px;color:var(--sub);flex:0 0 auto}
+.bar em{flex:1;height:7px;border-radius:99px;background:#eee9df;overflow:hidden;display:block}
+.bar em b{display:block;height:100%;background:var(--ink);border-radius:99px}
+.bar u{text-decoration:none;color:var(--faint);width:34px;text-align:right;flex:0 0 auto}
+.sw{display:flex;gap:10px;margin-top:8px}
+.sw div{flex:1}
+.sw u{display:block;height:46px;border-radius:10px;border:1px solid var(--line);text-decoration:none}
+.sw span{display:block;font-size:11px;color:var(--faint);margin-top:6px}
+.cover{background:var(--ink);border-radius:14px;padding:20px;display:flex;gap:18px;align-items:center;margin-top:12px;color:#fff}
+.cover img{width:70px;height:70px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:1.5px solid rgba(212,175,90,.5)}
+.cover b{font-size:20px;line-height:1.3;letter-spacing:-.5px;display:block}
+.cover span{font-size:11px;color:#9aa0b0;display:block;margin-top:6px;letter-spacing:1px}
+.cover em{font-style:normal;color:#ff9884;font-size:12px;letter-spacing:2px}
+.stage{border:1px solid var(--line);background:#fff;border-radius:16px;padding:22px;margin-bottom:14px}
+.stage-hd{display:flex;align-items:center;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.stage-hd b{font-size:11.5px;background:var(--ink);color:#fff;border-radius:7px;padding:3px 9px;letter-spacing:1px}
+.stage-hd h4{font-size:16.5px}
+.stage-hd span{font-size:12px;color:var(--faint)}
+.stage>p{font-size:13px;color:var(--sub);margin-bottom:14px}
+.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:820px){.courses{grid-template-columns:1fr}}
+.course{border:1px solid var(--line);border-radius:12px;padding:13px 14px;cursor:pointer;transition:.18s;background:#fdfcf9}
+.course:hover{border-color:var(--ink);transform:translateY(-2px)}
+.course b{display:block;font-size:13.5px;margin-bottom:4px;line-height:1.45}
+.course span{font-size:11.5px;color:var(--faint)}
+details.pit{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:9px;overflow:hidden}
+details.pit summary{cursor:pointer;padding:13px 16px;font-size:14px;font-weight:600;list-style:none;display:flex;gap:10px;align-items:center}
+details.pit summary::-webkit-details-marker{display:none}
+details.pit summary:before{content:"+";color:var(--accent);font-weight:800;width:12px;flex:0 0 auto}
+details.pit[open] summary:before{content:"−"}
+details.pit .pit-b{padding:0 16px 16px 38px;font-size:13px;color:var(--sub);line-height:1.85}
+details.pit .pit-b b{color:var(--ink)}
+.lvl{font-size:10.5px;padding:2px 7px;border-radius:5px;font-weight:700;margin-left:auto;flex:0 0 auto}
+.lvl.red{background:var(--accent-soft);color:var(--accent)}
+.lvl.warn{background:var(--gold-soft);color:var(--gold)}
+.lvl.note{background:var(--green-soft);color:var(--green)}
+.tp-lead{font-size:13.5px;color:#5b6070;margin:-4px 0 14px;max-width:760px}
+.tp-search{position:relative;margin:0 0 14px;max-width:520px}
+.tp-search input{width:100%;font-family:inherit;font-size:13.5px;padding:11px 96px 11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);outline:none}
+.tp-search input:focus{border-color:var(--ink)}
+.tp-search #tq-cnt{position:absolute;right:12px;top:11px;font-size:12px;color:var(--faint);font-variant-numeric:tabular-nums}
+.tp-from{font-size:12.5px;color:#8a6a26;background:#fffaf0;border:1px solid #efe0bf;border-radius:8px;padding:8px 12px;margin-bottom:12px;display:inline-block}
+.tp-list{display:flex;flex-direction:column;gap:9px}
+details.tp{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;transition:.16s}
+details.tp[open]{border-color:#d8c49a;box-shadow:0 6px 20px -14px rgba(120,90,20,.45)}
+details.tp>summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:12px;padding:14px 16px}
+details.tp>summary::-webkit-details-marker{display:none}
+.tp-no{font-size:11.5px;font-weight:800;color:#a9782a;background:#fff6e2;border-radius:6px;padding:2px 6px;flex:0 0 auto;margin-top:2px;font-variant-numeric:tabular-nums}
+.tp-q{flex:1;font-size:14.5px;font-weight:700;color:#22252d;line-height:1.55}
+.tp-cue{font-size:12px;color:var(--faint);flex:0 0 auto;padding-top:3px}
+details.tp[open] .tp-cue{color:#a9782a;font-weight:700;font-size:0}
+details.tp[open] .tp-cue::after{content:"收起";font-size:12px}
+.tp-b{padding:0 16px 15px 46px;border-top:1px dashed var(--line);margin-top:-2px;padding-top:13px}
+.tp-b p{font-size:13.8px;line-height:1.92;color:#3a3e4a}
+.tp-acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.tp-acts button{font-family:inherit;font-size:12px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#4b5060;cursor:pointer}
+.tp-acts button:hover{border-color:var(--ink);background:#fffdf8;color:var(--ink)}
+.tp-empty{font-size:13px;color:var(--faint);padding:22px 0}
+.hits{margin:0 0 18px;border:1px solid #e6dcc4;background:#fffdf6;border-radius:12px;padding:14px 16px}
+.hits-hd{font-size:12.5px;font-weight:800;letter-spacing:.5px;color:#8a6a26;margin-bottom:10px}
+.hit{display:flex;gap:9px;align-items:baseline;font-size:13.5px;color:#2c303a;padding:5px 0;text-decoration:none;border-bottom:1px dashed #eee4cd}
+.hit:last-of-type{border-bottom:0}
+.hit:hover{color:var(--accent)}
+.hit-tag{font-size:11px;color:#a9782a;background:#fff3d8;border-radius:5px;padding:1.5px 5px;flex:0 0 auto;font-weight:700}
+.hits-more{font-size:12.5px;color:var(--faint);margin-top:8px}
+@media(max-width:640px){.tp-b{padding-left:16px}.tp-q{font-size:14px}}
+.topics{display:flex;flex-wrap:wrap;gap:8px}
+.topic{font-size:12.5px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;cursor:pointer;transition:.16s;font-family:inherit;color:#3a3e4a}
+.topic:hover{border-color:var(--ink);background:#fffdf8}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:#f3f0e8;border-radius:8px;padding:10px 12px;color:#3a3e4a;margin-top:10px;line-height:1.9}
+.lead-banner{display:flex;align-items:center;gap:16px;background:linear-gradient(100deg,#15171e,#2b2118);color:#fff;border-radius:16px;padding:16px 20px;margin:20px 0 4px;cursor:pointer;transition:.2s}
+.lead-banner:hover{transform:translateY(-2px)}
+.lead-banner img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:1.5px solid rgba(212,175,90,.5)}
+.lead-banner b{font-size:15px;display:block}
+.lead-banner span{font-size:12.5px;color:#b4b8c6}
+.lead-banner i{margin-left:auto;font-style:normal;font-size:12.5px;color:#ff9884;font-weight:700;flex:0 0 auto}
+
+/* ---------- 避坑指南区 ---------- */
+.notice{background:#2a1210;border:1px solid #5c2620;border-radius:12px;padding:12px 16px;color:#ffb9ae;font-size:12.5px;line-height:1.75;margin:22px 0 6px}
+.notice b{color:#ff7a5e}
+.filters2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:16px 0 4px}
+.filters2 .gl{font-size:11px;color:var(--faint);letter-spacing:1px;margin-right:2px}
+.filters2 .dv{width:1px;height:18px;background:var(--line);margin:0 6px}
+.fbtn{font-size:12.5px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--sub);cursor:pointer;font-family:inherit;transition:.16s}
+.fbtn:hover{border-color:var(--faint);color:var(--ink)}
+.fbtn.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;cursor:pointer;transition:.2s;display:flex;flex-direction:column}
+.gcard:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d6d0c2}
+.gc-badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.rb{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;letter-spacing:.3px}
+.rb.criminal{background:#fdecea;color:#c8382c}
+.rb.fraud{background:var(--gold-soft);color:var(--gold)}
+.rb.scene{background:#eef1f6;color:#5a6a7a}
+.gcard h3{font-size:15.5px;line-height:1.45;margin-bottom:6px}
+.gcard p{font-size:12.8px;color:var(--sub);flex:1;line-height:1.7}
+.gcard .hint{margin-top:12px;font-size:12px;color:var(--accent);font-weight:700}
+.legal{display:inline-block;font-size:12.5px;background:#fdf4f2;border:1px solid #f5d9d2;color:#9c3327;border-radius:7px;padding:7px 11px;margin:0 6px 6px 0;line-height:1.7}
+.casebox{background:#fbf7f0;border-left:3px solid #c8342a;padding:14px 16px;border-radius:0 10px 10px 0;font-size:13px;color:#4a4e5a;line-height:1.85}
+.steps-mini{counter-reset:m;list-style:none}
+.steps-mini li{counter-increment:m;position:relative;padding-left:26px;font-size:13.5px;color:#2b2e38;margin-bottom:9px;line-height:1.75}
+.steps-mini li:before{content:counter(m);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:#e8e3d9;color:#5a5f6e;font-size:10.5px;font-weight:700;display:grid;place-items:center}
+.siglist{list-style:none}
+.siglist li{position:relative;padding-left:18px;font-size:13.5px;color:#8a5a12;margin-bottom:8px}
+.siglist li:before{content:"!";position:absolute;left:2px;font-weight:800;color:var(--gold)}
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:820px){.help{grid-template-columns:1fr}}
+.help div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.help b{display:block;font-size:20px;letter-spacing:-.5px}
+.help span{font-size:12px;color:var(--faint)}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:34px 0 60px;color:var(--faint);font-size:12.5px}
+footer b{color:var(--sub);display:block;margin-bottom:8px;font-size:12px;letter-spacing:1px}
+footer p{margin-bottom:6px;line-height:1.8}
+footer a{color:var(--sub);border-bottom:1px solid var(--line)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  font-size:13px;padding:10px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:99;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <div class="logo" onclick="location.hash='#/'"><i>网</i>张某人网创学院</div>
+    <nav class="hnav" id="hnav"></nav>
+    <div class="hsearch"><span>⌕</span><input id="q" placeholder="搜项目 / 教程 / 选题答案" autocomplete="off"></div>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const CATS = [
+  {id:"part",  no:"01", name:"网络兼职",       en:"Part-time",   desc:"用碎片时间换钱，门槛最低、上手最快的一档。核心是选对结算方式，别为“接单资格”先掏钱。"},
+  {id:"free",  no:"02", name:"技能接单",       en:"Freelance",   desc:"把一项可交付的技能卖成服务：代写、修图、剪辑、PPT、建站。收入上限比碎片兼职高一个量级。"},
+  {id:"create",no:"03", name:"网创 · 流量变现", en:"Creator",     desc:"先做内容资产，再靠广告、带货、课程、社群变现。前期慢、后期有复利，是真正意义上的“网络创业”。"},
+  {id:"cross", no:"04", name:"跨境电商",       en:"Cross-border",desc:"把中国供应链卖到海外。平台规则、保证金、账期、物流，是这个板块真正的门槛所在。"},
+  {id:"dom",   no:"05", name:"国内电商运营",   en:"E-commerce",  desc:"淘宝天猫、拼多多、抖店、京东、小红书、视频号——从0到1把一家店开起来并跑通。"},
+  {id:"vis",   no:"06", name:"电商视觉 · 美工", en:"Design",      desc:"主图、详情页、装修、Logo、AI 商品图。电商里最容易“按件收费 + 可远程”的手艺活。"}
+];
+
+const VERDICT = {
+  "data-label":"能做，但我只把它当过渡收入。天花板是时长，做熟之后一定要往质检或 AI 训练师挪。",
+  "transcribe":"我做过一阵，性价比在“垂直领域”。纯听打别接，医疗、法律这类术语库才是护城河。",
+  "survey":"零花级别的收入，只适合当顺手的补贴。谁要收你会员费、优先匹配费，直接删。",
+  "micro-task":"这类平台质量差异最大。我只认“提交即结算”，验收周期超过 7 天的不做。",
+  "remote-cs":"想要稳定现金流，这是被低估的岗位。但它买走的是你固定的时段，不适合想自由安排的人。",
+  "reviewer":"稳定，但耗人。我的建议：做满 6 个月就转质检或 AI 训练，别在审核岗上待成惯性。",
+  "translate":"AI 打底之后，纯翻译不值钱了，值钱的是术语一致性和行业理解。只做通用英译中的，我不接。",
+  "ai-write":"订单最多，也最容易被压价。我坚持只做“职场总结 + 电商文案”两个场景，其余不接。",
+  "design-order":"这是我最看好的接单方向：按件收费、可远程、复购强。但“先出几版看看”这种单，我不接。",
+  "video-edit":"口播切片是入场券，不是终点。做批量单能活，靠它发财不行，最后要往代运营走。",
+  "ppt-order":"AI 生成正在杀低端市场。我只接“商业计划书 + 路演”，纯套模板的单子价格会一直掉。",
+  "resume":"客单高，但要有行业背书。没有 HR 或招聘经验的人做这个，很容易被客户问穿。",
+  "va":"稳，但边界最容易糊。合同里不写清服务范围，你会被当成 24 小时客服。",
+  "overseas-order":"时区差是真优势，语言是硬门槛。我建议先在 Fiverr 卖标准化订单试水，别一上来就投标。",
+  "ai-drama-order":"增速最快，也最卷。成片质量九成取决于剧本和剪辑，不是模型——只用工具就接单的人，会被退稿退到放弃。",
+  "xhs-account":"我做过三个号，成了一个。这个赛道的真相是：坚持 100 篇是入场费，不是成功保证。",
+  "gzh":"纯流量主收入很薄。我把它当长尾资产，靠软文和社群赚钱，不指望广告分成。",
+  "channels-sell":"中老年用户的生意，转化比抖音稳，但退货和合规也更多。图书、养生都别做功效承诺。",
+  "douyin-sell":"选品占七成。我不建议新手投流，先用自然流量跑出 10 单，再谈放大。",
+  "ai-course":"信息差红利期最多 6 个月。做这个要准备好持续更新，否则第二个月就卖不动。",
+  "knowledge-pay":"高客单，也是高风险。我给自己定的规矩是：没有可展示的结果，就不卖课。",
+  "virtual-goods":"最轻的模式，也最容易同质化。我只看“供给稀缺 + 需求明确”的细分，卷大类的都不做。",
+  "private-domain":"这是我见过最值钱、也最累的环节。群人数不是资产，活跃人数才是。",
+  "xianyu-startup":"我最推荐新手的第一个战场：没有保证金、试错成本低、反馈快。但代拍代付，绝对别碰。",
+  "amazon":"资金占用大，我不建议零预算新手碰。真要做，先把 FBA 十二项费用算清，再谈选品。",
+  "tiktok-shop":"新手试水跨境最快的入口。90 美元保证金 + 内容能力，比压 10 万备货现实得多。",
+  "temu":"供货型卖家能做，品牌型卖家别碰。没有定价权的生意，做久了只剩产能。",
+  "aliexpress":"逻辑最像国内电商，适合有供应链的人。小件轻货、5–30 美元区间最好起量。",
+  "shopee":"我把它当跨境练习场。单店利润薄，别指望一店暴富，一开始就要打算多站点。",
+  "ebay":"长尾非标是它的护城河，汽配和二手翻新我看好。但账号评分一旦崩，很难救回来。",
+  "emerging-market":"机会在，但语言、物流、回款三关都得过。政策不明朗时重仓备货，是我不会做的事。",
+  "shopify":"毛利最高，也最快烧钱。“ROAS 还没打正就放量”，是独立站最常见的死法。",
+  "etsy":"数字产品是个人卖家最优解：零库存、零物流。但设计必须原创，搬运会被投诉到下架。",
+  "sourcing":"所有跨境项目的上游。我不做“无货源培训”，但很推荐用 1688 找源头、先拿样品。",
+  "pdd":"比价逻辑，价格带和主图决定生死。做这个必须能扛住薄利，扛不住的别进。",
+  "taobao":"最需要长期主义的平台。先做视觉和关键词、再谈投放，一开店就烧车是最亏的顺序。",
+  "doudian":"内容是流量入口，抖店只是货的载体。没有稳定产出内容的能力，我劝你别开。",
+  "jd":"门槛高、服务分严，但用户质量好。有品牌和供应链的商家，这里是好生意。",
+  "xhs-shop":"高客单、低退货，但要长期做内容。想靠铺货赚快钱的，别来小红书。",
+  "channels-shop":"有公众号或社群基础的人做这个，冷启动最快。纯新手，我不建议从这里开始。",
+  "1688-b2b":"B 端最舒服的是复购：一个稳定客户抵几十个散客。我建议认真做代发和定制。",
+  "no-source":"我明确不建议把它当长期事业。平台在打压、同质化严重，“包出单”的软件更是收割。",
+  "ecom-assistant":"想进这行，这是最快的门。半年内一定要争取到真金白银的操盘权，否则只是打杂。",
+  "main-image":"美工最稳的现金流，但正被 AI 压价。所以我会把“卖点策划”一起交付，不只交一张图。",
+  "detail-page":"单价高、周期长。它其实不是设计活，是说服活——先写文案结构，再动手。",
+  "shop-decor":"大促前是旺季，收入季节性明显。我建议做成模板包卖，别只接一次性项目。",
+  "logo-avatar":"低价引流款，用来带客，不要当主营。字体授权不查清，会害了客户也害自己。",
+  "ai-product-image":"增长最快的美工技能。“像实拍”比“很炫”值钱，logo 和纹理必须与原品一致。",
+  "product-video":"设备门槛不高，脚本门槛高。前 3 秒决定完播，我从不给客户加 logo 片头。"
+};
+
+const ORDER = {
+  "data-label":[["百度众测 · 众包任务平台","https://zhongce.baidu.com/"], ["腾讯搜活帮 · 在线任务平台","https://soho.qq.com/home"], ["龙猫数据 · 任务平台","https://www.longmaosoft.com/"], ["猪八戒网 · 数据整理类目","https://www.zbj.com/"]],
+  "transcribe":[["猪八戒网 · 文案与字幕","https://www.zbj.com/"], ["一品威客 · 影音外包","https://www.epwk.com/"], ["新片场 · 影视后期","https://www.xinpianchang.com/"], ["闲鱼 · 听打字幕服务","https://www.goofish.com/"]],
+  "survey":[["青团社 · 问卷与调研兼职","https://www.qingtuanshe.com/"], ["兼职猫 · 日结兼职","https://www.jianzhimao.com/"], ["猪八戒网 · 市场调研类目","https://www.zbj.com/"]],
+  "micro-task":[["腾讯搜活帮 · 在线任务","https://soho.qq.com/home"], ["百度众测 · 众包任务","https://zhongce.baidu.com/"], ["青团社 · 碎片兼职","https://www.qingtuanshe.com/"]],
+  "remote-cs":[["BOSS直聘 · 搜“远程客服”","https://www.zhipin.com/"], ["58同城 · 客服岗位","https://www.58.com/"], ["青团社 · 兼职客服","https://www.qingtuanshe.com/"], ["猪八戒网 · 客服外包","https://www.zbj.com/"]],
+  "reviewer":[["BOSS直聘 · 搜“内容审核 / 数据质检”","https://www.zhipin.com/"], ["58同城 · 审核岗","https://www.58.com/"], ["青团社 · 审核兼职","https://www.qingtuanshe.com/"]],
+  "translate":[["猪八戒网 · 翻译类目","https://www.zbj.com/"], ["一品威客 · 翻译需求","https://www.epwk.com/"], ["Gengo · 海外译员注册","https://gengo.com/"], ["Fiverr · 翻译 gig","https://www.fiverr.com/"]],
+  "ai-write":[["闲鱼 · 代写服务","https://www.goofish.com/"], ["猪八戒网 · 文案类目","https://www.zbj.com/"], ["一品威客 · 文案外包","https://www.epwk.com/"]],
+  "design-order":[["站酷 · 设计师接单","https://www.zcool.com.cn/"], ["特赞 · 设计需求匹配","https://www.tezign.com/"], ["猪八戒网 · 设计类目","https://www.zbj.com/"], ["闲鱼 · 修图设计","https://www.goofish.com/"]],
+  "video-edit":[["新片场 · 剪辑与后期","https://www.xinpianchang.com/"], ["猪八戒网 · 视频制作","https://www.zbj.com/"], ["闲鱼 · 短视频剪辑","https://www.goofish.com/"]],
+  "ppt-order":[["猪八戒网 · PPT 类目","https://www.zbj.com/"], ["一品威客 · 演示文稿","https://www.epwk.com/"], ["闲鱼 · PPT 代做","https://www.goofish.com/"]],
+  "resume":[["闲鱼 · 简历优化","https://www.goofish.com/"], ["猪八戒网 · 简历类目","https://www.zbj.com/"], ["一品威客 · 文书服务","https://www.epwk.com/"]],
+  "va":[["Fiverr · Virtual Assistant","https://www.fiverr.com/"], ["Upwork · Admin Support","https://www.upwork.com/"], ["猪八戒网 · 远程助理","https://www.zbj.com/"]],
+  "overseas-order":[["Fiverr · 全品类 gig","https://www.fiverr.com/"], ["Upwork · 项目制接单","https://www.upwork.com/"], ["猪八戒网 · 跨境服务类目","https://www.zbj.com/"]],
+  "ai-drama-order":[["新片场 · 短剧与后期","https://www.xinpianchang.com/"], ["猪八戒网 · 视频制作","https://www.zbj.com/"], ["闲鱼 · AI 漫剧代做","https://www.goofish.com/"]],
+  "main-image":[["站酷 · 电商视觉接单","https://www.zcool.com.cn/"], ["特赞 · 品牌设计需求","https://www.tezign.com/"], ["猪八戒网 · 主图设计","https://www.zbj.com/"], ["闲鱼 · 主图精修","https://www.goofish.com/"]],
+  "detail-page":[["站酷 · 详情页设计","https://www.zcool.com.cn/"], ["特赞 · 电商设计","https://www.tezign.com/"], ["猪八戒网 · 详情页","https://www.zbj.com/"]],
+  "shop-decor":[["猪八戒网 · 店铺装修","https://www.zbj.com/"], ["一品威客 · 店铺设计","https://www.epwk.com/"], ["特赞 · 品牌视觉","https://www.tezign.com/"]],
+  "logo-avatar":[["站酷 · Logo 设计","https://www.zcool.com.cn/"], ["特赞 · 品牌识别","https://www.tezign.com/"], ["闲鱼 · Logo 头像","https://www.goofish.com/"]],
+  "ai-product-image":[["站酷 · AI 商图接单","https://www.zcool.com.cn/"], ["特赞 · 商品视觉","https://www.tezign.com/"], ["猪八戒网 · 商图精修","https://www.zbj.com/"]],
+  "product-video":[["新片场 · 产品视频","https://www.xinpianchang.com/"], ["猪八戒网 · 商品短视频","https://www.zbj.com/"], ["闲鱼 · 商品视频","https://www.goofish.com/"]]
+};
+
+const VOICE = {
+  part:"先用碎片时间试，别一上来就辞职。这一档赚的是零花钱，练的是判断力——分清哪个项目是干活挣钱、哪个是拿你当工具。",
+  free:"接单拼的不是手速，是「客户一眼看懂你交付什么」。先把服务标题写清楚，再谈价格。",
+  create:"前三十篇内容不用盯数据，先看自己能不能坚持发完。内容这门生意，熬得住才有复利。",
+  cross:"跨境的门槛不在选品，在保证金、账期和合规。现金流算不清，就别上。",
+  dom:"国内电商拼两件事：供应链和视觉。同一件货，主图差一点，流量成本能差一倍。",
+  vis:"美工最容易被替代的是「改图」，最难被替代的是「知道为什么这么改」。往卖点策划上走，别停在修图。"
+};
+
+const ITEMS = [
+
+/* ============ 01 网络兼职 ============ */
+{id:"data-label",cat:"part",title:"AI 数据标注 / 众包任务",badge:"零门槛",blv:"zero",
+ intro:"给图片画框、给语音转文字、给文本打标签。按件结算，是当前最容易上手的 AI 产业链末端工作。",
+ cost:"0 元",cycle:"1–3 天",income:"500–3000 元/月",
+ steps:[
+  ["认准有资质的平台","选平台先看工商主体、是否有公开的培训与考核流程，以及结算周期（周结 / 月结）。官方或大厂外包项目通常走企业主体签约。"],
+  ["先过培训与考核","多数标注平台要求完成入门考核才能进任务池，考核内容是标注规范，不是让你买课。"],
+  ["挑高单价品类","图像框选、3D 点云、多模态对话质检的单价明显高于纯文本分类，学会一种就能长期接。"],
+  ["按“时薪”筛任务","进场先算时薪：单件价格 ÷ 平均耗时。低于 15 元/小时的任务不值得长期做。"],
+  ["积累质检岗","做熟之后转质检、验收、带小队，单价和稳定性都会提升一个档。"]
+ ],
+ tips:["标注是“熟练工种”，前两周慢、之后提速，收入曲线靠熟练度而不是运气。","同时挂 2–3 个平台，避免单一平台断供。","方言、小语种、医疗/法律等专业语料单价更高，是差异化方向。","只在平台官网注册：任何“代招”“包过考核”“内部任务群”都是引流，百度众测官网自己就在公告里声明不引导下载 App、不收任何费用。"],
+ tools:["标注平台官方客户端","多显示器 / 快捷键工具","任务计时表（自建 Excel）"],
+ linksTitle:"可接单入口（只在这些官网注册）",
+ links:[
+  ["百度众测 · 众包任务平台（官网自带反诈声明）","https://zhongce.baidu.com/"],
+  ["腾讯搜活帮 · 在线任务平台（官方注册）","https://soho.qq.com/home"],
+  ["龙猫数据 · 任务平台 / 标注员合作入口","https://www.longmaosoft.com/"],
+  ["猪八戒网 · 数据录入与整理类外包","https://www.zbj.com/"]
+ ],
+ avoid:["任何“交培训费 / 押金 / 保证金才能接单”的标注项目，一律不碰。","要求你先垫付“任务本金”的，是刷单变种。"],
+ risk:"以平台真实规则为准，收入随时长与品类浮动，不代表承诺收益。"},
+
+{id:"transcribe",cat:"part",title:"语音转写 / 字幕听打",badge:"零门槛",blv:"zero",
+ intro:"把会议录音、访谈、课程音频整理成文字稿或带时间轴字幕。AI 先出初稿、人工校对，效率比纯人工高很多。",
+ cost:"0 元",cycle:"3–7 天",income:"800–4000 元/月",
+ steps:[
+  ["建立工具链","用语音识别工具出初稿（准确率 90% 以上），再用播放器逐句校对，重点改人名、术语、数字。"],
+  ["按分钟定价","行业常见报价随音频质量波动较大，关键是把“含时间轴 / 不含时间轴”“是否含专业术语校对”写进报价单。"],
+  ["先做小样","接单前给客户 1 分钟样稿，确认格式、标点风格、是否需要打轴，避免返工。"],
+  ["做垂直领域","医疗、法律、财经会议的转写单价高，但需要术语库，一旦建立就是壁垒。"]
+ ],
+ tips:["用双倍速 + 快捷键校对，效率能翻一倍。","沉淀自己的“术语表”，长期做同一行业会越来越快。"],
+ tools:["语音识别工具","Aegisub / 剪映（打轴）","术语表"],
+ linksTitle:"可接单入口（在这些平台注册接单）",
+ links:[
+  ["讯飞听见 · 在线转写与字幕工具（交付主力）","https://www.iflyrec.com/"],
+  ["猪八戒网 · 文案与字幕类目","https://www.zbj.com/"],
+  ["一品威客 · 文案 / 影音外包需求","https://www.epwk.com/"],
+  ["新片场 · 影视后期与字幕项目","https://www.xinpianchang.com/"]
+ ],
+ avoid:["录音涉及隐私与商业机密时，先确认授权，不要把原始音频上传到不明工具。"],
+ risk:"收入取决于接单量与单价，淡旺季差异明显。"},
+
+{id:"survey",cat:"part",title:"问卷调研 / 用户访谈",badge:"零门槛",blv:"zero",
+ intro:"参与市场调研公司的付费问卷、焦点小组或一对一访谈，单次报酬从几元到几百元不等。",
+ cost:"0 元",cycle:"当天",income:"200–1500 元/月",
+ steps:[
+  ["注册正规调研社区","优先选择有明确公司主体、有隐私政策的调研机构。"],
+  ["完善个人档案","年龄、职业、消费习惯填得越完整，匹配到的高价问卷越多。"],
+  ["抢长问卷","5 分钟以内的小问卷报酬极低；30 分钟以上的深度问卷和线上访谈单次报酬明显更高。"],
+  ["申请焦点小组","线下/线上座谈会单次报酬最高，通常按城市与人群筛选。"]
+ ],
+ tips:["这类收入是“零花钱级”，不要指望替代主业。","同一设备不要注册多个账号，容易被风控清退。"],
+ tools:["调研平台账号","日历提醒（抢新问卷）"],
+ links:[],
+ avoid:["问卷平台不会向你收取任何“会员费”“优先匹配费”。","凡是要你先下单、先充值再返现的“调研”，是刷单。"],
+ risk:"单量有限，收入天花板低，更适合当作碎片时间补充。"},
+
+{id:"micro-task",cat:"part",title:"微任务 / 悬赏任务平台",badge:"零门槛",blv:"zero",
+ intro:"App 试玩、内容审核众包、图片收集、门店信息核实等按条结算的小任务。",
+ cost:"0 元",cycle:"当天",income:"300–2000 元/月",
+ steps:[
+  ["选“甲方直发”平台","有企业主体、任务说明清晰、结算记录可查的平台优先。"],
+  ["读清结算规则","看清楚是“提交即结算”还是“验收后结算”，验收周期多长。"],
+  ["批量做同类任务","同一类任务做熟后速度提升明显，别频繁换类型。"],
+  ["记录工时","算清时薪，低于 15 元/小时就换平台。"]
+ ],
+ tips:["任务是“体力型”收入，适合通勤、午休等碎片时间。","把常用话术、截图模板准备好，能省大量时间。"],
+ tools:["任务平台 App","截图/录屏工具"],
+ links:[],
+ avoid:["“下载 App 先充值做任务、做满返现”是典型刷单盘。","要求提供身份证正反面 + 银行卡 + 短信验证码的，直接判定为诈骗。"],
+ risk:"平台质量差异极大，需自行核验主体资质。"},
+
+{id:"remote-cs",cat:"part",title:"远程电商客服 / 在线接待",badge:"有门槛",blv:"mid",
+ intro:"为店铺做售前咨询、售后处理、订单跟进。多数按班次排班，收入稳定，是被低估的远程岗。",
+ cost:"0 元",cycle:"3–7 天",income:"2500–5000 元/月",
+ steps:[
+  ["熟悉平台后台","先在千牛、拼多多商家后台、抖店后台熟悉订单、退款、物流三大模块。"],
+  ["准备话术库","把 20 个高频问题写成标准答复，响应速度直接决定考核分。"],
+  ["从兼职班次切入","晚班、大促临时客服缺口最大，最容易先进场。"],
+  ["转向“客服主管 / 售后专员”","能处理纠纷、能带班的人，单价会明显高于普通接待。"]
+ ],
+ tips:["响应时长、满意度、退款处理时效是三大考核指标，入职先问清权重。","远程客服常见“底薪 + 绩效”，问清绩效口径再签。"],
+ tools:["千牛 / 拼多多商家版 / 抖店客服","共享话术文档"],
+ linksTitle:"可接单入口（搜岗位 / 接外包）",
+ links:[
+  ["BOSS直聘 · 搜“远程客服 / 在线客服”","https://www.zhipin.com/"],
+  ["58同城 · 客服类岗位（含远程）","https://www.58.com/"],
+  ["青团社 · 兼职客服（学生 / 宝妈友好）","https://www.qingtuanshe.com/"],
+  ["猪八戒网 · 客服外包与店铺托管","https://www.zbj.com/"]
+ ],
+ avoid:["要你先交“培训费 / 押金 / 保证金”的客服招聘，直接放弃。","“招转培”（打着招聘名义卖课）是警方重点打击的套路。"],
+ risk:"排班制、需要固定在线时段，不适合完全自由安排时间的人。"},
+
+{id:"reviewer",cat:"part",title:"内容审核 / 数据质检",badge:"有门槛",blv:"mid",
+ intro:"按规则审核图文、短视频、直播内容是否违规，或对标注结果做质检。属于稳定排班的远程岗位。",
+ cost:"0 元",cycle:"1–2 周",income:"3000–6000 元/月",
+ steps:[
+  ["背规则","审核岗的核心是规则熟练度：违规类型、判定边界、申诉流程。"],
+  ["接受排班","多数审核岗是 8 小时排班制，含夜班补贴。"],
+  ["提升准确率","审核有“误判率”考核，准确率稳定后可以申请质检、培训岗。"],
+  ["转向 AI 训练师","有审核/质检经验的人转 AI 数据训练、提示词评估很顺。"]
+ ],
+ tips:["这是“稳定岗”而不是“暴富岗”，适合需要固定收入的过渡期。","长期看屏幕，注意用眼与作息。"],
+ tools:["审核后台","规则手册"],
+ links:[],
+ avoid:["正规审核岗不会让员工先买设备或交押金。"],
+ risk:"部分岗位存在心理压力（需长时间接触违规内容）。"},
+
+{id:"translate",cat:"part",title:"翻译 / 校对（AI 辅助）",badge:"有门槛",blv:"mid",
+ intro:"用 AI 出初译 + 人工精修，承接电商 listing、说明书、字幕、论文润色等翻译与校对需求。",
+ cost:"0 元",cycle:"1–2 周",income:"1500–6000 元/月",
+ steps:[
+  ["定语言对与领域","英语 + 一个垂直领域（3C、机械、美妆）比“什么都能翻”更容易接单。"],
+  ["建立术语库","同一客户的术语一致，是复购的关键。"],
+  ["用 AI 打底再精修","AI 初译 + 人工校对，效率提升数倍，但必须逐句核对数字、法规、型号。"],
+  ["对接跨境卖家","跨境 listing 本地化是长期刚需，比零散论文单更稳定。"]
+ ],
+ tips:["报价按“千字”或“按件”，务必写清是否含排版与术语库维护。","机翻不改直接交付，会迅速毁掉口碑。"],
+ tools:["Trados / memoQ","AI 翻译工具","术语库"],
+ links:[["猪八戒网 · 翻译类目","https://www.zbj.com"]],
+ avoid:["涉及证件、法律文书的翻译，需确认资质要求，不要超范围承接。"],
+ risk:"低价机翻冲击明显，必须有垂直领域才能守住单价。"},
+
+/* ============ 02 技能接单 ============ */
+{id:"ai-write",cat:"free",title:"AI 代写 / 文案代做",badge:"零门槛",blv:"zero",
+ intro:"工作总结、演讲稿、小红书文案、商品卖点、简历自我评价——用 AI 出稿 + 人工调优，是当下订单量最大的接单品类之一。",
+ cost:"0 元",cycle:"3–7 天",income:"1000–8000 元/月",
+ steps:[
+  ["锁定 1–2 个场景","不要什么都接。选你最熟的场景（比如“职场总结”或“电商详情页文案”），把提示词模板打磨到一贴就出稿。"],
+  ["做出可展示的作品","准备 3 个改前/改后对比案例，截图就是你的作品集。"],
+  ["在闲鱼挂服务","标题写清“交付物 + 交付时间 + 价格”，比如“工作总结代写｜当天出稿｜含3次修改”。"],
+  ["小红书做获客","发“我帮 100 个人改过工作总结”这类笔记，评论区引导私信，转化比闲鱼更稳。"],
+  ["做复购与加价项","加急、PPT 排版、多版本改写都是加价项，客单价能翻倍。"]
+ ],
+ tips:["人工修改 20% 以上，去掉 AI 味，是复购的核心。","定价别卷到 9.9，低价单客户最难伺候。","建立自己的“行业词库”，写不同行业会更像内行。"],
+ tools:["AI 对话大模型","闲鱼 / 小红书","飞书文档（交付排版）"],
+ links:[["闲鱼（技能服务）","https://www.goofish.com"],["小红书","https://www.xiaohongshu.com"]],
+ avoid:["论文代写、代考、虚假证明类需求一律不接，涉法律与学术风险。","不要承诺“包过”“必爆”，避免纠纷。"],
+ risk:"同质化竞争激烈，靠场景垂直度和交付质量拉开差距。"},
+
+{id:"design-order",cat:"free",title:"电商设计 / 修图接单",badge:"有门槛",blv:"mid",
+ intro:"主图、详情页、Banner、活动海报。中小卖家长期缺美工，按件付费、可远程，是最适合美工转型的接单方向。",
+ cost:"0–500 元",cycle:"1–2 周",income:"3000–15000 元/月",
+ steps:[
+  ["整理作品集","挑 8–12 张最能打的图（主图 + 详情页 + 活动页），按类目分组。"],
+  ["定套餐报价","常见组合：主图 5 张 / 详情页 1 套 / 活动海报 1 张，打包价更好卖。"],
+  ["在闲鱼与小红书双线获客","闲鱼吃搜索流量，小红书吃内容流量，两个都挂。"],
+  ["建立改稿规则","写清“含 2 次修改，超出按次收费”，这是保住利润的关键。"],
+  ["转长期月包","服务 3–5 个稳定客户，做“月度视觉外包”，收入比散单稳定得多。"]
+ ],
+ tips:["按类目做模板库，出图速度是核心竞争力。","交付时附“尺寸规范表”，减少来回沟通。","大促前 1 个月是接单高峰，提前排期。"],
+ tools:["Photoshop","Illustrator","Figma","AI 图像工具（辅助出场景图）"],
+ links:[["闲鱼（技能服务）","https://www.goofish.com"],["猪八戒网","https://www.zbj.com"],["站酷（作品展示）","https://www.zcool.com.cn"]],
+ avoid:["不要接“先做几版看看”的无偿比稿，除非是明确付费试稿。","素材版权要自查，商用字体与图库必须授权。"],
+ risk:"价格战明显，靠类目专精（如母婴、家居）和交付速度突围。"},
+
+{id:"video-edit",cat:"free",title:"短视频剪辑接单",badge:"有门槛",blv:"mid",
+ intro:"口播切片、带货混剪、课程精剪、直播回放剪辑。需求量大、复购强，是当下最缺人的技能岗之一。",
+ cost:"0–1000 元",cycle:"1–3 周",income:"3000–12000 元/月",
+ steps:[
+  ["定剪辑类型","口播切片（最快上手）→ 带货混剪 → 剧情/广告片（单价最高）。先从口播切入。"],
+  ["做 3 条样片","用公开素材剪 3 条不同风格的样片，作为接单作品。"],
+  ["按“条”报价","报价写清：时长、字幕、包装、改稿次数、交付格式。"],
+  ["接批量单","达人和商家要的是“日更”，一条 30–80 元的批量单比高价单条更稳。"],
+  ["升级为“代运营”","剪辑 + 选题 + 发布打包，月费制，收入结构更健康。"]
+ ],
+ tips:["字幕、封面、前 3 秒是完播率的命门。","建自己的音效/花字/转场素材库，能省一半时间。","交付用网盘 + 命名规范，减少扯皮。"],
+ tools:["剪映专业版","Premiere / Final Cut","达芬奇（调色）"],
+ links:[["闲鱼（技能服务）","https://www.goofish.com"],["抖音创作者学院","https://creator.douyin.com"]],
+ avoid:["影视二创涉及版权，商用需谨慎。","不要接“先剪 10 条看效果再谈钱”的单。"],
+ risk:"单价随供给增加而下降，需要靠类型升级维持收入。"},
+
+{id:"ppt-order",cat:"free",title:"PPT / 表格 / 文档代做",badge:"零门槛",blv:"zero",
+ intro:"述职报告、商业计划书、路演 BP、数据看板。单价从几十到几千不等，是“会用工具就能接”的高性价比品类。",
+ cost:"0 元",cycle:"3–7 天",income:"1500–10000 元/月",
+ steps:[
+  ["定 2 个主打类型","述职汇报（量大）+ 商业计划书（价高），两种话术完全不同。"],
+  ["准备模板库","沉淀 10 套可复用版式，出稿速度决定接单上限。"],
+  ["按页报价","写清“每页价格 + 含几次修改 + 是否含配图”。"],
+  ["做“加急溢价”","24 小时交付通常可以加价 30%–50%。"],
+  ["转向企业客户","一家公司往往有季度汇报、年度总结的持续需求。"],
+  ],
+ tips:["交付前做一次全屏放映检查，错位是最常见的差评来源。","给客户 2 个风格方案，比反复改更省时间。"],
+ tools:["PowerPoint / Keynote","WPS","Canva","Excel / 飞书多维表格"],
+ links:[["闲鱼（技能服务）","https://www.goofish.com"],["猪八戒网","https://www.zbj.com"]],
+ avoid:["涉及上市公司未公开信息的材料，注意保密义务。"],
+ risk:"AI 生成 PPT 正在压缩低端市场，需要往“商业逻辑梳理”上升级。"},
+
+{id:"resume",cat:"free",title:"简历优化 / 面试辅导",badge:"有门槛",blv:"mid",
+ intro:"帮求职者改简历、做岗位匹配、模拟面试。客单价高、复购低但转介绍强，适合有 HR 或行业经验的人。",
+ cost:"0 元",cycle:"1–2 周",income:"2000–10000 元/月",
+ steps:[
+  ["锁定行业","先做 1–2 个行业（如互联网运营、外贸业务），做深比做全更值钱。"],
+  ["产品化","分档：简历精修 / 简历 + 求职信 / 全流程陪跑（含模拟面试）。"],
+  ["小红书获客","发“我帮 200 个应届生改简历”的案例笔记，评论区引导私信。"],
+  ["做交付标准","48 小时交付、含 1 次语音沟通、含 1 轮修改，写进商品说明。"]
+ ],
+ tips:["结果导向：把“负责什么”改成“做成了什么，量化多少”。","面试辅导按小时计费更划算。"],
+ tools:["飞书文档","腾讯会议","AI 助手（初稿）"],
+ links:[["小红书","https://www.xiaohongshu.com"],["闲鱼（技能服务）","https://www.goofish.com"]],
+ avoid:["不承诺“包拿 offer”，避免退款纠纷。"],
+ risk:"强依赖个人行业背书，无相关经验者起步较慢。"},
+
+{id:"va",cat:"free",title:"虚拟助理 / 远程兼职岗",badge:"有门槛",blv:"mid",
+ intro:"帮创业者和小团队处理排期、客服、报销、资料整理、社群维护。按月/按周合作，比散单稳定。",
+ cost:"0 元",cycle:"1–2 周",income:"3000–8000 元/月",
+ steps:[
+  ["明确服务清单","会议安排、邮件处理、数据录入、社群运营、简单财务整理——列清做什么、不做什么。"],
+  ["按时段报价","常见为“每周 10 小时”或“半月包”，比按小时更容易成交。"],
+  ["去远程社区找岗","远程工作社区、外包平台、创业社群是主要来源。"],
+  ["做“专属技能 + 助理”","比如“会剪辑的助理”“会做表的助理”，溢价明显。"]
+ ],
+ tips:["响应速度就是你的产品。","用共享文档做工作日志，客户续费意愿更高。"],
+ tools:["飞书 / Notion","日历与待办工具","腾讯会议"],
+ links:[["电鸭社区（远程工作）","https://eleduck.com"],["猪八戒网","https://www.zbj.com"]],
+ avoid:["涉及公司账户、支付密码的权限要谨慎，尽量只做执行不做资金操作。"],
+ risk:"边界容易模糊，务必前期写清服务范围与响应时段。"},
+
+{id:"overseas-order",cat:"free",title:"海外接单（Upwork / Fiverr）",badge:"有门槛",blv:"high",
+ intro:"把技能卖给海外客户，单价普遍高 2–5 倍，但需要基础英文沟通和收款通道。",
+ cost:"0–200 元",cycle:"2–6 周",income:"3000–30000 元/月",
+ steps:[
+  ["选一个能标准化的服务","Fiverr 适合“打包成商品”的服务（Logo、剪辑、爬虫脚本）；Upwork 适合按项目投标。"],
+  ["准备英文作品集与 Gig 页","标题、封面、FAQ、交付物清单要像商品详情页一样写。"],
+  ["先拿 5 单评价","前期可以略微低价冲评价，之后逐步提价。"],
+  ["打通收款","准备支持提现的收款账户，注意平台抽成（Fiverr 固定 20%，Upwork 按合同 0–15%）。"],
+  ["做回头客","海外客户复购与转介绍是主要收入来源。"]
+ ],
+ tips:["时区差是优势：别人睡觉时你在交付。","合同里写清里程碑与修改次数。"],
+ tools:["Upwork","Fiverr","Figma / Adobe","PayPal / 收款账户"],
+ links:[["Upwork","https://www.upwork.com"],["Fiverr","https://www.fiverr.com"]],
+ avoid:["不要脱离平台私下交易，容易钱货两空。","平台外索要账号密码的“客户”多为诈骗。"],
+ risk:"语言与时差是硬门槛；平台规则变动会直接影响曝光。"},
+
+{id:"ai-drama-order",cat:"free",title:"AI 漫剧 / 短剧代做",badge:"有门槛",blv:"high",
+ intro:"用 AI 生成分镜、角色、配音，交付 1–3 分钟的漫剧或短剧成片。2026 年订单增速最快的品类之一。",
+ cost:"100–1000 元（算力）",cycle:"2–4 周",income:"3000–20000 元/月",
+ steps:[
+  ["打通一条完整链路","剧本 → 分镜 → 角色一致性 → 图生视频 → 配音 → 字幕 → 剪辑，先做出一条 60 秒成片。"],
+  ["固定角色一致性方案","用参考图 + 固定提示词 + 固定模型参数，避免“每帧换脸”。"],
+  ["做垂直题材","国风、亲子、科普、职场，选一个题材连续做，风格稳定才好卖。"],
+  ["按“分钟”或“集”报价","写清分辨率、是否含配音字幕、修改次数。"],
+  ["同步做自有账号","接单之外发自己的号，形成“作品即广告”。"]
+ ],
+ tips:["成片质量取决于剧本与剪辑节奏，不是模型参数。","配音与音效决定“像不像成片”，别省这一步。"],
+ tools:["AI 图像生成","图生视频工具","AI 配音","剪映 / Premiere"],
+ links:[["抖音创作者学院","https://creator.douyin.com"],["闲鱼（技能服务）","https://www.goofish.com"]],
+ avoid:["不要用真人明星肖像做商业成片，涉肖像权。","警惕“AI 短剧培训包就业”的卖课套路，法院已有欺诈判例。"],
+ risk:"算力成本前置，需先跑通再批量生产。"},
+
+/* ============ 03 网创 · 流量变现 ============ */
+{id:"xhs-account",cat:"create",title:"小红书图文起号",badge:"零门槛",blv:"zero",
+ intro:"用“封面 + 干货笔记”做垂直账号，靠蒲公英商单、店铺带货、私域转化变现。图文成本最低，是最适合新手的起号平台。",
+ cost:"0 元",cycle:"1–3 个月",income:"0–20000 元/月（波动极大）",
+ steps:[
+  ["选一个能持续产出的赛道","美妆穿搭、家居、母婴、职场、学习、探店、AI 工具。判断标准：你能连写 50 篇不重复。"],
+  ["先做 30 篇“工具型”笔记","清单、对比、避坑、模板，这类内容搜索寿命长，比情绪内容更容易起量。"],
+  ["把封面当产品做","统一版式 + 4–8 字大标题，封面决定点击率，点击率决定推流。"],
+  ["开通专业号与店铺","有货就挂商品，没货就先做商单（需满足粉丝门槛）。"],
+  ["做私域承接","评论区、群聊、主页引导，把公域流量沉淀下来。"]
+ ],
+ tips:["前 30 篇不要看数据，先把“发布节奏”跑通。","爆过的选题可以换角度重做 3 次，这是最稳的涨粉方式。","笔记就是作品集，接单、带货都靠它背书。"],
+ tools:["小红书 App","稿定 / Canva（封面）","新红/千瓜（选题参考）"],
+ links:[["小红书","https://www.xiaohongshu.com"],["小红书商家课堂","https://school.xiaohongshu.com"]],
+ avoid:["不要搬运他人图片和文案，平台判重会直接影响推流。","医疗、金融、教育等类目的内容有资质门槛，不要碰红线。"],
+ risk:"起号成功率不高，前 3 个月大概率没有收入，需要用“能否坚持 100 篇”来评估自己。"},
+
+{id:"gzh",cat:"create",title:"公众号流量主 / 内容号",badge:"零门槛",blv:"zero",
+ intro:"做垂直内容号，靠流量主广告、软文、带货、付费专栏变现。微信生态的长尾搜索流量仍在，适合做“深度内容”。",
+ cost:"0 元",cycle:"2–6 个月",income:"0–15000 元/月",
+ steps:[
+  ["注册订阅号并定位","一个号只讲一件事：职场、育儿、副业、本地生活。"],
+  ["先过流量主门槛","达到平台要求的粉丝数后开通流量主，广告收入按曝光与点击结算。"],
+  ["做“搜索型”选题","“XX 怎么办”“XX 多少钱”“XX 流程”这类题目有长期搜索流量。"],
+  ["做矩阵与互推","同一选题拆成多篇，或与同量级号互推。"],
+  ["叠加变现","软文报价、带货分佣、付费社群，三层叠加比只靠广告高得多。"]
+ ],
+ tips:["标题决定打开率，正文决定转发率，两者要分开打磨。","把老文章做成合集，是低成本的内容复用。"],
+ tools:["微信公众平台","秀米 / 135 编辑器","AI 助手（选题与初稿）"],
+ links:[["微信公众平台","https://mp.weixin.qq.com"]],
+ avoid:["不要做“标题党 + 洗稿”，会被判违规甚至封号。","诱导分享、诱导关注是明确的违规行为。"],
+ risk:"纯广告收入单价低，必须叠加其他变现方式。"},
+
+{id:"channels-sell",cat:"create",title:"视频号带货（图书 / 养生 / 家居）",badge:"零门槛",blv:"zero",
+ intro:"不露脸、用 AI 或素材混剪批量产出短视频，挂车卖低决策成本商品。视频号的中老年用户对图书、养生、家居品接受度高。",
+ cost:"100 元起（保证金）",cycle:"1–2 个月",income:"0–10000 元/月",
+ steps:[
+  ["开通带货权限","按平台要求缴纳保证金、完成实名与权限申请。"],
+  ["选“低决策成本”品类","图书、养生食材、日用家居——不需要教育用户就能下单。"],
+  ["对标爆款做二创","找近期高播放视频，换素材、换叙述、换开头重做，用数量换概率。"],
+  ["固定更新节奏","每天 3–5 条，连续 7 天以上再判断方向。"],
+  ["爆款后 24 小时内跟进","出单视频立刻做同题材续集 + 投流放大。"]
+ ],
+ tips:["前 2 周收入可能只有几百元，先跑通链路再谈放大。","封面与开头 2 秒决定完播，别把重点放在结尾。"],
+ tools:["视频号助手","剪映","AI 配音"],
+ links:[["视频号助手","https://channels.weixin.qq.com"]],
+ avoid:["图书、保健类内容有广告法与平台合规要求，不要做功效承诺。","不要搬运他人完整视频，会被判侵权限流。"],
+ risk:"平台对搬运与低质内容打击趋严，长期需要原创能力。"},
+
+{id:"douyin-sell",cat:"create",title:"抖音短视频带货 / 达人分销",badge:"有门槛",blv:"mid",
+ intro:"不囤货，从精选联盟选品，靠短视频或直播挂车赚佣金。核心是选品 + 内容，而不是资金。",
+ cost:"0–500 元（样品）",cycle:"1–2 个月",income:"0–20000 元/月",
+ steps:[
+  ["开通商品分享权限","满足实名与粉丝门槛后开通橱窗/带货权限。"],
+  ["在精选联盟选品","看佣金率、近 30 天销量、评价分，优先选“已验证能卖”的品。"],
+  ["做“场景化”短视频","3 秒抓住痛点 → 演示 → 价格锚点 → 引导下单。"],
+  ["小预算测品","同一品拍 5 条不同开头，跑出数据最好的一条再加投。"],
+  ["做达人分销或自播","纯佣金带货稳、直播上限高，按自己能力选。"]
+ ],
+ tips:["选品占成败 70%，内容只占 30%。","评价分低的品不要碰，退货会吃掉佣金。"],
+ tools:["抖音 App","精选联盟","巨量千川（投流）"],
+ links:[["抖音电商学习中心","https://school.jinritemai.com"],["精选联盟（百应）","https://buyin.jinritemai.com"],["巨量学","https://school.oceanengine.com"]],
+ avoid:["不要相信“代开带货权限”“包上热门”的服务，基本都是骗局。","保健品、医疗器械等类目资质要求严格。"],
+ risk:"流量波动大，投流容易亏钱，建议先用自然流量跑通再投。"},
+
+{id:"ai-course",cat:"create",title:"AI 工具教程 / 模板售卖",badge:"有门槛",blv:"mid",
+ intro:"把 AI 用法做成教程、提示词包、模板，9.9–99 元单价，靠量取胜。闲鱼上有 9.9 元教程半年卖出 1.7 万份的案例。",
+ cost:"0 元",cycle:"2–4 周",income:"1000–20000 元/月",
+ steps:[
+  ["选一个“具体的痛点”","不是“AI 入门”，而是“用 AI 做拼多多主图”“用 AI 写周报”，越具体越好卖。"],
+  ["做出可交付的成品","PDF 手册 + 提示词模板 + 操作录屏，三件套是标准配置。"],
+  ["定价分层","9.9 元引流版、39 元完整版、199 元含答疑，用低价版拉量、高价版赚钱。"],
+  ["多平台上架","闲鱼、小红书、知识星球、公众号，同内容多处分发。"],
+  ["做更新与社群","AI 工具月月变，能持续更新的人才收得到复购。"]
+ ],
+ tips:["教程必须“跟着做就能出结果”，否则差评会毁掉链接。","录屏比文字更有说服力。"],
+ tools:["AI 工具","录屏软件","飞书文档 / PDF 排版"],
+ links:[["闲鱼","https://www.goofish.com"],["小红书","https://www.xiaohongshu.com"]],
+ avoid:["不要直接搬运他人付费课程转卖，侵权且会被投诉下架。","不要承诺“学完月入过万”，这是虚假宣传。"],
+ risk:"信息差红利期短，需要持续更新内容。"},
+
+{id:"knowledge-pay",cat:"create",title:"知识付费 / 训练营",badge:"高门槛",blv:"high",
+ intro:"把一门可验证结果的技能做成课程或 21 天训练营，客单价从几百到几千，是最典型的高客单网创模式。",
+ cost:"0–2000 元",cycle:"1–3 个月",income:"3000–50000 元/月",
+ steps:[
+  ["先有结果再卖课","自己先做出可展示的成果（账号、店铺、作品），这是转化的前提。"],
+  ["做“小课”验证需求","先卖 99 元的小课或 1 期低价训练营，看报名与完课率。"],
+  ["设计交付结构","直播 + 作业 + 点评 + 答疑，完课率决定口碑。"],
+  ["用内容获客","免费内容负责信任，付费产品负责变现，别指望陌生人直接买高价课。"],
+  ["做复购与进阶","初阶 → 进阶 → 陪跑，形成产品阶梯。"]
+ ],
+ tips:["能交付“结果”的课才好卖，纯理论课复购极低。","限量招生能提高交付质量与稀缺感。"],
+ tools:["小鹅通 / 知识星球","腾讯会议","飞书（作业管理）"],
+ links:[["微信公众平台","https://mp.weixin.qq.com"],["小红书","https://www.xiaohongshu.com"]],
+ avoid:["“包就业 / 包赚回学费 / 全额退款”类承诺极易构成虚假宣传，已有机构被判欺诈。","不要用分期贷卖课，风险极高。"],
+ risk:"口碑风险大，交付不到位会引发集中投诉。"},
+
+{id:"virtual-goods",cat:"create",title:"虚拟资料 / 模板店",badge:"零门槛",blv:"zero",
+ intro:"卖 PPT 模板、简历模板、表格模板、学科资料、AI 提示词包。一次生产、无限复制，边际成本接近于零。",
+ cost:"0–200 元",cycle:"1–4 周",income:"1000–15000 元/月",
+ steps:[
+  ["找“供给稀缺 + 需求明确”的细分","比如“小四门磨耳朵音频”“幼儿园环创素材”“外贸报价单模板”。"],
+  ["做产品化交付","统一命名、统一封面、统一说明页，看起来像个正经商品。"],
+  ["在多平台铺开","闲鱼、小红书店铺、淘宝、知识星球同步上架。"],
+  ["用低价爆款引流","9.9 元单品拉销量，再推 39–99 元合集。"],
+  ["做版本更新","按学期、按季度更新，形成复购。"]
+ ],
+ tips:["细分越窄，竞争越小，转化越高。","封面与详情页就是你的美工能力展示。"],
+ tools:["Canva / 稿定","WPS / Office","闲鱼 / 小红书店铺"],
+ links:[["闲鱼","https://www.goofish.com"],["淘宝官方学习中心","https://daxue.taobao.com"]],
+ avoid:["教材、教辅、影视、软件破解类内容涉及版权，不要卖。","不要买“无版权”素材包直接商用，需核查授权。"],
+ risk:"同质化严重，需要靠细分与更新维持销量。"},
+
+{id:"private-domain",cat:"create",title:"私域社群 / 企业微信运营",badge:"高门槛",blv:"high",
+ intro:"把公域粉丝沉淀到微信/企微，用社群、团购、会员制做长期复购。是所有变现方式的“放大器”。",
+ cost:"0–1000 元",cycle:"1–3 个月",income:"2000–30000 元/月",
+ steps:[
+  ["设计“加好友的理由”","资料包、内部价、答疑群——没有理由的引流转化极低。"],
+  ["做分层","新客群、会员群、老客群分开运营，内容与优惠不同。"],
+  ["固定内容节奏","周一干货、周三团购、周五答疑，形成用户预期。"],
+  ["做复购机制","会员日、积分、老带新奖励。"],
+  ["算清 LTV","一个客户终身价值多少，决定你能花多少获客成本。"]
+ ],
+ tips:["私域的核心是“信任 + 频率”，不是天天发广告。","群人数不是资产，活跃人数才是。"],
+ tools:["企业微信","社群管理工具","小程序商城"],
+ links:[["微信公众平台","https://mp.weixin.qq.com"]],
+ avoid:["不要购买“精准客户名单”，涉及个人信息违法。","不要做多层分销、拉人头返利，涉嫌传销。"],
+ risk:"运营强度大，需要长期在线，适合有稳定货源或服务的人。"},
+
+{id:"xianyu-startup",cat:"create",title:"闲鱼轻创业",badge:"零门槛",blv:"zero",
+ intro:"二手闲置之外，闲鱼已经长成一个“轻服务 + 轻商品”的市场：技能服务、虚拟资料、代做代拍、二手倒卖都能做。",
+ cost:"0 元",cycle:"1–2 周",income:"500–10000 元/月",
+ steps:[
+  ["先把账号养起来","完善资料、绑定芝麻信用，发布 5–10 个真实闲置，建立基础权重。"],
+  ["选一个“能标准化交付”的品类","技能服务（PPT、修图、代写）或虚拟资料，比实物更轻。"],
+  ["标题写清交付物","“主图精修 5 张｜24 小时交付｜含 2 次修改”，比“专业美工”有效十倍。"],
+  ["做好评与复购","前 10 单把服务做到超预期，评价是后续流量的基础。"],
+  ["多链接测试","同一服务用不同标题/价格开 3–5 个链接，让平台帮你测出最优。"]
+ ],
+ tips:["闲鱼吃搜索流量，标题关键词比图片更重要。","避开违规词（“刷”“代考”“破解”）。"],
+ tools:["闲鱼 App","芝麻信用","共享文档（交付）"],
+ links:[["闲鱼","https://www.goofish.com"]],
+ avoid:["不要做“代拍代付”“代收货款”，极易卷入诈骗资金链。","不要卖假冒品牌商品。"],
+ risk:"平台规则变动频繁，链接可能被限流下架。"},
+
+/* ============ 04 跨境电商 ============ */
+{id:"amazon",cat:"cross",title:"亚马逊 FBA",badge:"高门槛",blv:"high",
+ intro:"全球体量最大的跨境平台，站点覆盖北美、欧洲、日本等成熟市场，配套 FBA 海外仓体系。适合有供应链、愿意中长期经营的卖家。",
+ cost:"3–10 万元起",cycle:"2–4 个月",income:"看品类，波动大",
+ steps:[
+  ["确认资质与预算","专业卖家账户按站点收取月租（约 39.99 美元/站点），销售佣金按品类约 8%–15%，以官方当期公示为准。"],
+  ["选品与合规先行","先查品类准入、认证要求（CE/FCC/UL 等）、知识产权，再谈选品。"],
+  ["做小批量测款","FBA 首批不要压太多，用小批量验证转化与退货率。"],
+  ["把 Listing 做到位","主图、A+ 页面、五点描述、关键词，是自然流量的基础。"],
+  ["广告 + 评论 + 库存周转","广告控 ACOS，评论做合规积累，库存周转率决定现金流生死。"]
+ ],
+ tips:["账号健康（绩效、ODR、侵权）比销量更重要，一次封店可能清零。","算清 FBA 仓储费、配送费、退货处理费，别只看毛利率。"],
+ tools:["卖家平台 Seller Central","选品工具","ERP（订单/库存）"],
+ links:[["Amazon Seller University（官方免费教程）","https://sell.amazon.com/learn/seller-university"],["亚马逊全球开店","https://sell.amazon.com/zh"],["卖家平台","https://sellercentral.amazon.com"]],
+ avoid:["不要买“黑科技”“刷单测评”服务，是封店主因。","不要碰侵权、仿牌、违禁品，资金会被冻结。"],
+ risk:"资金占用大、合规要求高，不适合零预算新手。"},
+
+{id:"tiktok-shop",cat:"cross",title:"TikTok Shop 跨境店",badge:"中门槛",blv:"mid",
+ intro:"内容电商，靠短视频种草与直播带货拉动订单。2026 年起个体户执照也可申请入驻，是新手试水跨境最快的入口之一。",
+ cost:"约 90 美元/店保证金（可申请豁免）",cycle:"1–2 个月",income:"看内容能力，波动大",
+ steps:[
+  ["准备入驻材料","营业执照注册满 14 个自然日、法人身份证有效期 6 个月以上，审核通过通常 3–5 个工作日下店。"],
+  ["选站点","东南亚（马来、泰国、越南、菲律宾、新加坡）门槛低、起量快；欧美流量大但退货与合规成本高。"],
+  ["先用跨境直邮","跨境直邮 6–10 天，先不压货；某 SKU 稳定出单 30 天后再转边境仓/海外仓。"],
+  ["做内容或找达人","自己拍短视频，或在联盟设佣金让达人带货，按成交付佣金。"],
+  ["算清费用结构","保证金按市场按店收取，多数类目基准 90 美元/店；类目佣金与交易手续费按站点不同，以官方公示为准。"]
+ ],
+ tips:["新店可申请保证金豁免（最长 90 天），但豁免期内账期会延后，注意现金流。","内容能力 > 选品能力，没有持续产出内容就别上。","达人分销是新手最快的起量方式。"],
+ tools:["TikTok Shop 商家后台","商家学习中心","剪辑工具","跨境收款账户"],
+ links:[["TikTok Shop 官方学习中心","https://seller.tiktokglobalselling.com/university"],["TikTok Shop 官方招商","https://www.tiktokshopglobalselling.com/zh-cn"]],
+ avoid:["只认官方域名（tiktokshopglobalselling.com），第三方“代入驻”“包下店”多为骗局。","平台官方学习资源是免费的，收费培训不等于入驻条件。"],
+ risk:"政策调整频繁（保证金、佣金、类目），需持续跟进官方公告。"},
+
+{id:"temu",cat:"cross",title:"Temu 全托管 / 半托管",badge:"中门槛",blv:"mid",
+ intro:"平台负责定价、流量与履约，卖家主要供货。入驻成本低（常见 0 月租，保证金约 1000 元起，以官方为准），适合工厂与供货型卖家。",
+ cost:"1000 元起（保证金）",cycle:"2–4 周",income:"靠供货量，利润薄",
+ steps:[
+  ["确认自己是“供货型”还是“品牌型”","Temu 全托管卖家基本没有定价权，靠供货价和量取胜。"],
+  ["核算真实成本","供货价 + 质检 + 包装 + 退货损耗 + 账期资金成本，全部算进去。"],
+  ["按平台要求做质检与包装","质检不过会被退回，包装不合规会影响入仓。"],
+  ["做选品与上新节奏","平台偏向“低价 + 新款”，需要持续上新测款。"],
+  ["半托管模式","有海外仓能力的卖家可走半托管，自主发货，利润空间更大。"]
+ ],
+ tips:["不要只看出货量，要看单件净利。","账期是隐形门槛，现金流规划要提前做。"],
+ tools:["Temu 卖家中心","ERP","工厂/货源"],
+ links:[["Temu 卖家中心","https://seller.kuajingmaihuo.com"]],
+ avoid:["不要指望“一件代发搬链接”长期赚钱，平台比价机制会迅速压价。","谨防“包过审”“内部渠道”类收费服务。"],
+ risk:"定价权不在自己手里，利润容易被压缩。"},
+
+{id:"aliexpress",cat:"cross",title:"全球速卖通 AliExpress",badge:"中门槛",blv:"mid",
+ intro:"阿里旗下跨境零售平台，覆盖 200 多个国家，后台与国内电商逻辑接近，是国内卖家出海的第一站之一。",
+ cost:"1–3 万元起",cycle:"1–2 个月",income:"看类目",
+ steps:[
+  ["入驻与类目选择","按平台要求提交营业执照等资料，选竞争适中、供应稳定的类目。"],
+  ["学会海外物流方案","无忧物流、海外仓、经济小包各有适用场景，运费结构直接决定毛利。"],
+  ["做本地化 Listing","标题关键词按目标国语言习惯写，主图符合当地审美。"],
+  ["参加平台大促","328、双 11 等大促是主要流量入口，提前备货与报名。"],
+  ["做店铺评分","DSR 与纠纷率直接影响流量分配。"]
+ ],
+ tips:["小件、轻货、单价 5–30 美元区间最容易起量。","物流时效是差评主要来源，宁可写长一点。"],
+ tools:["速卖通卖家后台","菜鸟物流","选品工具"],
+ links:[["速卖通培训中心（官方免费）","https://university.aliexpress.com"],["速卖通卖家入驻","https://sell.aliexpress.com"]],
+ avoid:["侵权（品牌、卡通形象、专利）是封店主因，上架前必查。"],
+ risk:"价格竞争激烈，需要供应链优势。"},
+
+{id:"shopee",cat:"cross",title:"Shopee 虾皮（东南亚）",badge:"中门槛",blv:"mid",
+ intro:"东南亚与台湾市场为主，入驻门槛相对低，客单价不高但走量，常被新手用来熟悉跨境全流程。",
+ cost:"0–1 万元起",cycle:"2–6 周",income:"看站点与类目",
+ steps:[
+  ["入驻与开店","提交资质，按招商经理或官网流程开店，注意各站点差异。"],
+  ["先跑通一店","上架、发货、售后全流程走一遍，再复制到其他站点。"],
+  ["做轻小件与低价带","客单价低，必须靠物流成本与周转效率取胜。"],
+  ["用好平台活动","免运、闪购、大促是主要流量来源。"],
+  ["盯店铺评分","迟发货率、取消率、聊聊回复率是硬指标。"]
+ ],
+ tips:["各站点语言、物流、运费结构差异很大，不要一套打法套所有站。","官方卖家学习中心内容全部免费，先看完再花钱。"],
+ tools:["Shopee 卖家中心","卖家学习中心","ERP"],
+ links:[["Shopee 卖家学习中心（官方免费）","https://shopee.cn/edu/home"],["Shopee 官网","https://shopee.cn"]],
+ avoid:["平台明确说明学习中心内容全部免费、无付费服务，任何“官方合作培训”收费都要核实。"],
+ risk:"单店利润薄，需要多店多站点摊薄成本。"},
+
+{id:"ebay",cat:"cross",title:"eBay",badge:"中门槛",blv:"mid",
+ intro:"老牌欧美 C2C/B2C 平台，适合汽配、收藏品、二手翻新、长尾小众品类，竞争没有亚马逊激烈。",
+ cost:"0.5–2 万元起",cycle:"1–2 个月",income:"看品类",
+ steps:[
+  ["选“长尾 + 非标”品类","汽配、工具、乐器配件、复古收藏，eBay 用户搜索意图非常明确。"],
+  ["做账号信誉","eBay 极度看重卖家评级（DSR）与纠纷率，前期宁可少赚也要保评分。"],
+  ["优化 item specifics","eBay 的搜索强依赖商品属性填写完整度。"],
+  ["处理海外退换","欧美退货率高，要把退货成本算进定价。"]
+ ],
+ tips:["二手/翻新品类利润高，但需要鉴别能力。","汽配需要适配性数据（车型年款），做对了就是壁垒。"],
+ tools:["eBay 卖家中心","ERP","物流商"],
+ links:[["eBay 卖家中心","https://www.ebay.com/sellercenter"]],
+ avoid:["仿牌、侵权配件是封号高发区。"],
+ risk:"账号安全依赖长期评分积累，翻车成本高。"},
+
+{id:"emerging-market",cat:"cross",title:"新兴市场：Ozon / 美客多",badge:"高门槛",blv:"high",
+ intro:"俄罗斯 Ozon、拉美美客多（Mercado Libre）等平台竞争相对小、增速快，但语言、物流、回款复杂度更高。",
+ cost:"2–5 万元起",cycle:"2–4 个月",income:"看类目",
+ steps:[
+  ["先解决语言与客服","俄语、西语/葡语的本地化是入场门票，可用翻译 + 本地客服外包。"],
+  ["选“中国供应链强 + 当地供给弱”的品","小家电、汽配、工具、消费电子配件。"],
+  ["打通物流","海外仓或专线，时效直接决定评分。"],
+  ["打通回款","跨境收款通道与汇率风险要提前测算。"]
+ ],
+ tips:["新兴市场政策变动快，先小批量试水。","当地节日（如黑五、圣诞、狂欢节）是放量窗口。"],
+ tools:["Ozon 卖家后台","美客多卖家后台","跨境收款账户"],
+ links:[["Ozon 全球卖家","https://global.ozon.com"],["美客多全球开店","https://global-selling.mercadolibre.com"]],
+ avoid:["不要在政策不明朗时重仓备货。"],
+ risk:"地缘与汇率风险高于成熟市场。"},
+
+{id:"shopify",cat:"cross",title:"独立站 Shopify",badge:"高门槛",blv:"high",
+ intro:"自建品牌站，流量靠广告、SEO、社媒自己买。毛利最高、资产最重（用户数据归自己），但烧钱也最快。",
+ cost:"1–5 万元起",cycle:"2–4 个月",income:"看投放能力",
+ steps:[
+  ["先定“卖什么 + 卖给谁”","独立站没有平台流量，必须有一个极清晰的品类与人群。"],
+  ["搭站与支付","建站、绑域名、接支付（PayPal/信用卡），做好物流与退换政策页。"],
+  ["做素材与落地页","独立站转化率取决于落地页与素材，不是站有多漂亮。"],
+  ["小预算测投放","Meta / Google / TikTok 小额多组测试，跑出 ROAS 再放量。"],
+  ["做留存","邮件、短信、复购券，独立站真正的利润来自复购。"]
+ ],
+ tips:["先算清获客成本与客单价，ROAS 打不正就别放量。","支付风控（拒付率）是独立站隐形杀手。"],
+ tools:["Shopify","Meta 广告","Google Ads","邮件营销工具"],
+ links:[["Shopify 官方学习中心","https://www.shopify.com/zh/learn"],["Shopify 官网","https://www.shopify.com/zh"]],
+ avoid:["不要一上来就投大预算，先用小预算验证素材与落地页。"],
+ risk:"现金流消耗快，投放能力是生死线。"},
+
+{id:"etsy",cat:"cross",title:"Etsy 手作 / 数字产品",badge:"中门槛",blv:"mid",
+ intro:"全球最大的手作与复古商品平台，也允许卖数字下载（模板、印刷画、规划表），零库存、毛利高。",
+ cost:"0.2–1 万元起",cycle:"2–6 周",income:"看设计与选品",
+ steps:[
+  ["确定“手作 / 复古 / 数字”定位","Etsy 有严格的品类规则，先确认自己的产品符合哪一类。"],
+  ["做 SEO 型 Listing","标题和标签是 Etsy 的主要流量来源，用买家搜索词而非品牌词。"],
+  ["做视觉","Etsy 是“看图下单”，主图与场景图决定点击。"],
+  ["数字产品优先","数字下载无库存、无物流，最适合个人卖家起步。"]
+ ],
+ tips:["同系列多做变体，能显著提高店铺客单。","Etsy 买家愿意为“独特设计”付溢价，不要拼低价。"],
+ tools:["Etsy 卖家后台","Canva / Illustrator","关键词工具"],
+ links:[["Etsy 卖家手册","https://www.etsy.com/seller-handbook"],["Etsy 开店","https://www.etsy.com/sell"]],
+ avoid:["转卖他人设计、AI 批量低质图会被投诉下架。","不要在 Listing 里引导站外交易。"],
+ risk:"审核与政策趋严，设计原创性是核心。"},
+
+{id:"sourcing",cat:"cross",title:"1688 货源 / 跨境分销",badge:"零门槛",blv:"zero",
+ intro:"用 1688 找源头工厂，做跨境铺货、一件代发，或直接给跨境卖家供货。是所有跨境项目的“上游”。",
+ cost:"0–5000 元",cycle:"1–2 周",income:"差价型，波动大",
+ steps:[
+  ["用“跨境专供”筛供应商","1688 有跨境专供货源，支持一件代发与英文资料。"],
+  ["验证供应商","看实力商家标识、成立年限、回头率，先小批量试单。"],
+  ["算清全链路成本","采购价 + 国内运费 + 头程 + 平台佣金 + 退货损耗。"],
+  ["做分销或自营","给跨境卖家供货（B 端稳定），或自己开店（C 端上限高）。"]
+ ],
+ tips:["先拿样品，再谈批量。","和工厂谈“跨境包装 + 英文说明书”，能显著提升溢价。"],
+ tools:["1688","跨境 ERP","物流货代"],
+ links:[["1688 商学院","https://peixun.1688.com"],["1688 官网","https://www.1688.com"]],
+ avoid:["不要相信“包教包会、月入十万”的无货源培训，多数是卖课 + 卖软件。"],
+ risk:"同质化严重，需要靠选品与供应链关系建立差异。"},
+
+/* ============ 05 国内电商运营 ============ */
+{id:"pdd",cat:"dom",title:"拼多多店铺",badge:"中门槛",blv:"mid",
+ intro:"流量便宜、起量快、比价狠。核心是“低价好货 + 秒杀资源位 + 高动销”，视觉与价格带决定生死。",
+ cost:"0.1–2 万元起",cycle:"2–6 周",income:"看类目，薄利多销",
+ steps:[
+  ["开店与类目资质","企业店/个人店按类目要求提交资质，先看自己品类是否需要特殊许可。"],
+  ["做“价格带内最优”的选品","拼多多是比价逻辑，先研究同类目前 20 名的价格带与规格。"],
+  ["把主图做到能打","白底 + 卖点大字 + 场景图，主图点击率是流量阀门。"],
+  ["冲基础销量与评价","新品期靠活动、优惠券、多多进宝快速起量。"],
+  ["盯退款率与DSR","拼多多对售后指标非常敏感，退款率高会直接掐流量。"]
+ ],
+ tips:["运费险、极速退款等设置会显著影响转化与纠纷率。","做大促要提前报活动，资源位是流量放大器。","多开店做店群，是很多卖家的真实打法。"],
+ tools:["拼多多商家后台","拼多多商家学习中心","多多情报通（选品）"],
+ links:[["拼多多商家后台 / 学习中心","https://mms.pinduoduo.com"],["拼多多营销书院（官方课程）","https://shuyuan.pinduoduo.com"]],
+ avoid:["虚假发货、刷单、盗图是处罚高发项。","不要碰“仅退款”薅羊毛高发类目而不做风控。"],
+ risk:"价格战激烈，毛利薄，需要强供应链配合。"},
+
+{id:"taobao",cat:"dom",title:"淘宝 / 天猫店",badge:"中门槛",blv:"mid",
+ intro:"搜索电商的成熟生态，靠“关键词 + 人群 + 内容化”三板斧。适合有品牌意识、愿意做长期店铺资产的卖家。",
+ cost:"0.5–5 万元起",cycle:"2–3 个月",income:"看类目与投放",
+ steps:[
+  ["店铺定位与视觉体系","统一风格的主图、详情页、店铺装修，是转化的地基。"],
+  ["做关键词布局","标题覆盖核心词 + 长尾词，用生意参谋看搜索人气与竞争度。"],
+  ["做新品破零","上新节奏 + 老客复购 + 小额直通车测款。"],
+  ["内容化：逛逛与直播","淘宝的内容场（逛逛、直播）是免费流量入口。"],
+  ["投放放大","万相台/直通车控 ROI，先跑通自然转化再放量。"]
+ ],
+ tips:["DSR、退款率、发货时效是流量分配的隐性权重。","详情页解决“为什么买”，主图解决“为什么点”。"],
+ tools:["千牛","生意参谋","万相台/直通车"],
+ links:[["淘宝官方学习中心（免费）","https://daxue.taobao.com"],["万堂书院（阿里妈妈官方）","https://shuyuan.taobao.com"],["生意参谋","https://sycm.taobao.com"],["千牛","https://qn.taobao.com"]],
+ avoid:["刷单、虚假交易是明确违规，风险远大于收益。","盗用品牌素材、专利侵权会被下架甚至扣分。"],
+ risk:"流量成本上升，纯靠投放容易亏，需要内容与私域配合。"},
+
+{id:"doudian",cat:"dom",title:"抖店（抖音电商）",badge:"中门槛",blv:"mid",
+ intro:"兴趣电商：靠短视频与直播激发需求。抖店是货的载体，内容是流量的来源，两者必须一起做。",
+ cost:"0.5–3 万元起",cycle:"1–3 个月",income:"看内容能力",
+ steps:[
+  ["开店与类目报白","部分类目需要报白（资质审核），先确认自己的品能否正常上架。"],
+  ["把商品做成“可讲”的","有卖点、有演示、有对比的商品，才适合短视频与直播。"],
+  ["短视频测品","同一商品拍多组素材，跑出点击与转化最好的组合。"],
+  ["直播承接","短视频负责拉新，直播间负责转化与复购。"],
+  ["千川投放放大","有自然转化基础后再投，控 ROI 逐步加预算。"]
+ ],
+ tips:["体验分（商品/物流/服务）决定流量，别只盯 GMV。","达人分销（精选联盟）是起量最快的方式。"],
+ tools:["抖店后台","巨量千川","精选联盟","抖音电商罗盘"],
+ links:[["抖音电商学习中心（官方免费）","https://school.jinritemai.com"],["巨量学","https://school.oceanengine.com"],["抖店后台","https://fxg.jinritemai.com"]],
+ avoid:["虚假宣传、极限词、功效承诺是处罚重灾区。","不要买“代开小店/包过审”的服务。"],
+ risk:"内容产能要求高，没有稳定产出能力很难持续。"},
+
+{id:"jd",cat:"dom",title:"京东店铺",badge:"高门槛",blv:"high",
+ intro:"以 3C、家电、品质消费为主，用户付费意愿高、对服务要求也高。适合有品牌与供应链能力的商家。",
+ cost:"3–10 万元起",cycle:"1–3 个月",income:"看类目",
+ steps:[
+  ["入驻与资质","企业资质、品牌授权、质检报告是硬门槛。"],
+  ["做“服务分”","京东极度看重时效、售后、评价，服务分直接影响搜索权重。"],
+  ["入仓与京东物流","入仓能显著提升时效与转化，但要算清仓储成本。"],
+  ["做京东快车/海投","投放配合大促（618、11.11）放量。"]
+ ],
+ tips:["京东用户看参数、看评价、看服务，详情页要“专业”。","自营与 POP 玩法差异大，先想清楚做哪一种。"],
+ tools:["京麦","京东商家学习中心","京东快车"],
+ links:[["京东商家学习中心","https://xue.jd.com"],["京东商家成长中心","https://chengzhang.jd.com"],["京麦","https://shop.jd.com"]],
+ avoid:["品牌授权链路不清会被清退。"],
+ risk:"账期与保证金占用资金较多。"},
+
+{id:"xhs-shop",cat:"dom",title:"小红书电商 / 买手",badge:"中门槛",blv:"mid",
+ intro:"“种草—搜索—下单”闭环，客单价高、退货率相对低。买手直播与笔记带货是两条主要路径。",
+ cost:"0.2–2 万元起",cycle:"1–2 个月",income:"看内容与选品",
+ steps:[
+  ["开店与选品","选高颜值、高客单、适合图文表达的品（家居、美妆、服饰、母婴）。"],
+  ["笔记铺量","围绕商品做 20–50 篇不同角度的真实笔记。"],
+  ["开通买手/直播","按平台要求开通带货权限，做小场直播测试转化。"],
+  ["做好“搜索承接”","用户看完笔记会搜品牌词，商品标题与店铺装修要接得住。"]
+ ],
+ tips:["小红书的转化靠“真实感”，硬广效果差。","笔记封面与首图决定点击，商品页决定转化。"],
+ tools:["小红书商家后台","千瓜/新红","稿定设计"],
+ links:[["小红书商家课堂（官方）","https://school.xiaohongshu.com"],["小红书商家后台","https://customer.xiaohongshu.com"]],
+ avoid:["虚假种草、未报备商单会被处罚。","医美、保健类目合规要求极高。"],
+ risk:"内容运营成本高，起量比货架电商慢。"},
+
+{id:"channels-shop",cat:"dom",title:"视频号小店",badge:"中门槛",blv:"mid",
+ intro:"微信生态内的电商闭环，靠公众号、社群、直播、朋友圈多触点转化，私域复购优势明显。",
+ cost:"0.2–2 万元起",cycle:"1–2 个月",income:"看私域基础",
+ steps:[
+  ["开通小店与类目","按平台要求缴纳保证金、提交资质。"],
+  ["用内容与直播引流","视频号短视频 + 直播是公域入口，公众号与社群是私域承接。"],
+  ["做“熟人信任”转化","视频号的转化强依赖信任关系，真人出镜效果更好。"],
+  ["做复购","把成交客户沉淀到社群，做会员日与专享价。"]
+ ],
+ tips:["有公众号/社群基础的人做视频号，冷启动快得多。","中老年用户占比高，客单价与品类要匹配。"],
+ tools:["视频号助手","视频号小店后台","企业微信"],
+ links:[["视频号助手","https://channels.weixin.qq.com"]],
+ avoid:["不要在直播间做绝对化用语与功效承诺。"],
+ risk:"流量依赖社交推荐，规模化不如抖音稳定。"},
+
+{id:"1688-b2b",cat:"dom",title:"1688 批发 / B2B",badge:"中门槛",blv:"mid",
+ intro:"做批发与工厂直供，客户是淘宝卖家、跨境卖家、实体店。单量大、复购强、竞争维度不同。",
+ cost:"0.5–3 万元起",cycle:"1–2 个月",income:"看客户结构",
+ steps:[
+  ["做“实力商家”背书","工厂实拍、产能、认证、检测报告是 B 端信任的核心。"],
+  ["做关键词与类目排名","B 端客户搜索意图明确，标题与属性完整度决定曝光。"],
+  ["做代发与定制","一件代发、贴牌定制是 1688 的主要增量。"],
+  ["做老客维护","B 端复购率极高，一个稳定客户抵几十个散客。"]
+ ],
+ tips:["把起订量、打样费、交期写清楚，能省掉 80% 的沟通成本。","给跨境卖家供货，是最稳定的客源之一。"],
+ tools:["1688 商家后台","生意参谋（1688版）","企业微信"],
+ links:[["1688 商学院","https://peixun.1688.com"],["1688 商家后台","https://work.1688.com"]],
+ avoid:["不要在没有质检能力时接大额定制品。"],
+ risk:"B 端账期与压货风险需要现金流支撑。"},
+
+{id:"no-source",cat:"dom",title:"无货源 / 一件代发（谨慎）",badge:"零门槛",blv:"zero",
+ intro:"不囤货，从上游代发。听起来零风险，实际上平台对“重复铺货、低质搬运”的打击越来越严，是培训骗局高发区。",
+ cost:"0–3000 元",cycle:"1–4 周",income:"多数人难持续",
+ steps:[
+  ["先想清楚“差异在哪”","同样的链接谁都能搬，唯一的差异是选品眼光、视觉包装、客服与售后。"],
+  ["选“有壁垒”的品","非标品、定制、组合套装，比拼“爆款搬运”活得久。"],
+  ["做视觉与文案二次加工","直接搬图会被判重复铺货，主图与详情必须自己做。"],
+  ["控供应链稳定性","代发断货、错发是差评主因，至少准备 2 家备选供应商。"]
+ ],
+ tips:["把它当“练手项目”，别当长期事业。","先算清平台佣金、运费、退货损耗后的净利。"],
+ tools:["1688","代发 ERP","各平台商家后台"],
+ links:[["1688 商学院","https://peixun.1688.com"]],
+ avoid:["“交了学费就包开店包出单”的无货源培训，是典型收割，警方多次提示“招转培”风险。","不要买“内部软件”“自动采集”，多数违规且会封店。"],
+ risk:"同质化 + 平台打压，长期成功率低，谨慎投入。"},
+
+{id:"ecom-assistant",cat:"dom",title:"电商运营助理（求职向）",badge:"有门槛",blv:"mid",
+ intro:"如果目标是进电商行业，运营助理是最快的入口：能接触真实后台、真实预算、真实数据。",
+ cost:"0 元",cycle:"2–6 周",income:"4000–8000 元/月（起薪）",
+ steps:[
+  ["补三项硬技能","Excel 数据处理、千牛/抖店后台操作、基础图文处理。"],
+  ["做一个“模拟店铺”","自己开个小店跑一遍上架、活动、客服，面试时就是项目经验。"],
+  ["投“中小商家 + 全流程岗”","大公司分工细，小公司能接触全链路，成长更快。"],
+  ["半年后选方向","往投放、内容、选品、视觉任一方向纵深。"]
+ ],
+ tips:["面试带上自己的数据复盘表，比说“我学习能力强”有用。","运营的核心能力是“看数据找问题”。"],
+ tools:["Excel / 飞书表格","生意参谋 / 罗盘","千牛 / 抖店后台"],
+ links:[["淘宝官方学习中心","https://daxue.taobao.com"],["抖音电商学习中心","https://school.jinritemai.com"]],
+ avoid:["警惕“先交培训费包就业”的电商培训，警方通报过多起此类案件。"],
+ risk:"起薪不高，成长依赖公司是否给真实操盘机会。"},
+
+/* ============ 06 电商视觉 · 美工 ============ */
+{id:"main-image",cat:"vis",title:"主图精修（提升点击率）",badge:"有门槛",blv:"mid",
+ intro:"电商视觉里最“按件计价”、最容易远程接单的一块。主图决定点击率，点击率决定流量成本。",
+ cost:"0 元",cycle:"1–2 周",income:"按件 30–300 元/张",
+ steps:[
+  ["弄清平台的图规","尺寸、比例、留白、禁止水印与牛皮癣，各平台要求不同，先看规则。"],
+  ["做“3 秒可读”的构图","主体占画面 60% 以上，卖点大字不超过 8 个字。"],
+  ["精修产品本体","去瑕疵、校色、统一光影，金属/织物/透明材质的质感是分水岭。"],
+  ["做点击率测试","同一商品出 3–5 版不同卖点的主图，用数据选优。"]
+ ],
+ tips:["主图不是“好看”，是“一眼看懂卖什么、为什么买”。","类目模板库能让你出图速度翻倍。"],
+ tools:["Photoshop","Camera Raw","AI 抠图/扩图工具"],
+ links:[["拼多多商家后台","https://mms.pinduoduo.com"],["千牛（淘宝规则中心）","https://qn.taobao.com"]],
+ avoid:["不要用未授权的品牌 logo、明星肖像、他人实拍图。"],
+ risk:"AI 出图正在压缩低端精修价格，需要往“卖点策划”升级。"},
+
+{id:"detail-page",cat:"vis",title:"详情页设计（提升转化）",badge:"有门槛",blv:"mid",
+ intro:"详情页解决“为什么买你”。卖点排序、信任背书、场景代入，是转化率的核心杠杆。",
+ cost:"0 元",cycle:"2–4 周",income:"300–3000 元/套",
+ steps:[
+  ["先写文案结构","痛点 → 卖点 → 参数 → 场景 → 对比 → 信任 → 售后，顺序比设计更重要。"],
+  ["做首屏“黄金 3 屏”","用户平均只看前 3 屏，核心卖点必须前置。"],
+  ["做视觉节奏","统一字体层级、配色、留白，长图阅读不累是基本功。"],
+  ["做 A/B 版本","同一商品做两版详情，用转化率数据决定保留哪版。"]
+ ],
+ tips:["详情页是“说服链路”，不是图片堆叠。","参数表与实拍细节图，能显著降低退货率。"],
+ tools:["Photoshop","Illustrator","Figma"],
+ links:[["淘宝官方学习中心","https://daxue.taobao.com"],["小红书商家课堂","https://school.xiaohongshu.com"]],
+ avoid:["绝对化用语、虚假对比、伪造检测报告都属于违法宣传。"],
+ risk:"客单价高但周期长，需要稳定的客户来源。"},
+
+{id:"shop-decor",cat:"vis",title:"店铺装修 / 首页设计",badge:"有门槛",blv:"mid",
+ intro:"店铺首页、活动页、分类页、优惠券模块。大促前是需求高峰，适合做“项目制”报价。",
+ cost:"0 元",cycle:"2–4 周",income:"800–5000 元/次",
+ steps:[
+  ["先看后台模块限制","各平台装修后台的模块尺寸与数量不同，先摸清能力边界。"],
+  ["做品牌视觉基调","主色、辅助色、字体、图标风格，统一才有品牌感。"],
+  ["做“活动页”模板","大促活动页可复用，是最赚钱的产品化方向。"],
+  ["做移动端优先","90% 流量在手机端，先做手机版再做 PC 版。"]
+ ],
+ tips:["把首页当“货架编排”，先定主推位再谈美观。","给客户一套可自行替换的模板，能减少返工。"],
+ tools:["Photoshop","平台装修后台","Figma"],
+ links:[["千牛（店铺装修）","https://qn.taobao.com"],["拼多多商家后台","https://mms.pinduoduo.com"]],
+ avoid:["不要在设计里嵌入外部跳转链接，平台会判违规。"],
+ risk:"装修需求集中在大促前，收入季节性明显。"},
+
+{id:"logo-avatar",cat:"vis",title:"Logo / 店铺头像 / VI",badge:"零门槛",blv:"zero",
+ intro:"单价不高但需求极广：新店开张、账号头像、包装标识。适合作为接单的“引流款”。",
+ cost:"0 元",cycle:"3–7 天",income:"80–800 元/个",
+ steps:[
+  ["做需求问卷","行业、风格、颜色偏好、忌讳元素，5 个问题就能避免 80% 返工。"],
+  ["先出 2 个方向","一个稳妥、一个大胆，客户更容易做决定。"],
+  ["交付规范文件","AI/PSD 源文件 + PNG 透明底 + 多尺寸，是专业感的关键。"],
+  ["做套餐","Logo + 头像 + 名片 + 包装贴，打包价更好卖。"]
+ ],
+ tips:["小店头像要在 40px 下仍可辨识，别做复杂图形。","字体必须可商用，否则客户会被投诉。"],
+ tools:["Illustrator","Figma","字体授权查询"],
+ links:[["闲鱼（技能服务）","https://www.goofish.com"],["站酷","https://www.zcool.com.cn"]],
+ avoid:["不要用网络图片“改造”成 logo，侵权风险高。","不要承诺商标注册通过率。"],
+ risk:"客单价低，需要靠量或套餐提升收入。"},
+
+{id:"ai-product-image",cat:"vis",title:"AI 商品图 / 场景图",badge:"有门槛",blv:"mid",
+ intro:"用 AI 生成模特图、场景图、氛围图，替代部分实拍。2026 年电商视觉里增长最快的技能之一。",
+ cost:"0–500 元（算力）",cycle:"1–3 周",income:"50–500 元/张",
+ steps:[
+  ["建立“产品一致性”流程","先用原图做参考图，再固定提示词与模型参数，保证多张图是同一个产品。"],
+  ["分场景建模板","家居、户外、通勤、节日——同一套模板可复用到整个店铺。"],
+  ["保留真实细节","logo、纹理、接口位置必须与原品一致，否则会引发退货与投诉。"],
+  ["人工精修收尾","AI 出图 + PS 校色与合成，才能达到可上架标准。"]
+ ],
+ tips:["“像实拍”比“很炫”更值钱。","给客户提供“原图对比图”，能显著提升信任。"],
+ tools:["AI 图像生成工具","Photoshop","参考图管理"],
+ links:[["淘宝官方学习中心","https://daxue.taobao.com"],["小红书商家课堂","https://school.xiaohongshu.com"]],
+ avoid:["生成图与实物差异过大属于虚假宣传，平台可处罚。","不要用他人模特图做二次生成。"],
+ risk:"工具迭代快，需要持续学习新模型与新工作流。"},
+
+{id:"product-video",cat:"vis",title:"主图视频 / 商品短视频素材",badge:"有门槛",blv:"mid",
+ intro:"5–30 秒的商品展示视频，是详情页与主图位的标配，也是短视频带货的素材来源。",
+ cost:"0–1000 元",cycle:"1–3 周",income:"150–1500 元/条",
+ steps:[
+  ["写 15 秒脚本","痛点 3 秒 → 演示 7 秒 → 卖点 3 秒 → 行动 2 秒。"],
+  ["拍素材","手机 + 补光灯 + 白底/场景台，稳定器比相机更重要。"],
+  ["剪辑与包装","字幕、节奏、音效、封面，缺一不可。"],
+  ["做批量版本","同一素材剪出 5 个不同开头，供客户投放测试。"]
+ ],
+ tips:["前 3 秒决定完播，别放 logo 片头。","竖版 9:16 与方版 1:1 都交付，客户更省事。"],
+ tools:["剪映","Premiere","手机拍摄套装"],
+ links:[["抖音电商学习中心","https://school.jinritemai.com"]],
+ avoid:["背景音乐需可商用授权。"],
+ risk:"拍摄需要设备与场地，纯线上交付有一定限制。"}
+
+];
+
+/* ================= 张某人 · IP 学院 ================= */
+const IP = {
+  avatar:"./zhang-logo.jpg",
+  name:"张某人",
+  slogan:"先避坑，再赚钱。",
+  sub:"一个不卖焦虑的网创项目拆解者",
+  claim:"我只拆自己跑过的项目：门槛在哪、成本多少、真实收入区间是多少，以及——哪一种人不该做。",
+  tags:["实战拆解","避坑实测","不承诺收益","只讲能验证的"],
+  audience:"0–3 年副业新手 / 电商美工 / 宝妈 / 学生 / 小微商家",
+  pillars:[["项目拆解","40"],["避坑实测","30"],["工具方法","20"],["我的实盘","10"]],
+  donts:["不承诺收益","不卖“包学会”","不碰灰产与侵权"],
+  sayings:[
+    "先算清成本，再谈收入。",
+    "这个项目我不做，但我可以告诉你为什么。",
+    "凡是让你先掏钱的“机会”，都不是机会。"
+  ],
+  colors:[["#15171e","墨黑 主色"],["#c8342a","朱红 强调"],["#f7f5f0","米白 底色"],["#a9782a","赭金 点缀"]]
+};
+
+const IP_STAGES = [
+  {lv:"L0",name:"认知校准",goal:"先别急着做，把判断力装上",desc:"这一阶不产出任何收入，但决定你会不会白干三个月。",courses:[
+    {id:"l0-1",t:"三个问题筛掉 80% 的假项目",time:"15 分钟",
+     goal:"建立“项目可信度”判断框架，不再被截图和案例带走。",
+     points:[
+       "第一问：谁在赚钱——是买家付钱，还是后来的学员付钱？",
+       "第二问：钱从哪来——平台的、客户的，还是下线的？",
+       "第三问：门槛可验证吗——有没有可复现的后台数据、发货记录、佣金流水？",
+       "三问有一个答不上来，这个项目对你就是“不可验证”，不可验证就别投钱。"
+     ],
+     task:"用这三问，书面审一遍你收藏夹里最心动的 3 个项目，每个写 100 字结论。",
+     take:"分不清“谁付钱”，就先别掏钱。"},
+    {id:"l0-2",t:"副业的时间账与现金流账",time:"18 分钟",
+     goal:"把副业当一门小生意算账，而不是当“额外收入”幻想。",
+     points:[
+       "真实时薪 = 净收入 ÷（作业时间 + 学习时间 + 沟通时间 + 售后时间）。",
+       "启动资金和回款周期要分开算：能赚 3000 但 60 天回款，等于占用你 3000 现金。",
+       "给自己设“学习期零收入”预算：多数项目前 4–8 周不赚钱。",
+       "每周固定投入时段（比如 3 个晚 8–11 点），比“有空就做”成功率高得多。"
+     ],
+     task:"做一张周时间表，标出你能稳定投入的时段，算出每周可投入小时数。",
+     take:"时薪低于 20 元的项目，不值得占用主业精力。"},
+    {id:"l0-3",t:"新手最容易亏钱的 7 个动作",time:"20 分钟",
+     goal:"把已知的坑提前列成清单，避免用真金白银试错。",
+     points:[
+       "先买课再选项目——顺序反了，课是别人的项目，不是你的。",
+       "先囤货再测款、先投流再测素材——把验证成本变成了沉没成本。",
+       "先租场地、先招人、先做品牌——固定成本一上来，试错空间就没了。",
+       "把生活费当本金；押注单一平台、单一账号。",
+       "为了“看起来专业”买设备，而不是为了交付质量买设备。"
+     ],
+     task:"对照清单，勾出现在正在做的项，能砍的立刻砍掉。",
+     take:"所有“先投入后验证”的动作，都要缩到最小。"}
+  ]},
+  {lv:"L1",name:"技能卡位",goal:"决定你拿什么去换钱",desc:"没有技能就先卡位一个技能，别用“勤奋”替代“会”。",courses:[
+    {id:"l1-1",t:"把技能翻译成可售卖的服务",time:"22 分钟",
+     goal:"让客户一眼看懂“你能交付什么”，而不是“你很努力”。",
+     points:[
+       "技能是你的能力，服务是客户的交付物——卖的是后者。",
+       "一条合格的服务标题 = 交付物 + 数量 + 时间 + 售后（如“主图精修 5 张｜24 小时｜含 2 次修改”）。",
+       "用客户的语言命名，不用行业黑话（“详情页”比“长图视觉方案”好卖）。",
+       "把“不做什么”也写进去，能省掉一半无效沟通。"
+     ],
+     task:"写出 3 条服务标题，每条都必须包含交付物、时间、修改次数。",
+     take:"客户不买你的能力，只买他看得懂的结果。"},
+    {id:"l1-2",t:"AI 时代的三种低成本交付",time:"25 分钟",
+     goal:"用 AI 把交付成本压下来，同时保住质量与口碑。",
+     points:[
+       "代做型：人力 + AI 提效，单价中、复购强，天花板是你的时间。",
+       "模板型：一次生产多次售卖，边际成本近零，天花板是流量。",
+       "教程型：把经验产品化，单价低但可叠加社群与咨询。",
+       "三者可以叠加：先用代做练手 → 沉淀模板 → 把方法做成教程。"
+     ],
+     task:"给你的技能设计一个“代做 + 模板 + 教程”的三层产品雏形。",
+     take:"AI 不替代你，替代的是“不用 AI 的你”。"},
+    {id:"l1-3",t:"没有案例怎么造案例",time:"20 分钟",
+     goal:"零客户也能做出可信的作品集。",
+     points:[
+       "自选 3 个公开对象（品牌、店铺、账号）做“改前 / 改后”，注明是练习稿。",
+       "用过程截图、数据对比（点击率、完播率）代替客户评价。",
+       "把过程写成内容发出去——作品集和获客内容可以是一件事。",
+       "第一个真实客户宁可低价甚至免费，换一句可公开的评价。"
+     ],
+     task:"完成 3 组改前改后对比，做成一张竖版作品图。",
+     take:"案例不是等来的，是造出来的。"}
+  ]},
+  {lv:"L2",name:"项目跑通",goal:"拿到第一笔真钱",desc:"这一阶只有一个目标：跑通最小闭环，哪怕只赚 50 块。",courses:[
+    {id:"l2-1",t:"7 天跑通一个最小闭环",time:"30 分钟",
+     goal:"把“想做”压缩成一周内可交付的完整链路。",
+     points:[
+       "D1–D2：定项目、定交付物、看 5 个同行怎么卖。",
+       "D3：做出样品/样稿/样片，达到“敢发出去”的标准即可。",
+       "D4：上架或挂链接，标题按 L1 公式写。",
+       "D5–D6：主动找 20 个潜在客户（社群、熟人、评论区），目标 1 单。",
+       "D7：复盘——卡在哪一步，下周只优化那一步。"
+     ],
+     task:"选一个项目，按 7 天节奏执行，第 7 天写 300 字复盘。",
+     take:"闭环＞完美。先跑通，再优化。"},
+    {id:"l2-2",t:"第一单从哪来：三个零成本获客口",time:"25 分钟",
+     goal:"不投一分钱广告，拿到前 3 个客户。",
+     points:[
+       "熟人转介绍：明确告诉 10 个人“我在做什么、多少钱”，比发朋友圈有效。",
+       "垂直社群：进 3 个目标客户聚集的群，先回答问题、再提供服务。",
+       "搜索型平台：闲鱼、小红书的关键词布局，让“正在找”的人找到你。",
+       "三个渠道同时开，哪个先出单就加码哪个。"
+     ],
+     task:"列出 10 个可触达的人 + 3 个可进的群，本周内全部触达一次。",
+     take:"前 3 单靠主动，后面的单才靠流量。"},
+    {id:"l2-3",t:"定价：为什么不要卖 9.9",time:"18 分钟",
+     goal:"建立“价格 = 交付确定性”的定价观。",
+     points:[
+       "低价吸引的是最难服务的客户：要求多、改稿多、评价最苛刻。",
+       "定价锚点放在“客户能省多少”上，而不是“我花了多久”。",
+       "用套餐 + 加价项（加急、多版本、含拍摄）提客单，而不是降价。",
+       "接不住的单要敢拒，拒单也是口碑管理。"
+     ],
+     task:"把你的服务做成 3 档报价（基础 / 标准 / 加急）。",
+     take:"价格是筛子，不是门槛。"}
+  ]},
+  {lv:"L3",name:"放大复制",goal:"从一个人做到一条线",desc:"收入卡住，往往不是不努力，而是没有可复制的东西。",courses:[
+    {id:"l3-1",t:"把服务做成产品：模板化与 SOP",time:"28 分钟",
+     goal:"让交付质量不依赖你的状态。",
+     points:[
+       "交付物清单化：每一单都按同一张清单产出，不漏项。",
+       "沟通话术模板：需求确认、进度同步、交付、催评，各一段。",
+       "异常处理手册：改稿超限、延迟交付、客户失联，各写一套应对。",
+       "能写成 SOP 的环节，才可以交给别人。"
+     ],
+     task:"把你的主业务写成 1 页 SOP（输入、步骤、输出、验收标准）。",
+     take:"不能复制的努力，只能换一次钱。"},
+    {id:"l3-2",t:"内容获客：一条视频的四个岗位",time:"30 分钟",
+     goal:"一个人也能稳定产出，不靠灵感。",
+     points:[
+       "四个岗位：选题、脚本、拍摄剪辑、发布运营——一个人做，但要分时段做。",
+       "选题先行：一次定 10 个选题，避免每天从零想。",
+       "脚本固定结构：结论前置 → 三个理由 → 一个反例 → 行动指令。",
+       "发布运营：标题、封面、评论区维护，占效果的一半。"
+     ],
+     task:"排一周内容表：5 个选题 + 5 个封面标题。",
+     take:"稳定输出靠流程，不靠状态。"},
+    {id:"l3-3",t:"多平台分发与私域承接",time:"22 分钟",
+     goal:"一次生产，多处收益。",
+     points:[
+       "一稿多剪：同素材切 3 个版本，适配不同平台时长与开头。",
+       "平台差异化改写：标题、封面、话题标签按平台习惯重写，别直接搬。",
+       "私域只承接“高意向”：咨询过价格、买过低价产品的人。",
+       "私域给的是“确定性”（答疑、进度、售后），不是广告位。"
+     ],
+     task:"选 1 条内容，改写成 3 个平台版本并发布。",
+     take:"分发不是复制粘贴，是同一内容的不同表达。"}
+  ]},
+  {lv:"L4",name:"资产化",goal:"让收入脱离你的工时",desc:"这一阶开始谈钱的结构：LTV、获客成本、合规边界。",courses:[
+    {id:"l4-1",t:"招人前先做这三张表",time:"26 分钟",
+     goal:"先有流程，再有人。",
+     points:[
+       "任务拆解表：把业务拆成可外包的最小任务（拍摄、剪辑、客服、上架）。",
+       "交付标准表：每个任务的验收标准、返工规则。",
+       "成本核算表：外包成本 vs 你的时间价值，划得来才外包。",
+       "先外包“最容易标准化”的那一环，别一上来就招全职。"
+     ],
+     task:"把你现在的工作拆成 8 个任务，标出哪些可以外包。",
+     take:"招人的前提是“活能被描述清楚”。"},
+    {id:"l4-2",t:"算清 LTV 与获客成本",time:"20 分钟",
+     goal:"知道一个客户值多少钱，才敢花钱获客。",
+     points:[
+       "LTV = 客单价 × 复购次数 × 毛利率。",
+       "获客成本 CAC 控制在 LTV 的 1/3 以内，才有安全边际。",
+       "复购率低的生意（如一次性代做），要么提客单，要么转订阅/会员。",
+       "先算清再投流，别用“投放会带来品牌”安慰自己。"
+     ],
+     task:"算出你当前业务的 LTV 与 CAC，写出一句结论。",
+     take:"不知道客户值多少钱，投放就是赌博。"},
+    {id:"l4-3",t:"合规边界：哪些钱不能赚",time:"18 分钟",
+     goal:"把风险挡在收入前面。",
+     points:[
+       "无资质类目：食品、保健、医疗、金融、教育，先查资质再谈。",
+       "侵权：影视二创商用、盗图、破解软件、无授权字体与音乐。",
+       "虚假宣传：绝对化用语、收益承诺、伪造检测报告与案例。",
+       "拉人头与代收代付：多层分销、代人走账，可能涉传销与洗钱。"
+     ],
+     task:"列出你业务里的 3 个风险点，各写一条规避动作。",
+     take:"能睡得着的钱，才是你的钱。"}
+  ]}
+];
+
+const IP_PITS = [
+  {lv:"red",tag:"红线级 · 碰了就出局",items:[
+    {t:"凡是先交钱的“机会”",script:"“交 2980 元开通内部接单权限，做满 20 单全额退。”",signal:"收费名目：培训费、保证金、押金、软件费、资料费、认证费。",action:"直接放弃。正规兼职/接单不会以“先付费”为门槛，这是公安通报里最高频的套路。"},
+    {t:"垫资刷单 / 做任务返利",script:"“先垫 100 返 120，垫得越多返得越多。”",signal:"需要你先付款买虚拟商品、先充值、先转账，再“连本带佣”返还。",action:"立即停止、保留证据报警。前几单的返利是诱饵。"},
+    {t:"代收代付 / 代拍 / 帮人走账",script:"“帮我收一笔货款，提现后转给我，给你 3% 手续费。”",signal:"用你的账户、你的实名、你的收款码过资金。",action:"拒绝。账户一旦涉诈资金会被冻结，你还要承担法律责任。"},
+    {t:"卖或买“包就业 / 包回本”的课",script:"“学完包接单，接不到全额退款。”",signal:"合同只写“推荐机会”，退款条款前置条件苛刻。",action:"不买也不这么卖。已有机构因这类承诺被法院认定欺诈。"},
+    {t:"侵权与灰产",script:"“影视解说随便剪，搬运也能爆。”",signal:"未授权影视、盗图、破解软件、仿牌、外挂。",action:"不碰。轻则限流封号，重则赔偿与刑事责任。"}
+  ]},
+  {lv:"warn",tag:"高风险 · 大概率亏",items:[
+    {t:"“零门槛月入过万”的招商加盟",script:"“不用经验、不用囤货，总部全程扶持。”",signal:"只有交加盟费/保证金这一道门槛，收益靠“发展下级”或“卖课”。",action:"要求看 3 个可核实的门店/账号后台数据，看不到就走。"},
+    {t:"无货源“包出单”软件",script:"“一键采集全网爆款，自动上架自动出单。”",signal:"卖软件 + 卖课打包，几千元一套，上架即被判重复铺货。",action:"不买。用 1688 官方代发能力自己做，成本几乎为零。"},
+    {t:"高价“内部渠道 / 绿色通道”",script:"“内部关系，3 天过审开店 / 报白 / 解封。”",signal:"收款方是个人、无合同、要求先付全款。",action:"只走平台官方入口。TikTok Shop 等平台已公开官方域名与免费学习渠道。"},
+    {t:"脱离平台交易的“客户”",script:"“加我微信，私下转账给你便宜 20%。”",signal:"主动要求站外付款、发陌生链接、索要验证码。",action:"拒绝站外交易。脱离平台=没有担保，钱货两空无法申诉。"},
+    {t:"分期贷买课",script:"“0 元入学，学完赚钱再还。”",signal:"签的是消费金融合同，不是培训合同。",action:"不签。课可以不上，贷款照扣，已有学员被持续催收的判例。"}
+  ]},
+  {lv:"note",tag:"易踩 · 可挽回",items:[
+    {t:"只算毛利，不算退货与运费",script:"“一单赚 30，一天 20 单就是 600。”",signal:"没扣退货率、运费险、平台佣金、包装损耗。",action:"用净利表算：售价 − 成本 − 运费 − 佣金 − 退货摊销。"},
+    {t:"押注单一平台、单一账号",script:"“这个号起来了就够了。”",signal:"收入 100% 来自一个账号或一个平台。",action:"至少准备一个内容备份池 + 一个私域承接点。"},
+    {t:"用未授权的字体、音乐、模特图",script:"“网上随便下的，没人管。”",signal:"商用字体、BGM、图库素材没有授权凭证。",action:"建立自己的可商用素材清单，一次配齐长期用。"},
+    {t:"合同不写修改次数与交付标准",script:"“先做，做完再说。”",signal:"无限改稿、无限追加需求。",action:"报价单写明：交付物、格式、修改次数、超限单价、交付时间。"},
+    {t:"个人收款做企业生意",script:"“先个人收，后面再规范。”",signal:"金额变大后无法开票、无法对公、税务风险累积。",action:"月流水稳定后尽早个体户/公司化，走对公与开票。"}
+  ]}
+];
+
+const IP_TOPICS = [
+  {q:"3 个问题，筛掉 80% 的假副业项目",
+   a:"先问三句：① 谁付钱给我，他要的是什么结果？② 我拿到第一笔收入，需要先支出多少？③ 这件事我停 3 个月，收入会不会归零？三问里只要出现“收益来自拉人”“必须先交钱”“收入全靠一个账号”，就不用再往下看了。",
+   k:"假项目 筛项目 判断标准 拉人头"},
+  {q:"我拆了 20 个“月入过万”的案例，只有 3 个能复现",
+   a:"能复现的那 3 个有共同点：客单价 ≥ 300 元、交付能标准化、有复购或长期合同。复现不了的 17 个几乎都靠平台红利期、投流预算、团队人力，或者截图造假。看案例先问一句：“他靠什么获客？”答不出具体渠道的，基本都是编的。",
+   k:"案例 拆解 月入过万 复现"},
+  {q:"做副业第一个月我一分钱没赚，但做对了 3 件事",
+   a:"① 把技能写成能报价的服务清单：做什么、多少钱、几天交；② 在一个平台连发 20 条作品，攒出可展示的案例；③ 把第 1 单的流程、报价、验收全部落成文字模板。第一个月的正确目标不是赚钱，是跑通“有人愿意付钱”这件事。",
+   k:"新手 第一个月 冷启动"},
+  {q:"为什么我劝你别接 9.9 元的单",
+   a:"9.9 元的客户经常要 9 轮修改，沟通成本比交付成本高。健康的结构是：引流款（9.9–19.9，限量、只做标准品）+ 主力款（150–800）+ 月包（800–3000）。低价只用来换评价和案例，不用来换收入。",
+   k:"低价单 定价 引流款 报价"},
+  {q:"零基础做数据标注，真实时薪是多少",
+   a:"公开市场参考：图像框选、文本分类熟练后约 15–30 元/小时；语音转写、医疗法律等垂类能到 30–60 元/小时；质检和项目管理按项目计，日薪 150–400 元。低于 10 元/小时的纯听打、以及要交“会员费优先派单”的平台，不值得做。",
+   k:"数据标注 时薪 兼职收入"},
+  {q:"闲鱼上最好卖的不是商品，是“确定性”",
+   a:"买家在闲鱼怕三件事：怕被骗、怕不专业、怕等。标题写清“多久交付 / 改几次 / 不满意怎么处理”，主图放前后对比，第一句话就给承诺。同样一张主图精修，写清 24 小时交付的能比不写的贵 20–40 元。",
+   k:"闲鱼 标题 确定性 转化"},
+  {q:"电商美工怎么把修图卖成月度月包",
+   a:"把单张报价换成“月度视觉包”：每月 X 张主图 + Y 张详情页 + 3 次活动图，固定价、固定交付日。客户省心，你拿到稳定现金流。起步可报 800–1500 元/月，接 3–5 个就比散单稳。关键动作是先做一份“月度交付清单”再去谈。",
+   k:"美工 月包 复购 现金流"},
+  {q:"AI 出图能不能替代实拍？我拿 5 个类目测了一遍",
+   a:"结论：白底图、场景氛围图、模特换装能替代；需要真实材质和穿着结构的类目（针织、鞋、珠宝）目前还不能——AI 容易改掉纹理和结构。最稳的做法是“实拍一张主图 + AI 延展场景和配色”，成本能降一半，退款率不涨。",
+   k:"AI出图 实拍 商品图 类目测试"},
+  {q:"剪辑接单：30 元一条和 300 元一条差在哪",
+   a:"差四件事：脚本（有没有钩子）、节奏（前 3 秒 + 去停顿）、包装（字幕、花字、音效）、交付（含不含改稿和多平台尺寸）。30 元卖的是剪切，300 元卖的是转化。想涨价先交一版“带脚本的样片”，别等客户提要求。",
+   k:"剪辑 报价 涨价 短视频"},
+  {q:"小红书起号前 30 篇，我只做这一种内容",
+   a:"只做工具型内容：清单、对比、模板、避坑、流程。好处是搜索寿命长、收藏率高、不靠人设也有流量。每篇结构固定：痛点一句 → 3–5 条干货 → 一句“需要的留言”。30 篇之后再决定要不要加人设内容。",
+   k:"小红书 起号 工具型 选题"},
+  {q:"公众号流量主，一个月到底能拿多少",
+   a:"公开行情：万次阅读的流量主收益大约 20–80 元，受广告类型、地区、完读率影响。也就是说 1 万阅读≈几十块。所以公众号真正赚钱的是软文、社群和付费专栏，流量主只当零头，别拿它当主要收入模型。",
+   k:"公众号 流量主 广告收益"},
+  {q:"视频号带货 8 天，佣金 332 元，我学到了什么",
+   a:"三个真相：① 视频号流量来自社交推荐，熟人点赞比算法更关键；② 中老年用户下单快、退货也多，选“看得懂、不用比价”的品；③ 佣金高低全看选品，同一场直播换个品能差 3 倍。332 元不是失败，是拿到了“什么品能卖”的数据。",
+   k:"视频号 带货 佣金 复盘"},
+  {q:"跨境电商新手的第一个坑，不是选品",
+   a:"是合规与资金四项：收款账户、税务（VAT / 销售税）、物流时效承诺、退货规则。这四项没搭好，选品再准也会被冻结或罚款。建议顺序：先跑通一笔真实收款和一次真实发货，再研究选品。",
+   k:"跨境电商 合规 收款 税务"},
+  {q:"TikTok Shop 保证金豁免，账期陷阱要看清",
+   a:"新手路径常见是 90 美元保证金 + 免佣期，但真正要算的是账期：结算通常在确认收货后 7–15 天，达人佣金另扣，退货退款期间资金被占用。备货型卖家要预留 1.5–2 个月现金流，否则会出现“出单越多越缺钱”。",
+   k:"TikTok Shop 保证金 账期 现金流"},
+  {q:"亚马逊 FBA 真实成本表：一张图算清 12 项费用",
+   a:"12 项通常是：采购、头程、关税、平台佣金（约 15%）、FBA 配送费、月度仓储、长期仓储、入库配置费、低库存费、退货处理、广告、汇损与退款。定价用“售价 ≥ 总成本 ÷（1 − 目标毛利）”，别用“成本 × 2”这种粗算。",
+   k:"亚马逊 FBA 成本 定价 费用"},
+  {q:"Temu 供货：出货量好看，为什么还在亏",
+   a:"供货是“平台定价、卖家供货”，利润被核价压得很薄。亏钱常见四个来源：备货超卖不动、退货破损自担、账期占资金、包装人工没算进成本。能活下来靠“单品成本比同行低 10%”或“独家款”，靠铺量必亏。",
+   k:"Temu 供货 核价 亏损"},
+  {q:"Shopee 多站点，一套打法为什么必死",
+   a:"各国差异在价格带（印尼菲律宾偏低、新加坡马来偏高）、物流时效、宗教节日、语言。一套图一套价铺全站点，结果是高价站点没转化、低价站点亏运费。正确做法：先做 1 个站点跑通，再复制“选品逻辑”，不是复制 listing。",
+   k:"Shopee 多站点 本地化 选品"},
+  {q:"独立站投放：ROAS 打不正就别放量",
+   a:"先算保本 ROAS = 1 ÷ 毛利率（毛利 40% → 保本 2.5）。测品用 3–5 组素材、每组 30–50 美元，只留 ROAS ≥ 保本 1.2 倍的组合再放量。每次加预算不超过 20–30%，否则算法会重置学习期。",
+   k:"独立站 ROAS 投放 Shopify 广告"},
+  {q:"我见过最贵的“内部渠道”，收了 6800 块就消失",
+   a:"套路固定：先晒“内部资源 / 官方对接”，再收渠道费、会员费、保证金，收完拉黑，或者给一堆网上能搜到的资料。判断标准只有一条：正规渠道是按结果结算，不是先付资格费。凡先收费再谈资源的，都是卖信息差。",
+   k:"内部渠道 骗局 信息差 保证金"},
+  {q:"招转培：伪造的“成功案例”长什么样",
+   a:"常见特征：聊天记录截图（头像模糊、时间跳跃）、收入截图只截余额不截流水、学员证言用同一套话术、“名额只剩 2 个”的紧迫感。真案例会给你可核对的账号、可联系的人、可退的条款。不给核对的就是假的。",
+   k:"招转培 成功案例 伪造 培训贷"},
+  {q:"刷单诈骗的前 3 单，为什么一定要给你返钱",
+   a:"返钱是成本最低的信任投资：几十元换你后面几千上万的垫资。识别点很明确——任务从“点赞”变成“充值返利”、从“单笔”变成“联单”、从“平台内”变成“下载新 App”，就是进入收割阶段。此时唯一正确动作是停手并留证据。",
+   k:"刷单 返利 诈骗 联单"},
+  {q:"这 5 句话，听到一句就该关掉聊天窗",
+   a:"① “先交押金，做完退你”；② “内部渠道，别外传”；③ “包出单 / 包回本”；④ “加我另一个号，这个号不方便”；⑤ “今天最后一天，名额只剩几个”。分别对应：骗押金、卖信息差、虚假承诺、转移追责、制造紧迫。",
+   k:"话术 识别 骗子 风险信号"},
+  {q:"副业合同里必须写的 4 个条款",
+   a:"① 交付物与格式（几个文件、什么尺寸）；② 修改次数与超限单价（含 2 次，第 3 次起 50 元/次）；③ 付款节点（5:5 或 3:4:3）；④ 违约与版权（源文件是否交付、能否用于作品集）。四句话写进报价单，纠纷能少八成。",
+   k:"合同 报价单 修改次数 版权"},
+  {q:"一个人做内容，怎么排一周的活",
+   a:"周一选题 + 写脚本（2 小时出 5 条），周二周三集中拍摄录制，周四剪辑 + 封面，周五发布 + 互动 + 看数据，周末只做评论和私信承接。核心是批量化：同一天只做同一类工作，任务切换的成本最高。",
+   k:"内容 排期 批量 效率"},
+  {q:"从接单到团队，我先做了哪三张表",
+   a:"① 订单表：客户 / 需求 / 报价 / 交付日 / 状态；② 交付表：每个环节谁做、卡在哪、超时预警；③ 结算表：应收 / 已收 / 待收 / 成本 / 毛利。三张表跑顺才谈得上招人——没有表就招人，等于把混乱放大。",
+   k:"团队 表格 管理 外包"},
+  {q:"LTV 和 CAC：一个公式决定你敢不敢投流",
+   a:"LTV ÷ CAC ≥ 3 才值得放量。LTV = 客单价 × 复购次数 × 毛利率；CAC = 总投放 ÷ 成交单数。举例：客单 200、毛利 50%、复购 2 次 → LTV 200，那 CAC 要压在 66 元以内。打不到这个数，先去提复购，不要加预算。",
+   k:"LTV CAC 投流 公式 私域"},
+  {q:"能睡得着的钱：我给自己划的 4 条红线",
+   a:"① 不垫资、不押超过可承受亏损的货；② 不做需要拉人头才有收益的模式；③ 不碰伪造资质、代实名、跑分这类事；④ 单一收入不超过总收入的 60%。这四条不是为了赚更多，是为了坏月份还能继续做。",
+   k:"红线 风险 合规 底线"},
+  {q:"为什么我不做“包教包会”的课",
+   a:"因为“会”不是我能单方面交付的，它取决于你投入的时间和执行。我能承诺的是：课程内容、答疑响应、作业批改、不满意退款窗口。承诺结果的人，最后都在承诺退款。",
+   k:"知识付费 承诺 退款 课程"},
+  {q:"月流水 3 万和月入 3 千，差的不是努力",
+   a:"差在结构：3 千是卖时间（一单一结、无复购）；3 万通常是卖方案或卖资产（月包、模板、课程、代运营）。同样 8 小时，前者线性，后者可复制。升级路径：单次交付 → 标准化套餐 → 月度服务 → 可复用资产。",
+   k:"收入结构 月流水 复购 资产"},
+  {q:"2026 年我还在做的 3 个项目，和放弃的 7 个",
+   a:"还在做：电商视觉月包、AI 商品图、知识型内容（长尾获客）。放弃的：无货源铺货（平台打压）、低价剪辑（被 AI 压价）、拉人头分销（不合规）、代实名（违法）、刷单相关一切、要垫资的任务平台、纯流量主（太薄）。",
+   k:"2026 项目 取舍 放弃"},
+  {q:"主图前 3 张，分别该放什么？",
+   a:"第 1 张解决“这是什么”：白底或干净场景，产品占 70% 以上；第 2 张解决“为什么买你”：一个核心卖点加一句大字；第 3 张解决“凭什么信”：材质细节或尺寸对比。之后才是赠品、场景、参数。把促销大字放第一张，点击率一定掉。",
+   k:"主图 电商视觉 五张图 点击率"},
+  {q:"一张主图里，最多放几个卖点？",
+   a:"一个。买家看图只有 3 秒，3 秒只能记住一句话。要多个卖点就做多张主图跑 A/B，别堆在一张里。文案超过 12 个字，手机上基本看不清。",
+   k:"主图 卖点 文案 字数"},
+  {q:"详情页第一屏，为什么放痛点而不是品牌故事？",
+   a:"用户是带着疑问点进来的，第一屏必须回答“这跟我有什么关系”。推荐结构：痛点场景 → 解决方案 → 3 个证据（材质、实测、资质）→ 参数 → 售后 → 关联推荐。品牌故事放最后，转化率反而更好。",
+   k:"详情页 第一屏 结构 痛点"},
+  {q:"白底图和场景图，先做哪个？",
+   a:"先白底。白底是平台合规和主图的基础（部分类目强制），也是所有场景图、模特图的素材源。白底拍对（无影、边缘干净、颜色准），后面用 AI 延展场景才不会脏。",
+   k:"白底图 场景图 拍摄 顺序"},
+  {q:"抠图边缘总是“毛”，怎么根治？",
+   a:"三个原因：原图分辨率不够、产品与背景颜色接近、用魔棒硬抠。正确做法是高分辨率原图 + 钢笔或蒙版分通道，边缘留 1px 过渡，最后用内阴影压一下轮廓。毛绒、毛发类必须先拍黑底再拍白底，两张合成。",
+   k:"抠图 边缘 毛发 蒙版"},
+  {q:"电商图里的“高级感”到底靠什么？",
+   a:"三件事：留白（主体不超过画面 60%）、光比（有主光有暗部，不是全平光）、色彩克制（一个主色加一个点缀色）。加渐变、加光斑、加二十个贴纸，只会显廉价。",
+   k:"高级感 留白 光比 配色"},
+  {q:"客户说“再大气一点”，怎么翻译成人话？",
+   a:"先反问三个具体项：是要更空（留白多）、更亮（提曝光）、还是更贵（换材质换背景）？“大气”通常等于信息更少、对比更强、底色更沉。给两版对比图让他选，比反复改八版快。",
+   k:"改稿 大气 沟通 需求确认"},
+  {q:"一套详情页该收多少钱？（2026 参考）",
+   a:"公开市场区间：单屏 80–200 元；标准 8–12 屏 800–2500 元；含文案策划 2000–5000 元；大促专题页 3000 元起。低于 500 元做整套的，基本靠套模板，很难有转化。报价按“屏数 × 单屏价 + 策划费”报，比一口价好谈。",
+   k:"详情页 报价 收费 单价"},
+  {q:"手机端看图，字号最小多少？",
+   a:"正文不低于 24px、标题不低于 40px、辅助说明不低于 20px（按 750 宽设计稿）。手机实际显示会缩到一半左右，小于 20px 就是一堆蚂蚁。所有关键信息放画面上半部，因为详情页首屏只露一半。",
+   k:"字号 手机端 可读性 尺寸"},
+  {q:"怎么把视觉做成可复用的“模板库”？",
+   a:"按“品类 × 版式”建：每个品类沉淀 3 套主图版式（白底、场景、卖点）加 1 套详情页骨架，全部做成可替换的图层组。做完 5 个客户你会发现 60% 的活是拼装，接单速度能翻倍，模板本身还能单独卖钱。",
+   k:"模板库 复用 效率 图层"},
+  {q:"跨境选品，先看“重量”还是“需求”？",
+   a:"先看重量和体积，再看需求。跨境物流按体积重计费，一个 2kg 的品，头程加尾程就能吃掉 30% 的毛利。经验区间：500g 以下的小件轻货最容易起量；重货必须有高客单或本地仓支撑。",
+   k:"跨境 选品 重量 物流成本"},
+  {q:"新手第一个跨境平台，选哪个最省学费？",
+   a:"看你手里有什么：有内容能力 → TikTok Shop（90 美元保证金门槛低）；有货源 → Temu、速卖通做供货或半托管；什么都没有 → Shopee 台湾或马来站点练手。别一上来就做亚马逊 FBA，压货加广告能烧掉半年预算。",
+   k:"跨境 平台选择 新手 门槛"},
+  {q:"跨境退货率一般多少算正常？",
+   a:"服饰类 15–30% 属正常，3C 类 5–10%，家居 3–8%。超出这个区间，通常是尺码表不准、图片与实物差太多、或物流太慢。控退货最有效的不是客服话术，是把尺码表和实拍图做准。",
+   k:"退货率 跨境 尺码表 售后"},
+  {q:"一款产品上架前，必须准备好的 5 样东西？",
+   a:"① 合规认证（CE、FCC、儿童类 CPC）；② 英文 listing（标题、5 点、描述、关键词）；③ 7 张主图加视频；④ 包装与条码（FNSKU、UPC）；⑤ 售后话术与退货地址。少一样就可能被下架，或者卡在入仓。",
+   k:"上架 listing 认证 条码 合规"},
+  {q:"跨境收款，为什么要用两个通道？",
+   a:"单一通道出问题（风控冻结、审核、汇率波动）会直接卡住现金流。常见组合是“平台官方收款 + 第三方（Payoneer、空中云汇、PingPong）”，按费率和提现速度分配。别把全部资金放在一个账户里。",
+   k:"跨境 收款 现金流 风控"},
+  {q:"广告 ACOS 多少算健康？",
+   a:"看毛利：ACOS 低于毛利率就是不亏。毛利率 40% 时，ACOS 控制在 25–35% 属健康；新品期可以短期放到 50–60% 换排名，但必须设止损（比如 14 天没改善就砍词）。算不清毛利就投广告，是最常见的亏钱方式。",
+   k:"ACOS 广告 亚马逊 毛利"},
+  {q:"跨境客服，哪三个时段必须秒回？",
+   a:"目标市场当地 20:00–23:00（下单高峰）、平台大促开始前 2 小时、以及任何差评或纠纷出现后的 12 小时内。跨境差评权重极高，一条 1 星可能让 listing 掉一半流量，处理速度比话术重要。",
+   k:"客服 差评 时效 权重"},
+  {q:"“海外仓”什么时候值得上？",
+   a:"当日均单量稳定在 20–30 单/sku，且时效已经成为主要差评来源时。海外仓能压时效、提转化，但占用资金、放大库存风险。新手先跑“直发 + 小批量试单”，别一上来就压一柜货。",
+   k:"海外仓 库存 时效 资金"},
+  {q:"汇率波动，怎么不吞掉利润？",
+   a:"定价时按“汇率下浮 3–5%”留缓冲；大额备货用远期结汇锁定；每月对一次“实际回款与报价汇率”的差额。年波动 5% 很常见，等于白干一个月利润。",
+   k:"汇率 结汇 定价 利润"},
+  {q:"跨境最容易被忽略的合规红线是什么？",
+   a:"四条：① 侵权（商标、专利、版权图）；② 认证缺失（电子、儿童、化妆品）；③ 虚假宣传（“最”字、疗效）；④ 税务申报（VAT、销售税）。踩中轻则下架扣款，重则封店冻结资金，申诉周期以月计。",
+   k:"合规 侵权 认证 税务 红线"},
+  {q:"新店前 30 天，只该盯哪 3 个数据？",
+   a:"点击率（主图）、转化率（详情和价格）、退款率（品质和描述）。其他数据先别看。30 天内把这三项做到类目均值以上，再谈投放；做不到就改图改价，不要加预算。",
+   k:"新店 数据 点击率 转化率 退款率"},
+  {q:"拼多多和淘宝，运营逻辑差在哪？",
+   a:"拼多多是“价格带 + 爆款”逻辑，比价机制决定流量，薄利高频；淘宝是“关键词 + 人群”逻辑，靠搜索承接和老客复购。同一款货，拼多多拼供应链成本，淘宝拼视觉和内容。",
+   k:"拼多多 淘宝 逻辑 比价 搜索"},
+  {q:"价格战打不动，还有哪三条路？",
+   a:"① 组合装、加量装，让比价失去参照；② 换规格（尺寸、颜色、套装）把标品做成非标；③ 提服务（次日达、无理由退、赠品），把“便宜”换成“值”。直接跟价的人，最后都没利润。",
+   k:"价格战 差异化 组合装 规格"},
+  {q:"标品和非标品，运营重点有什么不同？",
+   a:"标品（数据线、纸巾）比价激烈 → 拼价格带、拼评分、拼销量背书；非标（服饰、家居）→ 拼图片、拼款式、拼内容。标品靠供应链，非标靠视觉和选款。",
+   k:"标品 非标 运营 视觉 供应链"},
+  {q:"一个新品上架，前 7 天要做什么？",
+   a:"第 1 天：标题覆盖核心词加 3 个长尾词，5 张主图齐全；第 2–3 天：用合规方式做 10–20 单基础销量；第 4 天：小额直通车测点击率；第 5–7 天：看数据决定加价还是改图。7 天数据不达标，直接换品。",
+   k:"新品 上架 七天 测款 直通车"},
+  {q:"直通车、多多搜索，日预算怎么定？",
+   a:"按“能承受的测试成本”定，不是按“想卖多少”定。新品期每天 50–100 元测 3–5 个词，跑 3 天看点击率与转化；ROI 高于保本线再加 30%。一天烧几百还零转化，都是在给平台交学费。",
+   k:"直通车 预算 测词 投产比"},
+  {q:"差评和纠纷，怎么处理才不掉权重？",
+   a:"24 小时内响应，先解决再讲理；能补偿就补偿（小额红包、补发），别纠缠对错；把高频差评原因前置写进详情页（尺码、色差、安装）。差评不可怕，怕的是同一个原因反复出现。",
+   k:"差评 纠纷 权重 客服"},
+  {q:"大促前 15 天，该做什么准备？",
+   a:"① 备货按去年同期 ×1.5；② 主图和详情做“大促版”，价格机制写清；③ 客服排班与快捷话术；④ 检查活动报名与库存同步；⑤ 老客召回（短信、社群）。大促当天再改，来不及。",
+   k:"大促 备货 活动 客服 老客"},
+  {q:"无货源、一件代发，为什么越来越难做？",
+   a:"平台在打击重复铺货与同质化描述，价格透明没有利润空间，上游一断货就是差评加罚款。真要做，只能做“信息差 + 服务差”的细分（本地服务、定制、稀缺款），纯搬运没有未来。",
+   k:"无货源 一件代发 铺货 平台规则"},
+  {q:"一个人能同时运营几个店？",
+   a:"成熟店 2 个是上限，新店 1 个。因为每个店每天都要处理客服、发货、评价、活动、内容。同时开 5 个店的，结果通常是 5 个都半死。要做多店，先把 SOP 写出来，再招人。",
+   k:"多店 人力 管理 SOP"},
+  {q:"接单平台那么多，先上哪几个？",
+   a:"按技能挑：设计剪辑 → 站酷、特赞、小红书；文案 → 猪八戒、公众号投稿；跨境单 → Fiverr、Upwork；本地服务 → 闲鱼和同城群。先在一个平台做深（10 单好评），再铺第二个。",
+   k:"接单平台 渠道 站酷 Fiverr 闲鱼"},
+  {q:"第一单没有案例，怎么报价？",
+   a:"前 3 单按“成本价 + 换案例授权”报：价格低于市场 20–30%，条件是作品可用于作品集并给一条评价。第 4 单起恢复市场价。白送 10 单的人，通常换来的是白干。",
+   k:"第一单 报价 案例 作品集"},
+  {q:"客户砍价，怎么让价而不掉价？",
+   a:"不降单价，改交付：减数量（5 张减到 3 张）、减修改次数、延长交付期、去掉源文件。任选其一，价格自然下来，你的时间价值没被砍。",
+   k:"砍价 让价 交付范围 谈判"},
+  {q:"怎么判断一个客户值不值得接？",
+   a:"三个信号：① 需求描述清楚（有参考、有尺寸、有 deadline）；② 愿意先付定金；③ 决策人就在对话里。三条缺两条，大概率是磨人的单，宁可不接。",
+   k:"客户 判断 需求 定金"},
+  {q:"定金和尾款，怎么收最安全？",
+   a:"标准 5:5 或 3:4:3（预付、中期、交付）。300 元以下可全款先付；1000 元以上必须收 30–50% 定金；不接受“做完一起结”的大额单。收款走平台担保或对公，别只靠聊天记录。",
+   k:"定金 尾款 收款 风险"},
+  {q:"交付后被“无限改稿”，怎么提前防？",
+   a:"报价单写清四句：含 2 次修改；第 3 次起 50 元/次；超范围需求重新报价；修改须一次性汇总提出。这四句写进去，改稿纠纷能少八成。已经发生的，按次收费，别心软。",
+   k:"改稿 报价单 条款 修改次数"},
+  {q:"一个人接单，怎么把交付速度提上去？",
+   a:"三件事：模板化（常用版式存成模板）、清单化（每单按同一张清单交付）、批量化（同类活集中做）。速度来自“减少决策”，不是“干得更快”。",
+   k:"效率 模板 清单 批量"},
+  {q:"接单收入不稳定，怎么平滑？",
+   a:"把收入做成三层：散单（现金流）+ 月包（底盘，2–3 个客户）+ 资产（模板、课程、素材，被动）。目标是月包覆盖固定支出，散单只做增量。只靠散单的人，永远在等下一个月。",
+   k:"收入 稳定 月包 资产 现金流"},
+  {q:"要不要注册个体户？",
+   a:"月流水稳定超过 1 万、或客户要求开票时，就该注册。个体户成本低（一年几百到一两千代账），能对公收款、能开票、能签合同。长期用个人账户收企业款，税务和纠纷风险都在累积。",
+   k:"个体户 注册 开票 税务"},
+  {q:"接单久了，怎么从“卖时间”转成“卖方案”？",
+   a:"从“接需求”变成“给方案”：客户要一张主图，你给“三个卖点方向 + 主图 + 详情首屏”的套餐；从按件报价变成按项目、按月报价。当客户开始问“你觉得怎么做更好”，你就完成升级了。",
+   k:"升级 方案 报价 咨询"},
+  {q:"AI 出图，为什么同样的提示词别人出得好？",
+   a:"差别在四件事：模型版本、参考图（垫图）、参数（比例、采样、风格强度）、后期。文字描述只占三成。做法：先垫一张构图参考，再按“主体 + 场景 + 光线 + 材质 + 镜头”四段式写，最后固定 seed 出系列。",
+   k:"AI出图 提示词 垫图 seed 参数"},
+  {q:"给客户做 AI 商品图，怎么保证“不像 AI”？",
+   a:"三个硬指标：① logo 和文字必须是原品（后期贴回，不靠模型生成）；② 材质纹理（针织、皮革、金属）要有真实高光和褶皱；③ 光影方向与场景一致。三点做到基本看不出；只要文字糊、纹理平，一眼假。",
+   k:"AI商品图 真实感 logo 材质 光影"},
+  {q:"电商主图用 AI 出，会不会违规？",
+   a:"会。平台要求主图真实反映商品：颜色、结构、配件不能变；白底图不能加场景；不能拼接非本商品的元素。合规做法是“AI 只做背景、光效、场景延展”，主体用实拍或 3D 渲染，并按平台规则标注。",
+   k:"电商主图 AI 违规 平台规则 白底"},
+  {q:"一张图要出多少个方案才够选？",
+   a:"一个方向出 4 张，一次给客户 2 个方向、共 8 张。少于 4 张没有可比性，多于 8 张客户会失焦。保存 seed 与提示词，客户选中后能批量延展同风格。",
+   k:"出图 方案 数量 客户 选择"},
+  {q:"AI 换背景，边缘和投影怎么处理才自然？",
+   a:"三步：① 抠图边缘留 1px、羽化 0.5–1px；② 按新场景光位补投影（长投影 + 接触阴影两层）；③ 统一色温与噪点，整体加 1–2% 颗粒。只换背景不补投影，是最容易被看出假的地方。",
+   k:"换背景 投影 抠图 自然 后期"},
+  {q:"数字人口播，什么场景能真用？",
+   a:"课程讲解、产品说明、内部培训、多语言版本这几类能真用——观众不期待“人味”，只期待信息清楚。带货、种草、情感类不建议，口型和情绪撑不住，转化反而更差。",
+   k:"数字人 口播 场景 课程 多语言"},
+  {q:"数字人怎么做出“不像播报机”的效果？",
+   a:"四个调整：语速放慢 5–10%、每 2–3 句加一次停顿、句尾降调、画面每 15–20 秒切一次景别（近景、中景、画面插入）。脚本里加口语词（“说白了”“你看”），比换模型提升更明显。",
+   k:"数字人 播报 语速 停顿 景别"},
+  {q:"克隆自己的声音，要注意什么？",
+   a:"三件事：① 授权（只用自己或已获书面授权的音色）；② 素材质量（安静环境、10–20 分钟、语速稳定）；③ 使用边界（不冒充他人、不接“名人音色”单）。用他人音色做商用属侵权。",
+   k:"声音克隆 授权 音色 合规"},
+  {q:"AI 配音，为什么听着“假”？",
+   a:"因为缺三样：气息（换气声）、重音（每句只强调一个词）、停顿（标点不等于停顿）。修法：手动加停顿标记、把长句拆短、给关键词加轻微重读，再叠一层环境底噪。",
+   k:"AI配音 气息 重音 停顿 自然"},
+  {q:"用 AI 做详情页文案，怎么不被判“AI 味”？",
+   a:"三个改法：删掉形容词（“极致”“匠心”），换成可验证的事实（“3 秒吸 500ml”）；每段不超过 2 行；加入一个具体使用场景（“放包里不漏”）。AI 起草、人改写，比例大约 7:3。",
+   k:"文案 AI味 详情页 改写 卖点"},
+  {q:"AI 出图能不能直接商用？版权怎么算？",
+   a:"分两层：图本身的著作权归属，各国规则和平台条款都不同；但你上传的参考图、品牌元素必须你有权使用。商用前做三件事：查模型服务条款、不用他人 IP 形象、保留生成记录。",
+   k:"商用 版权 AI 条款 侵权"},
+  {q:"AI 修图，哪些活它现在还干不好？",
+   a:"四类：① 精确的文字排版与字体（会糊）；② 复杂结构的对称（鞋、机械、建筑）；③ 手部与多人交互；④ 需要绝对还原的材质细节（珠宝、针织）。这四类别硬上，返工成本比手做还高。",
+   k:"AI修图 边界 文字 对称 手部"},
+  {q:"批量出图，怎么保证 50 张风格统一？",
+   a:"固定三样：同一模型与版本、同一 seed 区间、同一套提示词模板（只替换主体与颜色变量）。再用同一套后期预设（曲线、锐化、颗粒）跑批处理。风格统一靠“减少变量”，不靠“描述得更细”。",
+   k:"批量出图 风格统一 seed 模板"},
+  {q:"给客户报价，AI 提效的部分要不要让利？",
+   a:"不让。报价按“交付结果”定，不按“我花了多久”定。AI 让你从 3 小时变 20 分钟，那是你的效率红利；客户要“三版可选 + 24 小时交付”，价值反而更高，可以按加急收费。",
+   k:"报价 AI 提效 定价 加急"},
+  {q:"视频号、抖音的 AI 视频，平台会限流吗？",
+   a:"看内容质量与标注：低质拼接、口型错位、画面闪烁容易被判低质；部分平台要求标注“AI 生成”。合规做法：AI 只做素材与特效、以真人出镜或真实产品为主、按要求加标识。",
+   k:"AI视频 限流 标注 平台 合规"},
+  {q:"想做“AI 绘画教学”，第一批内容做什么？",
+   a:"做“可复现的三件事”：一个具体品类的出图流程（如白底图）、一组提示词模板、一次翻车复盘（为什么出错、怎么修）。这三类收藏率高，也最容易转成付费模板。",
+   k:"AI教学 内容 选题 模板 复盘"},
+  {q:"AI 工具这么多，怎么选不踩坑？",
+   a:"三条标准：① 有免费额度能先验证；② 输出可导出、不锁死格式；③ 隐私条款允许商用。别一次性买年费全家桶——工具半年换一轮，先用月付验证真实使用频率。",
+   k:"AI工具 选择 订阅 避坑"},
+  {q:"客户要“AI 一键生成”，怎么沟通期待？",
+   a:"先给“能”和“不能”两张清单：能（背景、配色、场景延展、批量变体）；不能（改结构、生成精确文字、保证 100% 还原）。用一张对比图说明差别，比口头解释有效十倍。",
+   k:"AI 客户沟通 期待 需求 对比"},
+  {q:"AI 出图 + 人工精修，工时怎么分？",
+   a:"健康比例大约 3:7——AI 出 4 版构图（30%），人工做主体还原、文字、投影、色彩统一（70%）。反过来（AI 出图直接交）看起来快，返工和退款会吃掉利润。",
+   k:"AI 精修 工时 比例 交付"},
+  {q:"学会 AI 之后，最该补的能力是什么？",
+   a:"审美判断和需求翻译。AI 把“执行”变成几秒钟，剩下的差距在：看得出哪张能卖、听得懂客户那句“再高级一点”指什么。这两项，AI 短期替代不了。",
+   k:"AI 能力 审美 需求 翻译"},
+  {q:"开网店第一步，注册哪种主体？",
+   a:"个人店（无需执照、门槛低，部分类目受限）；个体户（能开票、能对公，一年成本几百到两千）；公司（能做品牌和分销，但记账要求高）。建议先做个人店验证需求，月流水稳定过万再升个体户，别一上来就注册公司。",
+   k:"开店 注册 个体户 公司 营业执照"},
+  {q:"平台保证金有几种？什么情况会被扣？",
+   a:"常见三类：类目保证金（按类目浮动）、活动保证金（报名大促追加）、违规追加保证金。被扣的典型是售假、虚假发货、纠纷率超标、类目错放。保证金不是成本是押金，但要按“可能被扣”留风险预算。",
+   k:"保证金 类目 违规 扣款"},
+  {q:"新手期考核，哪个指标最容易被忽略？",
+   a:"发货时效和纠纷率。多数人只盯销量，但“48 小时发货率”“纠纷介入率”权重很高，两项不达标直接限流。前 30 单宁可不赚钱，也要保证按时发货、主动售后——新手期丢的流量，后面要花十倍补。",
+   k:"新手期 考核 发货 纠纷率 限流"},
+  {q:"违规扣分到多少会被清退？",
+   a:"各平台不同，多数在一般违规累计 12 分、严重违规 24–48 分区间触发降权或清退（以平台当期规则为准）。关键动作：每月看一次规则中心和体检中心，别等扣分短信；申诉有时效，超时不候。",
+   k:"违规 扣分 清退 申诉 规则"},
+  {q:"类目选错，怎么补救？",
+   a:"两条路：新开店铺（成本高但干净），或按平台规则申请类目变更（部分平台允许，需补资质）。先确认错在哪：资质不全、还是价格带不匹配。注意改类目后原销量权重通常归零，等于重新起店。",
+   k:"类目 选错 变更 资质"},
+  {q:"标题怎么写才有人点？",
+   a:"三段式：核心品类词（用户一定搜的词）+ 属性词（材质、场景、人群）+ 差异词（“不易变形”“加厚”）。别堆品牌名和形容词。写完念一遍，念着别扭的，用户也搜不到。",
+   k:"标题 关键词 点击 搜索"},
+  {q:"封面和标题，哪个更影响点击？",
+   a:"封面决定“看不看”，标题决定“点不点”。实操顺序：先用封面抢注意力（对比、人物、大字），再用标题给理由（数字、结果、限定）。两个都要做，别指望单靠一个。",
+   k:"封面 标题 点击率 内容"},
+  {q:"完播率低，先改哪一处？",
+   a:"前 3 秒。三秒内必须出现结果画面、冲突提问或强反差；最常见错误是“大家好我是…”开场。改完前 3 秒再看完播率，通常能提升 20–50%，比换选题见效快。",
+   k:"完播率 前3秒 开头 短视频"},
+  {q:"什么时间发内容最好？",
+   a:"先按人群作息猜，再用自己数据验证。上班族内容：早 7–8 点、午 12–13 点、晚 20–23 点；宝妈内容：上午 9–11 点、午后 14–16 点。连发两周同一时段比数据，别信“通用最佳时间”。",
+   k:"发布时间 时段 数据 验证"},
+  {q:"一个人做多平台分发，怎么省力？",
+   a:"一次生产、多次改写：主平台做长内容，其他平台取其中一段做短内容，标题封面按平台习惯重做。别原样搬运——同一张图在抖音和小红书的点击率能差一倍。",
+   k:"多平台 分发 搬运 改写"},
+  {q:"剪辑节奏怎么定？",
+   a:"按信息密度定：口播类每 3–5 秒一个画面变化，产品展示每 2–3 秒一个动作，教程类可以 6–8 秒。判断标准很土但有效：你自己看一遍，会不会想划走。",
+   k:"剪辑 节奏 卡点 完播"},
+  {q:"客户一直拖尾款，怎么催不撕破脸？",
+   a:"三步：① 交付当天发“验收单 + 付款链接”，把节点说清；② 到期前 2 天提醒（“按约定今天到期，需要我发新链接吗”）；③ 逾期后停止新增服务，只保留已完成部分。全程留文字记录，别只打电话。",
+   k:"催款 尾款 账期 客户"},
+  {q:"什么样的单该拒？",
+   a:"四类：预算低于成本线、需求说不清又不去确认、要求先做后付的大额单、让你“照同行做”的单（侵权风险）。拒单话术：“这个需求我做不好，容易耽误你，我推荐你找更合适的人。”",
+   k:"拒单 客户 风险 侵权"},
+  {q:"涨价怎么说出口？",
+   a:"提前通知加缓冲：新价格从下月起执行，本月按原价；再给一个“锁定旧价”的条件（如预付 3 个月）。理由讲“成本与交付标准提升”，不讲“我缺钱”。",
+   k:"涨价 报价 老客户 通知"},
+  {q:"老客户复购，怎么主动创造需求？",
+   a:"按使用周期提醒：主图 3 个月一换（换季上新）、详情页大促前更新、视频每月 4 条。把“什么时候该做什么”做成一张日历发给客户，复购率比等客户想起来高得多。",
+   k:"复购 老客户 日历 主动"},
+  {q:"接单要不要开发票？没票怎么办？",
+   a:"客户是企业基本都要票。没有主体时可选：平台代开、税务大厅代开（按劳务或经营所得）、或走对方认可的合同加收据。长期靠“不开发票”低价接单，会把自己锁在小客户里。",
+   k:"发票 开票 税务 合同"},
+  {q:"副业收入怎么算才不亏？",
+   a:"把隐性成本算进去：设备折旧（电脑按 3 年摊）、软件订阅、学习时间、以及没接单的空档。很多人算完发现时薪比想象低一半——这不是坏事，是定价的依据。",
+   k:"成本 核算 时薪 定价"},
+  {q:"现金流为什么比利润重要？",
+   a:"利润是账面的，现金流是能不能继续干。三条硬规则：预付款不低于 30%；同一个月不压超过 2 个大单的垫资；留足 3 个月固定支出的现金。断现金流的小团队，多半死于“单子太多”。",
+   k:"现金流 垫资 预付款 风险"},
+  {q:"副业记账，最少记哪几项？",
+   a:"四列就够：日期、项目、收入、支出（细分工具/素材/推广）。每月看一次：哪个客户贡献最多、哪类支出最没回报。记账的目的不是报税，是砍掉不赚钱的活。",
+   k:"记账 财务 客户 支出"},
+  {q:"做了三个月没结果，怎么判断该不该继续？",
+   a:"看三个先行指标：有没有人主动咨询、咨询到成交的比例、有没有出现复购或转介绍。三个月零咨询 → 获客方式有问题；有咨询不成交 → 报价或交付有问题；有成交不复购 → 交付质量或需求选错。",
+   k:"坚持 复盘 指标 转化"},
+  {q:"家人不支持做副业，怎么办？",
+   a:"别辩论，用最小成本证明：先只投入每天 1 小时、不投钱、不影响主业；拿到第一笔真实收入再沟通。用“这个月多赚了 800 块”比“这个行业很有前景”有说服力一百倍。",
+   k:"家人 反对 沟通 心态"},
+  {q:"上班加副业，时间怎么排才不崩？",
+   a:"三段制：工作日早 40 分钟（回复与排期）、午休 30 分钟（沟通）、晚上 90 分钟（交付），周末留半天做批量生产。硬规则：不接需要随时待命的单，副业不侵占睡眠——崩一次，恢复要一个月。",
+   k:"时间管理 上班 副业 排期"},
+  {q:"为什么“学了很多课”还是没开始？",
+   a:"因为学习有即时反馈，做事没有。破法：学习时间砍到 20%，剩下 80% 强制产出——今天必须发出 1 条内容、报 1 个价、问 1 个客户。产出量决定你什么时候赚到钱，课程数量不决定。",
+   k:"学习 执行力 拖延 产出"},
+  {q:"什么信号说明可以全职做？",
+   a:"三个条件同时满足：副业连续 6 个月收入不低于主业的 70%；有 6 个月生活费的现金储备；客户来源不全靠单一渠道。三条缺一条，就先兼职跑，别赌。",
+   k:"全职 判断 现金流 收入"},
+  {q:"怎么建自己的提示词库？",
+   a:"按“场景 × 品类”存：一个场景一组模板（白底图、场景图、模特图），每组固定结构（主体 + 场景 + 光线 + 材质 + 镜头 + 负面词）。每条都标注“生成结果好不好用”，三个月后你就有一套只属于自己的资产。",
+   k:"提示词库 AI 模板 积累"},
+  {q:"有哪些能真省时间的自动化？",
+   a:"三类最值：素材归档（按客户和项目自动命名）、交付通知（模板加链接自动发）、内容排期（提前批量排好）。别做复杂工作流，先把“每天重复三次以上”的动作自动化。",
+   k:"自动化 效率 工具 流程"},
+  {q:"素材库怎么建才用得上？",
+   a:"三层结构：可商用底图（背景、纹理）、可复用组件（按钮、标签、边框）、项目归档（按客户加日期）。命名规则统一（品类_用途_日期）比分类方法更重要——找不到的素材等于没有。",
+   k:"素材库 归档 命名 复用"},
+  {q:"“代运营保效果”的坑在哪？",
+   a:"凡是承诺“保销量、保排名、保回本”的代运营，本质是把风险转给你：先收服务费，效果不达标就归因“你的产品不行”。判断标准：正规代运营按服务内容和周期收费；流量本来不可控，敢写“不达标退款”的极少。",
+   k:"代运营 保效果 骗局 服务费"},
+  {q:"卖“铺货/采集软件”的为什么危险？",
+   a:"两类风险：① 软件采集他人图片和文案，直接构成侵权，店铺被投诉下架；② 批量铺货触发平台“重复铺货”规则，轻则降权限流、重则封店。花钱买“自动化违规”，是最典型的负收益。",
+   k:"铺货软件 采集 侵权 封店"},
+  {q:"代写、代考、代实名这类“高薪兼职”为什么不能碰？",
+   a:"三条：代写论文作业涉学术不端；代考涉代替考试类违法；代实名（出租出借账号、银行卡）直接涉帮信罪与洗钱。这三类不是“灰色”，是明确违法，金额越大量刑越重。看到“日结高价、只需身份证”就该停。",
+   k:"代写 代考 代实名 帮信罪 违法"}
+];
+
+/* ================= 兼职灰产避坑识别库 ================= */
+const PIT_CASES = [
+  {id:"shuadan",title:"刷单返利 / 点赞关注返佣",risk:"fraud",riskLabel:"资金诈骗",scenes:[],sceneLabels:[],
+   summary:"先用小额返利建立信任，再以“联单”“操作失误”“账户冻结”为由诱导持续垫资。",
+   logic:["第一步：在短视频、微信群、招聘平台发布“宝妈居家刷单”“点赞返佣”广告，引导下载指定App或进入外部网站。","第二步：前几单真实返现，金额从几元到几十元不等，让受害者放下戒备。","第三步：以“加会员提高佣金”“联单任务必须做完才能提现”为由，要求充值垫资，金额逐级放大。","第四步：当受害者要求提现时，以“操作失误”“数据异常”“账户被冻结”等理由拒绝，继续诱导“解冻金”“保证金”。"],
+   legal:["刷单行为本身涉嫌虚假宣传与不正当竞争，不受法律保护。","以刷单为名骗取垫资，属于典型的电信网络诈骗。","组织者可能构成诈骗罪；参与者若明知虚假仍协助推广，也可能承担相应法律责任。"],
+   signals:["任何要求先垫资、先充值、先交“保证金”的兼职，一律拒绝。","“先返小钱”是诱饵，不是可信证明。","要求下载陌生App、点击不明链接、登录外部网站的，直接停止。"],
+   caseText:"湖北枝江孔女士被“宝妈居家刷单”广告吸引，前期获得小额返利后，对方以“加会员提高佣金”为由诱导其下载另一款App，任务从点赞变成充值返利，最终以“联单任务”“操作失误”等理由要求不断充值，损失惨重。警方定性为典型刷单返利类诈骗。"},
+  {id:"shougong",title:"手工活代加工 / 串珠押金",risk:"fraud",riskLabel:"资金诈骗",scenes:["mom"],sceneLabels:["宝妈专项"],
+   summary:"以“零门槛、日赚百元”吸引宝妈、退休人员，核心是收取材料押金后阻断回收。",
+   logic:["以“十字绣、串珠、组装”等手工活为幌子，宣称按件计酬、在家可做。","接单前要求支付“材料押金”“材料包费用”，承诺成品寄回后全额退还并支付加工费。","前期小额订单真实返款，制造“能正常结算”的假象。","受害者加大投入、批量订购材料包后，对方以“质量不合格”“账户负数”“任务未完成”等理由拒绝回收或退款，甚至要求继续购买充值卡、交付现金。"],
+   legal:["以非法占有为目的，虚构回收承诺骗取押金，构成诈骗罪。","正规手工活合作不会要求劳动者先行支付材料费或押金。","央视《法治在线》将此案定性为“刷单返利套路的新变种”。"],
+   signals:["凡是接单前先交押金、材料费、会员费的，直接判定为高风险。","“买材料包—做成品—高价回收”的闭环，本质是押金盘。","要求购买购物卡并提供卡密、要求线下交付现金的，是诈骗洗钱手法。"],
+   caseText:"成都警方侦破的串珠代加工系列案中，70多位宝妈被骗。一名被害人从购买3份材料包（1140元）开始，前两次顺利回款后，一口气订购1000余份材料包，花费40余万元，随后被拉黑。警方查明，骗子将回收的串珠拆解后重新包装，再以380元/包卖给新的被害人，形成封闭骗局，涉案金额超460万元。"},
+  {id:"paofen",title:"跑分 / 代收款 / 出借银行卡",risk:"criminal",riskLabel:"刑事风险",scenes:["campus","mom"],sceneLabels:["校园兼职","宝妈专项"],
+   summary:"以“高薪兼职”为名，利用个人银行卡、微信、支付宝为赌博、诈骗资金过账，直接触犯帮信罪。",
+   logic:["以“刷单赚快钱”“高薪兼职”“借用收款码”“炒虚拟币”等名义招募“跑分”人员。","要求提供本人银行卡、微信/支付宝收款码，或配合进行人脸识别、验证码验证。","资金进入个人账户后迅速转出至指定账户，个人按流水比例获取“佣金”。","账户实际被用于接收赌博网站赌资、电信诈骗赃款，参与者成为洗钱链条的一环。"],
+   legal:["《刑法》第二百八十七条之二：帮助信息网络犯罪活动罪。","明知他人利用信息网络实施犯罪，仍提供支付结算等帮助，情节严重的，处三年以下有期徒刑或者拘役，并处或者单处罚金。","出售、出租本人银行账户、支付账户三个以上，且账户流入资金三十万元以上的，属于“情节严重”的认定情形之一。","留下案底将影响就业、升学、考公等人生选择。"],
+   signals:["任何要求“资金过账”“代收款”“走流水”的兼职，都是跑分。","要求提供银行卡、收款码、身份证、人脸验证的“兼职”，直接拒绝。","“动动手指日赚千元”且无需任何技能的，不是兼职，是犯罪工具招募。"],
+   caseText:"四川广安13名宝妈因“居家兼职”参与跑分被抓，涉案流水2000余万元。犯罪嫌疑人专门在朋友圈发布招募信息，物色赋闲在家的宝妈，用微信、支付宝为不法资金提供支付结算并抽取佣金。另一案件中，一名两岁孩子的宝妈利用银行卡为他人代收款再转出，被法院以帮信罪定罪。"},
+  {id:"chongchang",title:"充场拉新 / 账号注册 / 代实名",risk:"criminal",riskLabel:"刑事风险",scenes:["campus"],sceneLabels:["校园兼职"],
+   summary:"以“扫码注册就给钱”“充场日结”为诱饵，骗取身份证、人脸、验证码，用于注册黑产账号。",
+   logic:["在兼职群、校园周边发布“充场”“拉新”“APP注册冲业绩”信息，承诺日结工资或小礼品。","现场收取身份证、要求提供银行预留手机号、协助完成人脸识别和验证码验证。","利用兼职者身份信息批量注册社交账号、支付账户、电话卡，或对“白号”进行实名认证。","这些账号被出售给诈骗团伙用于引流、洗钱，兼职者在不知情中成为“电诈工具人”。"],
+   legal:["非法获取、出售公民个人信息，可能构成侵犯公民个人信息罪。","明知他人利用信息网络实施犯罪仍提供账号、实名认证帮助的，可能构成帮信罪。","即使“不知情”，出借身份证、配合人脸识别用于陌生账号注册，也会留下严重的法律与信用风险。"],
+   signals:["“扫码注册就给200元”“充场日结”的核心不是劳动，是套取身份信息。","现场不让你旁观操作、只让你刷脸和提供验证码的，高度可疑。","要求提供身份证原件、银行预留手机号、人脸验证的兼职，一律不参与。"],
+   caseText:"泉州公安网安部门侦破的引流黑产窝点中，团伙以招聘兼职、小时工为名，诱导兼职人员用本人身份信息注册大量社交账号并“养号”，后出售牟利。山东青岛警方侦破的案件中，涉案团伙诱骗高校学生注册网络账号并层层倒卖，涉案金额4300余万元，抓获151人。"},
+  {id:"yinliu",title:"引流拉人头 / 微信拉手 / 打粉",risk:"criminal",riskLabel:"刑事风险",scenes:["campus"],sceneLabels:["校园兼职"],
+   summary:"用个人微信、电话卡为诈骗团伙添加好友、拉群、转发信息，按人头计酬，实质是诈骗帮助行为。",
+   logic:["招募“微信拉手”“拉群兼职”“打粉引流”，任务是用个人账号添加指定手机号对应的微信好友，或把人拉进特定群聊。","上家提供手机号名单或话术，按成功添加或拉群的人数结算报酬。","被拉入的群聊中发布的是诈骗链接、虚假投资信息或刷单广告，受害者由此进入骗局。","引流者虽未直接实施诈骗，但为诈骗行为创造了条件。"],
+   legal:["为诈骗团伙引流，可能构成诈骗罪共犯，或帮助信息网络犯罪活动罪、非法利用信息网络罪。","微信平台对涉诈“工具人”账号予以永久限制登录等处置。","“正常兼职不需要隐藏自己，骗局才需要。”"],
+   signals:["凡是要求用个人微信添加陌生号码、拉人进群、转发他人名片换取报酬的，属于诈骗黑灰产陷阱。","按“人头”或“拉群数量”计酬，而不是按具体劳动内容计酬，是典型引流特征。","要求隐瞒兼职真实性质、不让告知被拉者的，一律拒绝。"],
+   caseText:"汨罗市法院宣判的系列案件中，多名被告人为境外诈骗团伙“打粉引流”，最终以非法利用信息网络罪等罪名获刑。法院指出，引流行为虽未直接实施诈骗，但为诈骗创造了条件，可认定为帮助行为。"},
+  {id:"kuajing",title:"跨境电商 / 开店培训 / 招转培",risk:"fraud",riskLabel:"资金诈骗",scenes:[],sceneLabels:[],
+   summary:"以“零门槛开网店、月入过万”为噱头，收取培训费、合作费后提供虚假订单和无效课程。",
+   logic:["通过直播间、短视频发布“跨境电商”“开网店赚钱”“出师全额退学费”广告。","以“无需仓储、动动手指月入过万”吸引缴费，金额从数千元到数万元不等。","缴费后提供的课程与真实经营无关，承诺的订单多为团伙操作的虚假交易。","当受害者发现无法盈利要求退款时，以“未完成课程”“违反合同”等理由拒绝或失联。"],
+   legal:["以非法占有为目的，虚构盈利能力和退款承诺，骗取培训费、合作费，构成诈骗罪。","“招转培”模式中，以高薪包就业为诱饵强制缴纳高额培训费，甚至诱导办理培训贷款，同样属于欺诈。"],
+   signals:["“零门槛、月入过万、全额退学费”三者同时出现，基本可判定为骗局。","要求先交“合作费”“培训费”“保证金”才能开始赚钱的，不要支付。","所谓“导师”展示的收益截图和订单数据，无法验证真实性。"],
+   caseText:"上海青浦警方捣毁的“开网店培训”诈骗团伙中，犯罪嫌疑人27名，涉案金额超1500万元，涉及被害人8000余名。被害人缴纳3980元“合作费”后，发现课程与实际经营完全不符，网店订单多为团伙操作的虚假交易。"},
+  {id:"campus_liangca",title:"校园兼职 · 出租“两卡” / 跑腿转账",risk:"criminal",riskLabel:"刑事风险",scenes:["campus"],sceneLabels:["校园兼职"],
+   summary:"“借卡转几笔账，每笔200元”——大学生最容易踩的刑事红线，帮信罪与掩隐罪的高发区。",
+   logic:["在兼职群、校园墙发布“日结高薪、轻松躺赚”广告，核心要求只有一个：提供本人银行卡、手机卡、微信或支付宝账号。","初期可能只是“帮忙转几笔账”“代收一下货款”，每笔给100—200元报酬，让学生觉得“只是帮个忙”。","一旦账户开始走账，涉案资金迅速放大，学生可能在不知情或半知情状态下成为诈骗、赌博资金的转移通道。","部分案件中，先参与的学生会主动邀约室友、同学“一起赚钱”，从兼职者变成组织者，主观恶意随之升级。"],
+   legal:["帮信罪（《刑法》第二百八十七条之二）：明知他人利用信息网络实施犯罪，提供支付结算帮助，情节严重的，处三年以下有期徒刑或者拘役，并处或单处罚金。","掩饰、隐瞒犯罪所得罪：借卡帮人转账，即使不构成诈骗共犯，也可能以掩隐罪定罪。昆明一名大二学生借卡帮人转账，每笔收200元，半个月后警察上门，罪名正是掩饰、隐瞒犯罪所得罪。","《反电信网络诈骗法》第三十一条：任何单位和个人不得非法出租、出借电话卡、银行账户、支付账户等。","“不知情”不是免罪理由。司法实践中，只要客观上提供了账户且达到情节严重标准，就可能被追究刑责。"],
+   signals:["“只用出借银行卡或电话卡，躺赚日结佣金，不用干活”——直接判定为违法兼职。","要求你把银行卡、手机、U盾交给陌生人统一操作转账，或提供收款码代收货款赚提成。","远程兼职，任务只有“代收资金、转账、取现”，没有任何实质性工作内容。","先让你“试一单”给小额报酬，再逐步诱导你加大“合作”规模的，是典型的升级陷阱。"],
+   caseText:"上海闵行某学校学生高某，在网上看到“出租银行卡协助资金转入转出即可获高额报酬”的广告，明知是为电诈洗钱仍参与，并主动邀约同学顾某、师某各自开立3张银行卡出租。两个月内，顾某、师某的银行卡流入诈骗资金50余万元。高某作为主犯被判处有期徒刑八个月，缓刑一年，并处罚金5000元，留下终身犯罪记录；顾某、师某因学生身份和次要作用获相对不起诉或附条件不起诉，但仍被通报学校给予校纪处分。另一案件中，大学生王某某帮诈骗分子在群聊里“发红包”，每天获利150—200元，累计获利12000元，检察院认定其构成帮信罪，因坦白、退赃、初犯等情节作出相对不起诉决定。"},
+  {id:"campus_yinliu",title:"校园兼职 · 拉人头引流 / “注册拉新”",risk:"criminal",riskLabel:"刑事风险",scenes:["campus"],sceneLabels:["校园兼职"],
+   summary:"“拉一个同学给60元介绍费”——从兼职者变成诈骗“引流员”，校园里的裂变式帮凶链条。",
+   logic:["披着“网络服务中心”“信息咨询公司”的外衣，以“线下活动、线上直播，拉新人、充场面”为旗号招募学生兼职。","任务表面是“注册拉新”“充场凑人数”，实际是收集学生的身份信息，批量注册虚拟账号。","引入“拉人头”机制：每拉一个同学参与，额外获得60元“介绍费”，鼓励学生把室友、同班同学拉进来。","被拉来的学生信息被用于注册诈骗账号、养号后出售，拉人者和被拉者同时进入黑产链条。"],
+   legal:["为诈骗团伙引流、提供账号注册帮助，可能构成帮助信息网络犯罪活动罪或非法利用信息网络罪。","组织、诱骗他人参与，属于从“被利用”升级为“主动帮凶”，在量刑中会被作为从重情节考量。","兰州一名大学生在网上找“兼职”，没多久民警找上门，明确告知其行为已涉嫌为电信网络诈骗犯罪引流。"],
+   signals:["“招运营助理，适合学生党”“日薪500元，两部手机就能搞定”——门槛极低、报酬极高，且不需要任何专业技能。","工作内容核心是“拉人”：拉同学注册、拉人进群、拉新人充场，按人头或拉群数量计酬。","公司刻意避开“刷单”“贷款”等敏感词，强调“没有风险、来去自由”，但始终不让你接触实际业务全貌。","鼓励你“带室友一起做”“发展下线”的，已经进入裂变式黑产结构。"],
+   caseText:"泉州公安网安部门侦破的一起案件中，团伙以“信息咨询公司”名义招募兼职，以“注册、拉新、充场”为名骗取兼职人员身份信息，注册大量虚拟网络账号，并设置“拉一人给60元介绍费”的裂变机制。兰州一名大学生参与所谓“兼职”后，被民警告知其行为涉嫌为电信网络诈骗犯罪引流。部分案件中，学生不仅自己做，还怂恿室友、同学一起“赚钱”，从兼职者变成拉人头者，从被利用变成主动帮凶。"},
+  {id:"mom_zhubao",title:"宝妈专项 · “手工活”刷单变种 / 会员充值",risk:"fraud",riskLabel:"资金诈骗",scenes:["mom"],sceneLabels:["宝妈专项"],
+   summary:"手工活只是引流入口，真正目的是让你充值会员、绑定银行卡、代还信用卡——刷单骗局的“宝妈定制版”。",
+   logic:["以“适合宝妈、孕妇、大学生，无须押金，包教包会，在家轻松月入过万”为广告语，精准投放给居家女性。","引导下载小众聊天软件，拉入“任务发布群”，群内不断有“群友”晒日赚100—200元的截图，制造赚钱氛围。","“客服”告知手工材料可以邮寄，但想接更多活、赚更高佣金，需要充值500元成为VIP会员。","成为会员后，对方不再真正派发手工活，而是发来网站链接，要求绑定银行卡，以“代还信用卡”方式接单，承诺满20单返还金额与会员费。","本质上仍是刷单返利：先以手工活引流，再用小额返利建立信任，最后以充值会员、代还信用卡等名义套取资金。"],
+   legal:["以非法占有为目的，虚构手工活回收或佣金返还承诺，骗取充值款、代还资金，构成诈骗罪。","央视《法治在线》明确将此模式定性为“刷单返利套路的新变种”。","“代还信用卡”环节可能进一步涉及信用卡诈骗或洗钱，参与者即使是被害人，也可能因配合操作而面临账户风险。"],
+   signals:["广告语同时出现“宝妈”“无须押金”“月入过万”“包教包会”，是高度模式化的诈骗话术。","下载的不是正规应用商店的App，而是小众聊天软件或外部网站链接。","群里的“赚钱截图”是团伙成员伪造的，目的是制造从众压力。","任何以“充值会员才能接更多活”“代还信用卡才能赚佣金”为由要求先出钱的，一律停止。","骗子会声称“这是公司与反诈中心联合开展的反诈测试”，以此阻止你相信真正的反诈预警。"],
+   caseText:"湖州南浔谭女士刷到“手工活兼职”广告，被“轻松月入过万”吸引，下载小众聊天软件后被拉入任务群，群内不断有人晒日赚100—200元截图。客服称充值500元成为VIP会员可提升佣金20%，随后要求她绑定银行卡以“代还信用卡”方式接单。反诈预警电话打进来时，骗子竟声称“这是联合开展的反诈测试，不必理会”。所幸预警员及时制止，谭女士银行卡内5.7万余元未受损。"},
+  {id:"mom_paofen",title:"宝妈专项 · “居家跑分” / 代收款",risk:"criminal",riskLabel:"刑事风险",scenes:["mom"],sceneLabels:["宝妈专项"],
+   summary:"“在家带娃，动动手机就能赚零花钱”——宝妈群体正在成为跑分洗钱的重点招募对象，涉案流水可达千万级。",
+   logic:["在朋友圈、宝妈群发布“居家兼职”“动动手机日赚百元”信息，专门物色赋闲在家的宝妈。","任务是用本人微信、支付宝或银行卡代收款项，再转账到指定账户，按流水抽取佣金。","初期小额测试正常返佣，建立信任后逐步加大流水规模。","宝妈往往认为“只是帮忙收个钱、转个账”，但实际上资金来源于电信诈骗或网络赌博，个人账户成为洗钱通道。"],
+   legal:["帮信罪：明知他人利用信息网络实施犯罪，提供支付结算帮助，情节严重的，构成帮助信息网络犯罪活动罪。","即使宝妈辩称“不知道是诈骗资金”，只要客观上提供了支付账户用于非法资金流转且达到情节严重标准，仍可能被追究刑责。","出借、出租、出售个人支付账户，属于涉“两卡”关联违法，可能面临刑事追责与信用惩戒。"],
+   signals:["“在家带娃就能日进斗金”“只需动动手指代收款”——工作内容只有收钱、转账，没有任何实际劳动。","要求使用本人微信、支付宝、银行卡接收陌生资金并转出，按流水比例给佣金。","上家刻意强调“安全”“没事”“很多人都做”，但不让你了解资金来源和去向。","初期按时返佣、逐步诱导你“多准备几张卡”“多走一些流水”的，是跑分盘的标准节奏。"],
+   caseText:"四川广安警方侦破的一起案件中，犯罪嫌疑人龙某某自2025年2月起在朋友圈发布招募信息，专门物色赋闲在家的宝妈参与“跑分”，13名宝妈使用本人微信、支付宝为不法资金提供支付结算服务，涉案流水高达2000余万元，13人全部被抓获。河南信阳浉河区法院审理的另一案件中，一名两岁孩子的宝妈通过社交媒体找到“兼职”，利用银行卡为他人代收款再转出赚取佣金，法院认定其构成帮助信息网络犯罪活动罪。"},
+  {id:"overseas_fake",title:"境外高薪 · 虚假招聘 / 骗取中介费",risk:"fraud",riskLabel:"资金诈骗",scenes:["overseas"],sceneLabels:["境外高薪"],
+   summary:"“海外就业高薪前景”是幌子，真实目的是以中介费、签证费名义收钱后失联——不涉及出境，但钱直接消失。",
+   logic:["在短视频平台、招聘网站发布“境外务工月入过万”“包吃包住、报销机票”等虚假招聘信息。","以“中介费”“签证费”“体检费”“保证金”等名义要求求职者先行支付费用。","收款后以“签证办理中”“岗位调整”“需补充材料”等理由反复拖延，或直接断绝联系。","部分案件中，招聘信息背后是境外电诈团伙的人事部门，目标是筛选愿意出境的人员，但即使是纯骗中介费的“假招聘”，同样造成财产损失。"],
+   legal:["以非法占有为目的，虚构境外就业机会骗取中介费、签证费，构成诈骗罪。","北京市高级人民法院发布的典型案例中，被告人齐某、刘某借助短视频平台传播海外高薪就业虚假信息骗取钱款，数额特别巨大，被依法判处十年以上有期徒刑。","组织他人偷越国（边）境或为境外诈骗集团招募人员，还可能构成偷越国（边）境罪、诈骗罪共犯等更重罪名。"],
+   signals:["“境外务工月入过万”“包吃包住、报销机票”且对学历、技能几乎没有要求。","要求先交中介费、签证费、保证金才能“锁定岗位”的，不要支付。","招聘方不提供境外公司的真实注册信息、工作签证类型和具体工作地点，只催你交钱或“尽快决定”。","声称“到了境外再补手续”“先过去再说”的，高度可疑。"],
+   caseText:"北京市高级人民法院2026年发布的典型案例中，齐某、刘某借助短视频平台传播“海外就业高薪前景”虚假信息，以中介费、签证费等名义骗取钱款，数额特别巨大，被判处十年以上有期徒刑。另一起案件中，张某、颜某等人在迪拜搭建百余人规模的电诈团伙，人事部门在各大招聘平台发布“包吃包住、境外务工、月入过万”的虚假招工信息，专门瞄准社会经验不足的求职青年，不少年轻人怀揣赚钱憧憬出境后，才发现自己落入高墙围困的诈骗窝点，进退不能。"},
+  {id:"overseas_yuanqu",title:"境外高薪 · 电诈园区 / 技术岗位共犯",risk:"criminal",riskLabel:"刑事风险",scenes:["overseas"],sceneLabels:["境外高薪"],
+   summary:"“海外技术运维，月薪4万”——即使只拿固定工资、不直接骗人，为诈骗平台搭建和维护系统，同样构成诈骗罪共犯。",
+   logic:["以“海外技术运维”“海外客服”“海外网吧网管”等高薪岗位为诱饵，瞄准有技术背景或社会经验不足的年轻人。","面试“录用”后安排出境，进入境外园区，负责虚假投资平台、虚拟货币交易所、赌博网站的开发、搭建或服务器维护。","园区往往实行集中管理、统一食宿，人员行动受限，部分案件中存在拘禁、体罚、关小黑屋等情况。","即使技术人员不直接与被害人接触、只拿固定工资，其维护的系统正是诈骗工具，法律上可被认定为诈骗罪的帮助犯或共犯。"],
+   legal:["诈骗罪共犯：明知或应知所服务的平台用于诈骗，仍提供技术开发、运维支持，以诈骗罪共犯论处。秦某以“海外技术运维，月薪4万”入职境外园区，负责虚假投资平台搭建和服务器维护，后以诈骗罪被诉至法院；其辩称“从未参与诈骗，只是拿固定工资的技术员工”，法院未采纳该辩解。","偷越国（边）境罪：通过非正规渠道出境参与所谓“境外工作”，本身即可能构成偷越国（边）境罪，与诈骗罪数罪并罚。","北京高院典型案例中，谢某为境外犯罪集团招募偷渡出境人员，以诈骗罪、偷越国（边）境罪被依法惩处。"],
+   signals:["“海外技术运维”“海外客服”“境外网吧网管”，月薪显著高于国内同类岗位，但招聘流程异常简单，不要求正规背景调查。","面试通过后催促尽快出境，机票和路线由对方安排，甚至要求“翻山越岭”“绕过口岸”等非正常方式出境。","工作地点在境外“园区”，到达后护照被收、行动受限、不能自由离开。","工作内容涉及搭建投资平台、虚拟货币交易所、赌博网站，但对方以“只是技术”“不直接骗人”来淡化性质。"],
+   caseText:"秦某看到“海外技术运维，月薪4万”的招聘信息后被录用，进入境外某园区，负责虚拟货币交易所、股票交易所和商城类网站的搭建与服务器维护。一段时间后他发现，自己开发运维的软件实则是诈骗工具，客户充值后根本无法提现。秦某等人被以诈骗罪诉至法院，其“只是拿固定工资的技术员工、从未参与诈骗”的辩解未获法院采纳。北京高院典型案例中，谢某为境外犯罪集团招募人员偷渡出境后实施诈骗，以诈骗罪、偷越国（边）境罪被依法惩处。"}
+];
+</script>
+
+<script>
+/* ---------- render ---------- */
+const app = document.getElementById('app');
+const hnav = document.getElementById('hnav');
+const qEl = document.getElementById('q');
+const state = {q:''};
+
+function badgeClass(b){return b==='zero'?'b-zero':b==='mid'?'b-mid':'b-high';}
+function catOf(id){return CATS.find(c=>c.id===id);}
+function itemOf(id){return ITEMS.find(i=>i.id===id);}
+
+/* nav */
+hnav.innerHTML = '<a href="#/" data-nav="all">全部</a>' + CATS.map(c=>`<a href="#/c/${c.id}" data-nav="${c.id}">${c.name}</a>`).join('') + `<a href="#/ip" data-nav="ip">学院专区</a><a href="#/pit" data-nav="pit">避坑指南</a>`;
+
+function cardHTML(it){
+  const c = catOf(it.cat);
+  return `<a class="card" href="#/i/${it.id}">
+    <div class="card-top"><h3>${it.title}</h3><span class="badge ${badgeClass(it.blv)}">${it.badge}</span></div>
+    <p>${it.intro}</p>
+    <div class="meta">
+      <span>启动 <b>${it.cost}</b></span>
+      <span>上手 <b>${it.cycle}</b></span>
+      <span>参考 <b>${it.income}</b></span>
+    </div>
+    <div class="go">查看完整教程 →</div>
+  </a>`;
+}
+
+function sectionHTML(c){
+  const list = ITEMS.filter(i=>i.cat===c.id && match(i));
+  if(!list.length) return '';
+  return `<section class="cat" id="sec-${c.id}">
+    <div class="cat-hd">
+      <span class="cat-no">${c.no}</span>
+      <h2>${c.name}</h2>
+      <span class="cnt">${list.length} 个项目</span>
+    </div>
+    <p class="cat-desc">${c.desc}</p>
+    <div class="voice"><b>张某人说</b><span>${VOICE[c.id]||''}</span></div>
+    <div class="grid">${list.map(cardHTML).join('')}</div>
+  </section>`;
+}
+
+function match(it){
+  if(!state.q) return true;
+  const s = state.q.toLowerCase();
+  return (it.title+it.intro+it.badge+it.tools.join(' ')).toLowerCase().includes(s);
+}
+
+function riskHTML(){
+  return `<div class="risk">
+    <div class="eyebrow">RISK FIRST</div>
+    <h2>先学会不亏钱，<br>再去想怎么赚钱。</h2>
+    <p>公安机关与国家反诈中心反复提示的兼职骗局，套路高度集中。记住下面这些红线，能避开 90% 的坑。</p>
+    <div class="fan">
+      <div>凡是要求垫付资金做任务的兼职刷单，都是诈骗</div>
+      <div>凡是宣称“内幕消息、专家指导、稳赚不赔、高额回报”的投资，都是诈骗</div>
+      <div>凡是以“无抵押、无资质要求、低利率”放贷并要求先交会员费、保证金的，都是诈骗</div>
+      <div>凡是自称客服主动退款、理赔，索要银行卡和手机验证码的，都是诈骗</div>
+      <div>凡是自称公检法要求把钱转入“安全账户”的，都是诈骗</div>
+      <div>凡是自称领导主动加你、随后要求转账的，都是诈骗</div>
+      <div>凡是发不明链接让你输入卡号、验证码的，都是诈骗</div>
+      <div>凡是拉你进群下载 App 做投资、退费的，都是诈骗</div>
+      <div>凡是通过网络兼职、投资等名义要求快递、网约车寄送现金或黄金的，都是诈骗</div>
+      <div>凡是要求你打开屏幕共享、指导你操作资金的，都是诈骗</div>
+    </div>
+    <p style="margin-top:22px;color:#ff9884;font-weight:700">另外三种高频套路：</p>
+    <p><b style="color:#fff">① 招转培：</b>打着“高薪招聘 / 稳定兼职”的旗号，用伪造的聊天记录和收入截图取信，再让你买 5000 元左右的培训课——课上完，单子没有。</p>
+    <p><b style="color:#fff">② 刷单返利：</b>先让你尝到几十元甜头，再以“任务升级”为由要求垫付更多，最后拉黑。</p>
+    <p><b style="color:#fff">③ 虚假平台：</b>要求注册不明平台、下载陌生 App“方便结算”，实际在盗取信息甚至利用你的账户洗钱。</p>
+    <p style="color:#fff;margin-top:20px"><b>三条自检：</b>要不要我先掏钱？结算方是不是正规主体？收益是不是高得不符合常识？三条里有一条踩中，就走人。</p>
+    <p style="margin-top:20px"><a href="#/pit" style="display:inline-flex;align-items:center;gap:8px;background:#c8342a;color:#fff;font-weight:700;font-size:13.5px;padding:10px 18px;border-radius:999px">进入完整避坑指南 · 12 类灰产识别 + 15 条清单 →</a></p>
+  </div>`;
+}
+
+function footerHTML(){
+  return `<footer><div class="wrap">
+    <b>内容来源</b>
+    <p>反诈提示：<a href="https://www.gov.cn/yaowen/liebiao/202502/content_7004874.htm" target="_blank" rel="noopener">中国政府网 · 公安机关防范网络兼职诈骗提示</a>；<a href="https://www.mps.gov.cn" target="_blank" rel="noopener">公安部 · 打击“招转培”诈骗</a></p>
+    <p>避坑指南案例依据：公安部及地方公安机关反诈通报、最高检与法院公开案例、央视《法治在线》、政府门户网站警示信息。</p>
+    <p>平台规则与官方教程：淘宝官方学习中心、拼多多商家学习中心、抖音电商学习中心、京东商家学习中心、小红书商家课堂、速卖通培训中心、Amazon Seller University、TikTok Shop 学习中心、Shopee 卖家学习中心。</p>
+    <p style="margin-top:14px">免责声明：页面中所有收入区间均为公开信息整理的市场参考值，不代表承诺收益；平台保证金、佣金、结算规则随时调整，请以各平台官方当期公示为准。本页仅做信息整理与学习导航，不销售任何课程、不提供任何灰产操作教程。</p>
+    <p style="margin-top:14px;color:#b3b7c4">张某人网创学院 · 整理于 2026 年 12 月 · 共 ${ITEMS.length} 个项目教程 · ${PIT_CASES.length} 类灰产识别案例</p>
+  </div></footer>`;
+}
+
+function homeHTML(){
+  const total = ITEMS.length;
+  return `<section class="brand-hero">
+  <div class="wrap bh-in">
+    <div>
+      <div class="eyebrow">ZHANG'S ACADEMY · 副业项目地图 · 2026</div>
+      <h1 class="bh-name">张某人网创学院</h1>
+      <div class="bh-slogan">先避坑，再赚钱。</div>
+      <p class="lead">能做的副业，我按六个板块摆好了：网络兼职、技能接单、网创变现、跨境电商、国内电商运营、电商视觉。每个项目点进去，都是一份能照着做的教程——门槛、成本、起步流程、官方学习入口、避坑清单。</p>
+      <div class="stats">
+        <div class="stat"><b>6</b><span>大板块</span></div>
+        <div class="stat"><b>${total}</b><span>个项目</span></div>
+        <div class="stat"><b>${total+15}</b><span>份教程</span></div>
+        <div class="stat"><b>${PIT_CASES.length}</b><span>类灰产避坑</span></div>
+      </div>
+      <div class="bh-cta">
+        <a class="bh-btn gold" href="#/ip">学院专区 · 15 课网创教程 →</a>
+        <a class="bh-btn" href="#/pit">避坑指南 · ${PIT_CASES.length} 类灰产</a>
+      </div>
+    </div>
+    <div class="bh-logo">
+      <img src="${IP.avatar}" alt="张某人 · 网赚教程 · 避坑指南">
+      <span class="bh-badge">网赚教程 · 避坑指南</span>
+    </div>
+  </div>
+</section>
+  <div class="wrap">
+    ${state.q?searchHitsHTML():''}
+    <div class="toc">
+      <span class="toc-label">目录</span>
+      <div class="toolbar" style="padding:0">
+        <button class="chip on" data-f="all">全部项目</button>
+        ${CATS.map(c=>`<button class="chip" data-f="${c.id}">${c.no} ${c.name}</button>`).join('')}
+        <span class="dv"></span>
+        <a class="chip jump" href="#/ip">学院专区</a>
+        <a class="chip jump" href="#/pit">避坑指南 · ${PIT_CASES.length} 类灰产</a>
+        <button class="ghost" onclick="randomItem()">随便来一个 →</button>
+      </div>
+    </div>
+    ${CATS.map(sectionHTML).join('')}
+    <div class="toc-cta">
+      <div>
+        <b>避坑指南 · 12 类灰产识别</b>
+        <span>刷单、跑分、代实名、拉人头、招转培、境外高薪…… 逐条拆开：骗局逻辑、法律定性、识别信号、官方案例。</span>
+      </div>
+      <a class="chip jump" href="#/pit" style="flex:0 0 auto">进入避坑指南 →</a>
+    </div>
+    ${riskHTML()}
+  </div>
+  ${footerHTML()}`;
+}
+
+function catHTML(c){
+  const list = ITEMS.filter(i=>i.cat===c.id && match(i));
+  return `<div class="hero" style="padding:44px 0 28px"><div class="wrap">
+    <div class="eyebrow">${c.en.toUpperCase()} · ${c.no}</div>
+    <h1>${c.name}</h1>
+    <p class="lead">${c.desc}</p>
+    <div class="voice" style="margin-top:18px"><b>张某人说</b><span>${VOICE[c.id]||''}</span></div>
+    <div class="stats"><div class="stat"><b>${list.length}</b><span>个项目</span></div></div>
+  </div></div>
+  <div class="wrap">
+    <div class="toolbar">
+      <button class="chip" onclick="location.hash='#/'">← 返回全部</button>
+      ${CATS.map(x=>`<a class="chip ${x.id===c.id?'on':''}" href="#/c/${x.id}">${x.no} ${x.name}</a>`).join('')}
+      <span class="dv"></span>
+      <a class="chip jump" href="#/ip">学院专区</a>
+      <a class="chip jump" href="#/pit">避坑指南 · ${PIT_CASES.length} 类灰产</a>
+      <button class="ghost" onclick="randomItem()">随便来一个 →</button>
+    </div>
+    <div class="grid" style="padding-top:14px">${list.map(cardHTML).join('')}</div>
+    ${riskHTML()}
+  </div>
+  ${footerHTML()}`;
+}
+
+function itemHTML(it){
+  const c = catOf(it.cat);
+  const rel = ITEMS.filter(x=>x.cat===it.cat && x.id!==it.id).slice(0,3);
+  return `<div class="wrap"><div class="detail">
+    <div class="back" onclick="history.length>1?history.back():location.hash='#/'">← 返回</div>
+    <div class="d-cat">${c.no} · ${c.name}</div>
+    <h1>${it.title}</h1>
+    <p class="d-intro">${it.intro}</p>
+    <div class="spec">
+      <div><span>门槛</span><b>${it.badge}</b></div>
+      <div><span>启动成本</span><b>${it.cost}</b></div>
+      <div><span>上手周期</span><b>${it.cycle}</b></div>
+      <div><span>收入参考</span><b>${it.income}</b></div>
+    </div>
+
+    ${VERDICT[it.id]?`<div class="verdict"><b>张某人的判断</b><p>${VERDICT[it.id]}</p></div>`:''}
+
+    <div class="block"><h2>怎么做：起步流程</h2>
+      <ol class="steps">${it.steps.map(s=>`<li><b>${s[0]}</b>${s[1]}</li>`).join('')}</ol>
+    </div>
+
+    <div class="block"><h2>关键经验</h2>
+      <ul class="plain">${it.tips.map(t=>`<li>${t}</li>`).join('')}</ul>
+    </div>
+
+    <div class="block"><h2>常用工具</h2>
+      <div class="tools">${it.tools.map(t=>`<span>${t}</span>`).join('')}</div>
+    </div>
+
+    ${it.links.length?`<div class="block"><h2>${it.linksTitle||'官方教程与入口'}</h2>
+      <div class="links">${it.links.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener"><span>${l[0]}</span><i>↗</i></a>`).join('')}</div>
+    </div>`:''}
+
+    ${ORDER[it.id]?`<div class="orderbox">
+      <div class="ob-hd"><b>接单网址</b><em>只在这些平台注册、在平台内交易</em></div>
+      <div class="ob-list">${ORDER[it.id].map(l=>`<a href="${l[1]}" target="_blank" rel="noopener"><span>${l[0]}</span><i>↗</i></a>`).join('')}</div>
+    </div>`:''}
+
+    <div class="block"><h2>避坑提醒</h2>
+      <ul class="warn">${it.avoid.map(a=>`<li>${a}</li>`).join('')}</ul>
+      <p style="font-size:12.5px;color:var(--faint);margin-top:12px">${it.risk}</p>
+    </div>
+
+    ${rel.length?`<div class="block"><h2>同板块其他项目</h2>
+      <div class="rel">${rel.map(r=>`<a href="#/i/${r.id}">${r.title}<span>${r.badge} · ${r.income}</span></a>`).join('')}</div>
+    </div>`:''}
+  </div></div>
+  ${footerHTML()}`;
+}
+
+function findCourse(id){
+  for(const s of IP_STAGES){ const c = s.courses.find(x=>x.id===id); if(c) return {stage:s, course:c}; }
+  return null;
+}
+
+const esc = x => String(x).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+let tqQ = '';
+function topicKey(t){ return (t.q+' '+t.a+' '+(t.k||'')).toLowerCase(); }
+function topicHTML(t,i){
+  const no = String(i+1).padStart(2,'0');
+  return `<details class="tp" id="tp-${i+1}" data-k="${esc(topicKey(t))}">
+    <summary><span class="tp-no">${no}</span><span class="tp-q">${t.q}</span><span class="tp-cue">看答案</span></summary>
+    <div class="tp-b"><p>${t.a}</p>
+      <div class="tp-acts"><button data-copy="a">复制问答</button><button data-copy="q">复制标题</button></div>
+    </div>
+  </details>`;
+}
+function applyTopicFilter(){
+  const q = (tqQ||'').trim().toLowerCase();
+  let n = 0;
+  document.querySelectorAll('#app details.tp').forEach(el=>{
+    const on = !q || (el.dataset.k||'').includes(q);
+    el.style.display = on ? '' : 'none';
+    if(on){ n++; if(q) el.open = true; }
+  });
+  const cnt = document.getElementById('tq-cnt');
+  if(cnt) cnt.textContent = q ? n+' / '+IP_TOPICS.length+' 条' : IP_TOPICS.length+' 条';
+  const emp = document.querySelector('#app .tp-empty');
+  if(emp) emp.hidden = n>0;
+}
+function bindTopics(){
+  tqQ = state.q || '';
+  const inp = document.getElementById('tq');
+  if(inp){
+    inp.value = tqQ;
+    inp.addEventListener('input', e=>{ tqQ = e.target.value; applyTopicFilter(); });
+  }
+  document.querySelectorAll('#app details.tp [data-copy]').forEach(b=>{
+    b.onclick = ev=>{
+      ev.preventDefault(); ev.stopPropagation();
+      const t = IP_TOPICS[+b.closest('.tp').id.split('-')[1]-1];
+      const txt = b.dataset.copy==='q' ? t.q : t.q+'\n\n'+t.a;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(()=>toast('已复制：'+txt.slice(0,14)+'…')).catch(()=>toast('复制失败，请长按选择'));
+      } else { toast('复制失败，请长按选择'); }
+    };
+  });
+  applyTopicFilter();
+}
+function searchHitsHTML(){
+  const q = state.q.toLowerCase();
+  const ts = IP_TOPICS.map((t,i)=>({t,i})).filter(x=>topicKey(x.t).includes(q));
+  const cs = [];
+  IP_STAGES.forEach(g=>g.courses.forEach(c=>{
+    if((c.t+' '+c.goal+' '+(c.take||'')+' '+c.points.join(' ')).toLowerCase().includes(q)) cs.push(c);
+  }));
+  if(!ts.length && !cs.length) return '';
+  return `<div class="hits">
+    <div class="hits-hd">学院专区命中 ${ts.length+cs.length} 条 · 搜索「${esc(state.q)}」</div>
+    ${ts.slice(0,6).map(x=>`<a class="hit" href="#/ip"><span class="hit-tag">选题 ${String(x.i+1).padStart(2,'0')}</span>${esc(x.t.q)}</a>`).join('')}
+    ${cs.slice(0,6).map(c=>`<a class="hit" href="#/ip/c/${c.id}"><span class="hit-tag">课程</span>${esc(c.t)}</a>`).join('')}
+    ${ts.length>6?`<div class="hits-more">还有 ${ts.length-6} 条选题命中，<a href="#/ip">去学院专区逐条看 →</a></div>`:''}
+  </div>`;
+}
+
+function ipHTML(){
+  const totalCourses = IP_STAGES.reduce((a,s)=>a+s.courses.length,0);
+  const pits = IP_PITS.reduce((a,g)=>a+g.items.length,0);
+  return `<div class="wrap">
+    <div class="ip-hero">
+      <div class="ip-top">
+        <img src="${IP.avatar}" alt="张某人">
+        <div>
+          <div class="ip-name">${IP.name}<span class="seal">学院主理人</span></div>
+          <div class="ip-slogan">${IP.slogan}</div>
+          <div class="ip-sub">${IP.sub}</div>
+        </div>
+      </div>
+      <p class="ip-claim">${IP.claim}</p>
+      <div class="ip-tags">${IP.tags.map(t=>`<span>${t}</span>`).join('')}</div>
+    </div>
+
+    <div class="ip-grid">
+      <div class="ip-card">
+        <h4>IP 定位 · 我是谁</h4>
+        <p>一个把项目拆到「成本、周期、真实收入区间」的实战派，不站台、不带课、不给承诺。</p>
+        <div class="mono" style="background:#f3f0e8">一句话人设：<br>${IP.sayings[1]}</div>
+      </div>
+      <div class="ip-card">
+        <h4>受众 · 讲给谁听</h4>
+        <p>${IP.audience}</p>
+        <div class="mono" style="background:#f3f0e8">第一条原则：<br>${IP.donts.join(" / ")}</div>
+      </div>
+      <div class="ip-card">
+        <h4>内容支柱 · 讲什么</h4>
+        ${IP.pillars.map(p=>`<div class="bar"><i>${p[0]}</i><em><b style="width:${p[1]}%"></b></em><u>${p[1]}%</u></div>`).join('')}
+      </div>
+    </div>
+
+
+    <div class="block"><h2>张某人 · 网创教程（5 阶 ${totalCourses} 课）</h2>
+      <p style="font-size:13.5px;color:var(--sub);margin:-4px 0 16px">从认知校准到资产化，每一课都给目标、要点、作业和一句结论。点开即看。</p>
+      ${IP_STAGES.map(s=>`
+        <div class="stage">
+          <div class="stage-hd"><b>${s.lv}</b><h4>${s.name}</h4><span>${s.goal} · ${s.courses.length} 课</span></div>
+          <p>${s.desc}</p>
+          <div class="courses">${s.courses.map(c=>`<a class="course" href="#/ip/c/${c.id}"><b>${c.t}</b><span>${c.time} · ${s.name}</span></a>`).join('')}</div>
+        </div>`).join('')}
+    </div>
+
+    <div class="block"><h2>张某人 · 避坑指南（${pits} 条 · 分三级）</h2>
+      <p style="font-size:13.5px;color:var(--sub);margin:-4px 0 16px">每条都写清三件事：对方大概怎么说、你该看什么信号、你该怎么做。点开看详情。</p>
+      <p style="margin:-6px 0 16px"><a href="#/pit" style="font-size:13px;font-weight:700;color:var(--accent)">→ 去「避坑指南」看 12 类灰产骗局的完整拆解与官方案例</a></p>
+      ${IP_PITS.map(g=>`
+        <div style="margin-bottom:18px">
+          <div style="font-size:12.5px;letter-spacing:1px;color:var(--faint);margin-bottom:9px;font-weight:700">${g.tag}</div>
+          ${g.items.map(p=>`<details class="pit">
+            <summary>${p.t}<span class="lvl ${g.lv}">${g.lv==='red'?'红线':g.lv==='warn'?'高风险':'易踩'}</span></summary>
+            <div class="pit-b">
+              <div><b>常见话术：</b>${p.script}</div>
+              <div><b>识别信号：</b>${p.signal}</div>
+              <div><b>应对动作：</b>${p.action}</div>
+            </div>
+          </details>`).join('')}
+        </div>`).join('')}
+    </div>
+
+    <div class="block"><h2>选题库 · ${IP_TOPICS.length} 条（每条附答案）</h2>
+      <p class="tp-lead">不是标题清单，是可直接拍的问答：点开就是结论，展开后照着答。搜关键词能直接定位到那一条。</p>
+      <div class="tp-search"><input id="tq" placeholder="搜选题或关键词：刷单 / 押金 / ROAS / 报价 / 账期" autocomplete="off"><span id="tq-cnt"></span></div>
+      ${state.q?`<div class="tp-from">当前按「${esc(state.q)}」筛选 · <button class="ghost" onclick="state.q='';document.getElementById('q').value='';tqQ='';route()">清除筛选</button></div>`:''}
+      <div class="tp-list">${IP_TOPICS.map(topicHTML).join('')}</div>
+      <div class="tp-empty" hidden>没有匹配的选题。换个词试试：刷单、押金、ROAS、账期、报价。</div>
+      <p style="font-size:12.5px;color:var(--faint);margin-top:12px">用法：一条选题 = 一条短视频 + 一篇图文 + 一条闲鱼/小红书服务介绍，一鱼三吃。</p>
+    </div>
+
+    <div class="block"><h2>变现路径与合规边界</h2>
+      <div class="ip-grid">
+        <div class="ip-card"><h4>产品阶梯</h4>
+          <p>免费内容（信任）→ 9.9 元工具包（筛选）→ 199 元小课（验证）→ 1999 元训练营（交付结果）→ 1v1 陪跑（高价）</p></div>
+        <div class="ip-card"><h4>三条不做</h4>
+          <p>不承诺收益、不做分期贷、不做拉人头分销。赚慢钱，才敢把名字放在前面。</p></div>
+        <div class="ip-card"><h4>IP 资产清单</h4>
+          <p>头像 1 套 / 封面模板 3 套 / 固定开场与结尾 / 选题库 ${IP_TOPICS.length} 条 / 避坑清单 15 条 / 一份真实复盘。</p></div>
+      </div>
+    </div>
+  </div>
+  ${footerHTML()}`;
+}
+
+function ipCourseHTML(id){
+  const f = findCourse(id);
+  if(!f) return notFound();
+  const {stage, course} = f;
+  const flat = [];
+  IP_STAGES.forEach(s=>s.courses.forEach(c=>flat.push({stage:s, course:c})));
+  const idx = flat.findIndex(x=>x.course.id===id);
+  const prev = flat[idx-1], next = flat[idx+1];
+  return `<div class="wrap"><div class="detail">
+    <div class="back" onclick="location.hash='#/ip'">← 学院专区</div>
+    <div class="d-cat">${stage.lv} · ${stage.name}</div>
+    <h1>${course.t}</h1>
+    <p class="d-intro">${course.goal}</p>
+    <div class="spec">
+      <div><span>所属阶段</span><b>${stage.lv} ${stage.name}</b></div>
+      <div><span>课程时长</span><b>${course.time}</b></div>
+      <div><span>阶段目标</span><b>${stage.goal}</b></div>
+      <div><span>产出</span><b>1 份作业</b></div>
+    </div>
+
+    <div class="block"><h2>四个要点</h2>
+      <ol class="steps">${course.points.map((p,i)=>`<li><b>要点 ${i+1}</b>${p}</li>`).join('')}</ol>
+    </div>
+
+    <div class="block"><h2>课后作业</h2>
+      <ul class="plain"><li>${course.task}</li></ul>
+      <div class="mono">验收标准：能拿给一个陌生人看，他看完知道你交付什么、要多少钱、多久能拿到。</div>
+    </div>
+
+    <div class="block"><h2>一句话结论</h2>
+      <div class="ip-card"><p style="font-size:15px;color:var(--ink);font-weight:700">“${course.take}”</p>
+      <p style="margin-top:8px;color:var(--faint);font-size:12.5px">—— 张某人</p></div>
+    </div>
+
+    <div class="block"><h2>继续学习</h2>
+      <div class="rel">
+        ${prev?`<a href="#/ip/c/${prev.course.id}">← ${prev.course.t}<span>${prev.stage.lv} ${prev.stage.name}</span></a>`:''}
+        ${next?`<a href="#/ip/c/${next.course.id}">${next.course.t} →<span>${next.stage.lv} ${next.stage.name}</span></a>`:''}
+        <a href="#/ip">避坑指南 15 条<span>RED / HIGH / NOTE</span></a>
+      </div>
+    </div>
+  </div></div>
+  ${footerHTML()}`;
+}
+
+/* ---------- 避坑指南区 ---------- */
+const pstate = {type:"all", scene:"all"};
+const SCENES = [["all","不限"],["campus","校园兼职"],["mom","宝妈专项"],["overseas","境外高薪"]];
+const TYPES = [["all","全部"],["criminal","刑事风险"],["fraud","资金诈骗"]];
+
+function pitFiltered(){
+  return PIT_CASES.filter(d=>
+    (pstate.type==="all"||d.risk===pstate.type) &&
+    (pstate.scene==="all"||(d.scenes||[]).includes(pstate.scene))
+  );
+}
+
+function gcardHTML(it){
+  return `<a class="gcard" href="#/pit/i/${it.id}">
+    <div class="gc-badges">
+      <span class="rb ${it.risk}">${it.riskLabel}</span>
+      ${(it.sceneLabels||[]).map(s=>`<span class="rb scene">${s}</span>`).join('')}
+    </div>
+    <h3>${it.title}</h3>
+    <p>${it.summary}</p>
+    <div class="hint">看识别信号与官方案例 →</div>
+  </a>`;
+}
+
+function pitListHTML(){
+  const list = pitFiltered();
+  if(!list.length) return `<p style="color:var(--faint);font-size:13.5px;padding:30px 0">该筛选组合下暂无案例，换个条件试试。</p>`;
+  return `<div class="grid" style="padding:14px 0 0">${list.map(gcardHTML).join('')}</div>`;
+}
+
+function pitHTML(){
+  const totalPits = IP_PITS.reduce((a,g)=>a+g.items.length,0);
+  return `<div class="hero" style="padding:46px 0 26px"><div class="wrap">
+    <div class="eyebrow">SCAM ATLAS · 反诈科普</div>
+    <h1>避坑指南：<br>这些“兼职”不是赚钱，是<em>犯罪工具招募</em>。</h1>
+    <p class="lead">12 类高频灰产兼职，逐个拆开讲：骗局怎么运作、法律怎么定性、你该看到什么信号、官方通报的真实案例。不教操作，只揭示骗局。</p>
+    <div class="stats">
+      <div class="stat"><b>${PIT_CASES.length}</b><span>类灰产项目</span></div>
+      <div class="stat"><b>${totalPits}</b><span>条通用识别清单</span></div>
+      <div class="stat"><b>4</b><span>类重点场景</span></div>
+      <div class="stat"><b>110</b><span>受骗立即报警</span></div>
+    </div>
+  </div></div>
+
+  <div class="wrap">
+    <div class="notice"><b>合规提示：</b>本区仅用于灰产骗局识别与反诈科普，不提供任何灰产操作教程。参与“跑分”、出借账户、代实名、引流拉人等行为，可能构成帮助信息网络犯罪活动罪等刑事犯罪——<b>即使“不知情”也不免责</b>。</div>
+
+    <div class="toolbar" style="padding:14px 0 0">
+      <a class="chip" href="#/">← 全部项目</a>
+      <a class="chip" href="#/ip">学院专区</a>
+      <span class="ghost" style="cursor:default;color:var(--faint)">共 ${PIT_CASES.length} 类灰产 · ${totalPits} 条通用清单</span>
+    </div>
+
+    <div class="filters2">
+      <span class="gl">风险类型</span>
+      ${TYPES.map(t=>`<button class="fbtn ${pstate.type===t[0]?'on':''}" data-pt="${t[0]}">${t[1]}</button>`).join('')}
+      <span class="dv"></span>
+      <span class="gl">场景专项</span>
+      ${SCENES.map(s=>`<button class="fbtn ${pstate.scene===s[0]?'on':''}" data-ps="${s[0]}">${s[1]}</button>`).join('')}
+    </div>
+    <div id="pitgrid">${pitListHTML()}</div>
+
+    <div class="block"><h2>张某人 · 通用识别清单（15 条）</h2>
+      <p style="font-size:13.5px;color:var(--sub);margin:-4px 0 16px">上面是“具体骗局长什么样”，这里是“任何项目都能套用的三条红线”。点开看话术、信号、动作。</p>
+      ${IP_PITS.map(g=>`
+        <div style="margin-bottom:16px">
+          <div style="font-size:12.5px;letter-spacing:1px;color:var(--faint);margin-bottom:9px;font-weight:700">${g.tag}</div>
+          ${g.items.map(p=>`<details class="pit">
+            <summary>${p.t}<span class="lvl ${g.lv}">${g.lv==='red'?'红线':g.lv==='warn'?'高风险':'易踩'}</span></summary>
+            <div class="pit-b">
+              <div><b>常见话术：</b>${p.script}</div>
+              <div><b>识别信号：</b>${p.signal}</div>
+              <div><b>应对动作：</b>${p.action}</div>
+            </div>
+          </details>`).join('')}
+        </div>`).join('')}
+    </div>
+
+    <div class="block"><h2>已经踩了怎么办</h2>
+      <div class="help">
+        <div><b>110</b><span>立即报警，说明“电信网络诈骗”，就近派出所可做笔录</span></div>
+        <div><b>96110</b><span>反诈专线：接到这个号码的来电请务必接听，那是预警</span></div>
+        <div><b>留证据</b><span>聊天记录、转账凭证、对方账号、App 名称与下载链接，全部截图保存</span></div>
+      </div>
+      <ul class="plain" style="margin-top:16px">
+        <li>如果已经出借过银行卡、收款码或做过“代收款”：立刻挂失、注销相关账户，主动向银行与警方说明情况，越早越好。</li>
+        <li>如果被诱导下载了陌生 App：先断网、卸载，检查是否授权过短信、通讯录、屏幕共享。</li>
+        <li>如果签了培训分期：保留合同与催收记录，向市场监管部门投诉，必要时起诉主张欺诈。</li>
+      </ul>
+    </div>
+  </div>
+  ${footerHTML()}`;
+}
+
+function pitCaseHTML(id){
+  const it = PIT_CASES.find(d=>d.id===id);
+  if(!it) return notFound();
+  const idx = PIT_CASES.findIndex(d=>d.id===id);
+  const prev = PIT_CASES[idx-1], next = PIT_CASES[idx+1];
+  return `<div class="wrap"><div class="detail">
+    <div class="back" onclick="location.hash='#/pit'">← 返回避坑指南</div>
+    <div class="gc-badges" style="margin-bottom:12px">
+      <span class="rb ${it.risk}">${it.riskLabel}</span>
+      ${(it.sceneLabels||[]).map(s=>`<span class="rb scene">${s}</span>`).join('')}
+    </div>
+    <h1>${it.title}</h1>
+    <p class="d-intro">${it.summary}</p>
+
+    <div class="block"><h2>骗局逻辑 / 怎么运作的</h2>
+      <ol class="steps-mini">${(it.logic||[]).map(l=>`<li>${l}</li>`).join('')}</ol>
+    </div>
+
+    <div class="block"><h2>法律定性与后果</h2>
+      <div>${(it.legal||[]).map(l=>`<span class="legal">${l}</span>`).join('')}</div>
+    </div>
+
+    <div class="block"><h2>识别信号</h2>
+      <ul class="siglist">${(it.signals||[]).map(s=>`<li>${s}</li>`).join('')}</ul>
+    </div>
+
+    <div class="block"><h2>官方案例</h2>
+      <div class="casebox">${it.caseText||''}</div>
+      <p style="font-size:12.5px;color:var(--faint);margin-top:12px">案例来源：公安部及地方公安机关反诈通报、法院公开案例、央视《法治在线》等公开报道。</p>
+    </div>
+
+    <div class="block"><h2>继续看</h2>
+      <div class="rel">
+        ${prev?`<a href="#/pit/i/${prev.id}">← ${prev.title}<span>${prev.riskLabel}</span></a>`:''}
+        ${next?`<a href="#/pit/i/${next.id}">${next.title} →<span>${next.riskLabel}</span></a>`:''}
+        <a href="#/pit">避坑指南首页<span>12 类灰产 + 15 条清单</span></a>
+      </div>
+    </div>
+  </div></div>
+  ${footerHTML()}`;
+}
+
+document.addEventListener('click', e=>{
+  const t = e.target.closest('[data-pt]');
+  if(t){ pstate.type = t.dataset.pt; renderPitList(); return; }
+  const s = e.target.closest('[data-ps]');
+  if(s){ pstate.scene = s.dataset.ps; renderPitList(); }
+});
+
+function renderPitList(){
+  const box = document.getElementById('pitgrid');
+  if(!box) return;
+  box.innerHTML = pitListHTML();
+  document.querySelectorAll('[data-pt]').forEach(x=>x.classList.toggle('on', x.dataset.pt===pstate.type));
+  document.querySelectorAll('[data-ps]').forEach(x=>x.classList.toggle('on', x.dataset.ps===pstate.scene));
+}
+
+function toast(msg){
+  const el = document.getElementById('toast');
+  el.textContent = msg; el.classList.add('on');
+  clearTimeout(tId); tId = setTimeout(()=>el.classList.remove('on'), 1700);
+}
+
+document.addEventListener('click', e=>{
+  const t = e.target.closest('.topic');
+  if(!t) return;
+  const txt = t.textContent.trim();
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(()=>toast('已复制：'+txt.slice(0,14)+'…')).catch(()=>toast('复制失败，请长按选择'));
+  } else { toast('复制失败，请长按选择'); }
+});
+
+function notFound(){
+  return `<div class="wrap"><div class="detail"><h1>没找到这个页面</h1>
+    <p class="d-intro">链接可能失效了。<a href="#/" style="color:var(--accent);font-weight:700">回到项目地图 →</a></p></div></div>`;
+}
+
+function randomItem(){
+  const it = ITEMS[Math.floor(Math.random()*ITEMS.length)];
+  location.hash = '#/i/'+it.id;
+}
+
+function setNav(cat){
+  document.querySelectorAll('[data-nav]').forEach(a=>{
+    a.classList.toggle('on', a.dataset.nav===cat);
+  });
+}
+
+function route(){
+  const h = location.hash || '#/';
+  const parts = h.replace(/^#\//,'').split('/').filter(Boolean);
+  if(parts[0]==='pit'){
+    if(parts[1]==='i' && parts[2]){
+      app.innerHTML = pitCaseHTML(parts[2]);
+    } else {
+      app.innerHTML = pitHTML();
+    }
+    setNav('pit');
+    window.scrollTo(0,0);
+    return;
+  }
+  if(parts[0]==='ip'){
+    if(parts[1]==='c' && parts[2]){
+      app.innerHTML = ipCourseHTML(parts[2]);
+    } else {
+      app.innerHTML = ipHTML();
+      bindTopics();
+    }
+    setNav('ip');
+    window.scrollTo(0,0);
+    return;
+  }
+  if(parts[0]==='i' && parts[1]){
+    const it = itemOf(parts[1]);
+    app.innerHTML = it ? itemHTML(it) : notFound();
+    setNav(null);
+    window.scrollTo(0,0);
+    return;
+  }
+  if(parts[0]==='c' && parts[1]){
+    const c = catOf(parts[1]);
+    app.innerHTML = c ? catHTML(c) : notFound();
+    setNav(parts[1]);
+    window.scrollTo(0,0);
+    return;
+  }
+  app.innerHTML = homeHTML();
+  setNav('all');
+  bindChips();
+}
+
+function bindChips(){
+  document.querySelectorAll('[data-f]').forEach(b=>{
+    b.onclick = ()=>{
+      const f = b.dataset.f;
+      document.querySelectorAll('[data-f]').forEach(x=>x.classList.remove('on'));
+      b.classList.add('on');
+      document.querySelectorAll('section.cat').forEach(s=>{
+        s.style.display = (f==='all' || s.id==='sec-'+f) ? '' : 'none';
+      });
+      if(f!=='all'){ document.getElementById('sec-'+f).scrollIntoView({block:'start'}); }
+    };
+  });
+}
+
+let tId;
+qEl.addEventListener('input', e=>{
+  state.q = e.target.value.trim();
+  if(location.hash.startsWith('#/i/')){ location.hash = '#/'; }
+  else if(location.hash.startsWith('#/c/')){ route(); }
+  else { app.innerHTML = homeHTML(); bindChips(); }
+});
+
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>
